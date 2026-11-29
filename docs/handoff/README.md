@@ -1,6 +1,13 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-11-28，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-11-29，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-11-29 定时任务快照
+
+- 依次发布冰川国家公园（`d102b0a`）、玛瑙化石床国家纪念地（`1b65d99`）和大盆地国家公园（`2dc1d41`），用完当天三个英文名额。逐篇核对对应提交的 GitHub、Cloudflare 和正式攻略、配图、canonical、sitemap 及英文首页。 [冰川](https://www.cedartrips.com/destinations/glacier-national-park/) · [玛瑙化石床](https://www.cedartrips.com/destinations/agate-fossil-beds-national-monument/) · [大盆地](https://www.cedartrips.com/destinations/great-basin-national-park/)
+- `5919306` 补入新罕布什尔州 Saint-Gaudens、北卡罗来纳州 Cape Hatteras 和北达科他州 Theodore Roosevelt。九项 NPS 来源和三张 Commons 实景照片通过核验，队列从三篇恢复到六篇。三个待发地址返回 404，sitemap 未收录。 [补稿 CI](https://github.com/jageros/travel/actions/runs/46211191642/job/141185049148)
+- `d06b997` 为当天三篇新增英文稿发布 33 份译文。308 份译文与 168 项测试通过，生产 475 页与预览 481 页完成静态核验。正式站通过 36 个文章地址、双向 hreflang、六个本地 JPEG 和 474 个唯一 sitemap URL 的检查，12 种语言首页均已切换为大盆地国家公园。 [译文 CI](https://github.com/jageros/travel/actions/runs/46211376325/job/141185649376) · [简体中文首页](https://www.cedartrips.com/zh-hans/)
+- `2026-11-29T01:22:08.641Z` 的全量报告包含 117 项来源，107 项匹配基线，9 项 BART/Clipper 返回 403。布朗诉教育委员会国家历史公园访客页改写了概况入口的文案，一项已登记证据未找到。保留原基线和待核验记录。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
 
 ### 2026-11-28 定时任务快照
 
