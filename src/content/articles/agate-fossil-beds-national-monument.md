@@ -22,10 +22,11 @@
 "featured": false
 "hero":
   "photoId": "agate-fossil-beds-national-monument"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-27"
 "checkedAt": "2026-11-27"
+"publishedAt": "2026-11-29"
 ---
 
 ## Why this place is worth visiting

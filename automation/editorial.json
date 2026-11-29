@@ -232,6 +232,12 @@
       "publishedAt": "2026-11-29T01:14:22.110Z",
       "contentSha256": "e3292e9c3235c869c95666d364e1394def0f5147bb3d011a432e3c7a09376a2e",
       "manualApproval": false
+    },
+    {
+      "slug": "agate-fossil-beds-national-monument",
+      "publishedAt": "2026-11-29T01:18:44.989Z",
+      "contentSha256": "c7a3945986655fac25f9d2d5d9bdca5c7eb2ae603cae1fa136e364f706cb12fe",
+      "manualApproval": false
     }
   ]
 }
