@@ -2295,6 +2295,166 @@
           "expiresAt": "2026-12-06"
         }
       ]
+    },
+    {
+      "id": "saint-gaudens-national-historical-park-overview",
+      "url": "https://www.nps.gov/saga/index.htm",
+      "title": "Saint-Gaudens National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "b361c51bb2b88f31582aba660e1f6f5b6aea3212310fa86782882dca7e135980",
+      "facts": [
+        {
+          "id": "saint-gaudens-national-historical-park-overview-fact-1",
+          "statement": "The park overview includes an introduction to the Cornish Colony and its continuing legacy.",
+          "evidence": "What was the Cornish Colony? The legacy of this creative community continues today.",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "saint-gaudens-national-historical-park-visit",
+      "url": "https://www.nps.gov/saga/planyourvisit/index.htm",
+      "title": "Saint-Gaudens National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "bb504c33e618644e8628c317ecdff4970221f38f55a5f60b5ff98aab1f840af0",
+      "facts": [
+        {
+          "id": "saint-gaudens-national-historical-park-visit-fact-1",
+          "statement": "The estate was sculptor Augustus Saint-Gaudens’s home and an unofficial center of the Cornish Colony of artists.",
+          "evidence": "Once the home of sculptor Augustus Saint-Gaudens and unofficial center of the Cornish Colony of artists",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "saint-gaudens-national-historical-park-highlights",
+      "url": "https://www.nps.gov/saga/planyourvisit/things2do.htm",
+      "title": "Saint-Gaudens National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "5e07025e8b4557092cf81ef9b500326a79735c57767e84a6d34235beb7e6c5c8",
+      "facts": [
+        {
+          "id": "saint-gaudens-national-historical-park-highlights-fact-1",
+          "statement": "The park’s activities guide links to its historic buildings and grounds and to woodland trails.",
+          "evidence": "Historic Buildings & Grounds Beauty, history, and art throughout the park's historic core area. Recreational Trails Nature trails wind through the woodland areas of the park",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-hatteras-national-seashore-overview",
+      "url": "https://www.nps.gov/caha/index.htm",
+      "title": "Cape Hatteras National Seashore overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "520643d7e494e7739947020f5264a5f2128355665cef7e008215cbe60d77b940",
+      "facts": [
+        {
+          "id": "cape-hatteras-national-seashore-overview-fact-1",
+          "statement": "The National Park Service provides information on activities on Cape Hatteras National Seashore’s sandy beaches.",
+          "evidence": "Spending time on the sandy beaches of Cape Hatteras National Seashore",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-hatteras-national-seashore-visit",
+      "url": "https://www.nps.gov/caha/planyourvisit/index.htm",
+      "title": "Cape Hatteras National Seashore visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "9dfefb59298cdb4c31d196adec0dfcc0edc24d5fc80ca4bf4fd7f65e9cde055e",
+      "facts": [
+        {
+          "id": "cape-hatteras-national-seashore-visit-fact-1",
+          "statement": "The visitor planner links to park safety information and separately lists accessible features.",
+          "evidence": "Safety Important Safety Information for Cape Hatteras National Seashore Accessibility Accessible Features at Cape Hatteras National Seashore",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-hatteras-national-seashore-highlights",
+      "url": "https://www.nps.gov/caha/planyourvisit/placestogo.htm",
+      "title": "Cape Hatteras National Seashore highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "c74875246ebc0edededf09dc323b9b1be82ca374481057dbe765762f9427c8fd",
+      "facts": [
+        {
+          "id": "cape-hatteras-national-seashore-highlights-fact-1",
+          "statement": "The park’s places guide lists Bodie Island, Cape Hatteras, and Ocracoke as distinct light stations, each with its own visitor information.",
+          "evidence": "Bodie Island Light Station Information on the Bodie Island Light Station Cape Hatteras Light Station Information on the Cape Hatteras Light Station Ocracoke Light Station Information on the Ocracoke Light Station",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "theodore-roosevelt-national-park-overview",
+      "url": "https://www.nps.gov/thro/index.htm",
+      "title": "Theodore Roosevelt National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "a365348f6f683f970118437cc6a5f1d6fad89d759148181d53d43f3947736718",
+      "facts": [
+        {
+          "id": "theodore-roosevelt-national-park-overview-fact-1",
+          "statement": "The official park overview points visitors to alerts, weather, and both road and trail closure information.",
+          "evidence": "Read park alerts, check the weather, and find information on road or trail closures.",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "theodore-roosevelt-national-park-visit",
+      "url": "https://www.nps.gov/thro/planyourvisit/index.htm",
+      "title": "Theodore Roosevelt National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "2136805b9f56cce6c824792727391d36dc8763af46d32694142d1d9b914fb1df",
+      "facts": [
+        {
+          "id": "theodore-roosevelt-national-park-visit-fact-1",
+          "statement": "The park has three separate units, including the remote Elkhorn Ranch Unit.",
+          "evidence": "driving directions to the park's three units, including how to get to the remote Elkhorn Ranch Unit.",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "theodore-roosevelt-national-park-highlights",
+      "url": "https://www.nps.gov/thro/planyourvisit/placestogo.htm",
+      "title": "Theodore Roosevelt National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-11-29",
+      "contentHash": "753ffd786b5fd4daf279db131ba0e3d38dfb7205ffcc63a566425341ad76c718",
+      "facts": [
+        {
+          "id": "theodore-roosevelt-national-park-highlights-fact-1",
+          "statement": "The North and South Units offer scenic drives, wildlife viewing, and hiking.",
+          "evidence": "The North and South Units feature scenic drives, wildlife viewing, hiking, visitor centers",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        },
+        {
+          "id": "theodore-roosevelt-national-park-highlights-fact-2",
+          "statement": "The undeveloped Elkhorn Ranch Unit preserves Roosevelt’s former ranch site along the Little Missouri River.",
+          "evidence": "home ranch in a remote area along the Little Missouri River.",
+          "checkedAt": "2026-11-29",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

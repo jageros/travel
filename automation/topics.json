@@ -1253,6 +1253,97 @@
         "Carlsbad Caverns National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "saint-gaudens-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first-time visitor explore the house, sculpture and gardens at Saint-Gaudens National Historical Park?",
+      "brief": "Help readers choose a few outdoor and indoor stops in the historic core, with a woodland trail as an optional next step and current official guidance for hours, access, fees and weather.",
+      "sources": [
+        "saint-gaudens-national-historical-park-overview",
+        "saint-gaudens-national-historical-park-visit",
+        "saint-gaudens-national-historical-park-highlights"
+      ],
+      "facts": [
+        "saint-gaudens-national-historical-park-overview-fact-1",
+        "saint-gaudens-national-historical-park-visit-fact-1",
+        "saint-gaudens-national-historical-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "New Hampshire",
+      "location": "Cornish",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "saint-gaudens-national-historical-park"
+      },
+      "queryAliases": [
+        "Saint-Gaudens National Historical Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "cape-hatteras-national-seashore",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start with an ocean beach or a lighthouse exterior on a first visit to Cape Hatteras National Seashore?",
+      "brief": "Help a first-time Outer Banks visitor choose an Atlantic beach stop or a lighthouse-focused stop at Cape Hatteras National Seashore, using Bodie Island Light Station as an example. Explain what to notice and how to decide whether both stops fit, without promising a climb, swimming conditions, amenities, or access.",
+      "sources": [
+        "cape-hatteras-national-seashore-overview",
+        "cape-hatteras-national-seashore-visit",
+        "cape-hatteras-national-seashore-highlights"
+      ],
+      "facts": [
+        "cape-hatteras-national-seashore-overview-fact-1",
+        "cape-hatteras-national-seashore-visit-fact-1",
+        "cape-hatteras-national-seashore-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "North Carolina",
+      "location": "Nags Head, Buxton, Ocracoke",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "cape-hatteras-national-seashore"
+      },
+      "queryAliases": [
+        "Cape Hatteras National Seashore"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "theodore-roosevelt-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should a first-time visitor choose the South Unit or the North Unit of Theodore Roosevelt National Park?",
+      "brief": "Help travelers choose one of the two main park units based on the landscape and the amount of travel they want to do. Include a specific stop in each unit and explain which access, wildlife and weather information should be checked before driving.",
+      "sources": [
+        "theodore-roosevelt-national-park-overview",
+        "theodore-roosevelt-national-park-visit",
+        "theodore-roosevelt-national-park-highlights"
+      ],
+      "facts": [
+        "theodore-roosevelt-national-park-overview-fact-1",
+        "theodore-roosevelt-national-park-visit-fact-1",
+        "theodore-roosevelt-national-park-highlights-fact-1",
+        "theodore-roosevelt-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "North Dakota",
+      "location": "Medora",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "theodore-roosevelt-national-park"
+      },
+      "queryAliases": [
+        "Theodore Roosevelt National Park"
+      ],
+      "priority": 0
     }
   ]
 }
