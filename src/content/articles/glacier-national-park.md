@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "glacier-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-27"
 "checkedAt": "2026-11-27"
+"publishedAt": "2026-11-29"
 ---
 
 ## Why this place is worth visiting
