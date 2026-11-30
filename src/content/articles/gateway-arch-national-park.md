@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "gateway-arch-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-28"
 "checkedAt": "2026-11-28"
+"publishedAt": "2026-11-30"
 ---
 
 ## Why this place is worth visiting

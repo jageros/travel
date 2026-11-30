@@ -250,6 +250,12 @@
       "publishedAt": "2026-11-30T02:07:57.097Z",
       "contentSha256": "21f8a05a133e4c4300577735ed1ab2498e052bb3264647589c8efee07006d4db",
       "manualApproval": false
+    },
+    {
+      "slug": "gateway-arch-national-park",
+      "publishedAt": "2026-11-30T02:12:38.450Z",
+      "contentSha256": "a8d4ae104a70ea60df461ed4a776d4079d675a66b89cdb2978dc1571a4f89e2b",
+      "manualApproval": false
     }
   ]
 }
