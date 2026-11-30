@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "brices-cross-roads-national-battlefield-site"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-28"
 "checkedAt": "2026-11-28"
+"publishedAt": "2026-11-30"
 ---
 
 ## Why this place is worth visiting

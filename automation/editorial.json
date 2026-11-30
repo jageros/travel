@@ -244,6 +244,12 @@
       "publishedAt": "2026-11-29T01:22:48.884Z",
       "contentSha256": "c0f3581c36a3815b653081fc6dbe579ca4da4e26e8061b7562e76a47c71d7865",
       "manualApproval": false
+    },
+    {
+      "slug": "brices-cross-roads-national-battlefield-site",
+      "publishedAt": "2026-11-30T02:07:57.097Z",
+      "contentSha256": "21f8a05a133e4c4300577735ed1ab2498e052bb3264647589c8efee07006d4db",
+      "manualApproval": false
     }
   ]
 }
