@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "carlsbad-caverns-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-28"
 "checkedAt": "2026-11-28"
+"publishedAt": "2026-12-01"
 ---
 
 ## Why this place is worth visiting
