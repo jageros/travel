@@ -1344,6 +1344,97 @@
         "Theodore Roosevelt National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "cuyahoga-valley-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start at Brandywine Falls or on the Ohio and Erie Canal Towpath Trail on a first Cuyahoga Valley visit?",
+      "brief": "Help a first-time visitor in northeast Ohio choose a waterfall overlook or a short canal-side outing. Describe the different pace of the two experiences, a usable starting area for the towpath, and what to verify about parking, surfaces and closures before connecting the stops.",
+      "sources": [
+        "cuyahoga-valley-national-park-overview",
+        "cuyahoga-valley-national-park-visit",
+        "cuyahoga-valley-national-park-highlights"
+      ],
+      "facts": [
+        "cuyahoga-valley-national-park-overview-fact-1",
+        "cuyahoga-valley-national-park-visit-fact-1",
+        "cuyahoga-valley-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Ohio",
+      "location": "Cleveland and Akron",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "cuyahoga-valley-national-park"
+      },
+      "queryAliases": [
+        "Cuyahoga Valley National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "chickasaw-national-recreation-area",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should first-time visitors to Chickasaw National Recreation Area choose a springs walk near Travertine Nature Center or a shoreline walk at Veterans Lake?",
+      "brief": "Give visitors two clearly distinguished first outings, a springs trail from the nature center and a shoreline walk at Veterans Lake. Use official trail access and current water conditions links. Treat swimming separately without promising any site is open or suitable.",
+      "sources": [
+        "chickasaw-national-recreation-area-overview",
+        "chickasaw-national-recreation-area-visit",
+        "chickasaw-national-recreation-area-highlights"
+      ],
+      "facts": [
+        "chickasaw-national-recreation-area-overview-fact-1",
+        "chickasaw-national-recreation-area-visit-fact-1",
+        "chickasaw-national-recreation-area-highlights-fact-1",
+        "chickasaw-national-recreation-area-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Oklahoma",
+      "location": "Sulphur",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "chickasaw-national-recreation-area"
+      },
+      "queryAliases": [
+        "Chickasaw National Recreation Area"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "crater-lake-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I plan a first Crater Lake visit around one Rim Village view or add a few Rim Drive overlooks?",
+      "brief": "Help a first-time visitor in Oregon choose between one lake-viewing stop at Rim Village and adding individually verified Rim Drive overlooks. Emphasize changes in lake visibility and road access and direct readers to current restrictions, including the separate Cleetwood Cove project. Avoid promising a rim road, shoreline access, or boating.",
+      "sources": [
+        "crater-lake-national-park-overview",
+        "crater-lake-national-park-visit",
+        "crater-lake-national-park-highlights"
+      ],
+      "facts": [
+        "crater-lake-national-park-overview-fact-1",
+        "crater-lake-national-park-visit-fact-1",
+        "crater-lake-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Oregon",
+      "location": "Crater Lake",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "crater-lake-national-park"
+      },
+      "queryAliases": [
+        "Crater Lake National Park"
+      ],
+      "priority": 0
     }
   ]
 }

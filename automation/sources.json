@@ -2455,6 +2455,166 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "cuyahoga-valley-national-park-overview",
+      "url": "https://www.nps.gov/cuva/index.htm",
+      "title": "Cuyahoga Valley National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "61ca4833d3046702fab0eaadcf0d4fd48d65a01f68db4ed70d7ba1ba86576147",
+      "facts": [
+        {
+          "id": "cuyahoga-valley-national-park-overview-fact-1",
+          "statement": "The park’s main page points readers to a guide for popular activities and destinations.",
+          "evidence": "Things to Do Plan your next trip to Cuyahoga Valley. Learn about some of the park's most popular activities and destinations.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cuyahoga-valley-national-park-visit",
+      "url": "https://www.nps.gov/cuva/planyourvisit/index.htm",
+      "title": "Cuyahoga Valley National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "82b5e3fdebb86f3611ae2bb226befffc446196df6586802035c2557d0a35ed8a",
+      "facts": [
+        {
+          "id": "cuyahoga-valley-national-park-visit-fact-1",
+          "statement": "The official visit planner links to an interactive park map and maps for individual trails.",
+          "evidence": "Park Maps Find an interactive map of the park and area maps for each of the trails.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cuyahoga-valley-national-park-highlights",
+      "url": "https://www.nps.gov/cuva/planyourvisit/things2do.htm",
+      "title": "Cuyahoga Valley National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "9f81d227f4fcfd33885e3772ead4e2fb49e4a21545a00245a4c9cc904496ad95",
+      "facts": [
+        {
+          "id": "cuyahoga-valley-national-park-highlights-fact-1",
+          "statement": "The Towpath Trail follows the historic route of the Ohio and Erie Canal.",
+          "evidence": "Learn about our most popular trail that follows the historic route of the Ohio & Erie Canal.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chickasaw-national-recreation-area-overview",
+      "url": "https://www.nps.gov/chic/index.htm",
+      "title": "Chickasaw National Recreation Area overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "d08d3840df2537e2ddfbc3535e447be966e760ee24636a729e104f3294704667",
+      "facts": [
+        {
+          "id": "chickasaw-national-recreation-area-overview-fact-1",
+          "statement": "The overview points visitors to the Travertine Nature Center for nature, history, and recreation information.",
+          "evidence": "Travertine Nature Center Learn about the park's nature, history, and recreational opportunities",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chickasaw-national-recreation-area-visit",
+      "url": "https://www.nps.gov/chic/planyourvisit/index.htm",
+      "title": "Chickasaw National Recreation Area visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "673946862126a3d9ce1216069b2670e927466e7e97422afa686c4dc75adcca31",
+      "facts": [
+        {
+          "id": "chickasaw-national-recreation-area-visit-fact-1",
+          "statement": "The official visit planner links to current operations and service availability.",
+          "evidence": "Current Conditions Visit our current conditions page for details on park operations and availability of services.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chickasaw-national-recreation-area-highlights",
+      "url": "https://www.nps.gov/chic/planyourvisit/placestogo.htm",
+      "title": "Chickasaw National Recreation Area highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "c1ce09a345bc8ed2809f8060091aa5ff93bb4a3ddd30d17d27ae0cd9d769ac79",
+      "facts": [
+        {
+          "id": "chickasaw-national-recreation-area-highlights-fact-1",
+          "statement": "The northeast area of the park has mineral and freshwater springs.",
+          "evidence": "Mineral and freshwater springs dot the northeast area of the park",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        },
+        {
+          "id": "chickasaw-national-recreation-area-highlights-fact-2",
+          "statement": "The park’s places guide lists Veterans Lake and Lake of the Arbuckles as fishing destinations.",
+          "evidence": "Fishing is a popular activity at Veterans Lake and Lake of the Arbuckles",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "crater-lake-national-park-overview",
+      "url": "https://www.nps.gov/crla/index.htm",
+      "title": "Crater Lake National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "1ef9f064242d3d6f8b3a41ec84f8b109dd0786db45af039154c25c14299fbd3c",
+      "facts": [
+        {
+          "id": "crater-lake-national-park-overview-fact-1",
+          "statement": "The park homepage points to a webcam for checking whether the lake is visible.",
+          "evidence": "Crater Lake is often hidden by clouds. Before visiting, check our webcam to see if there's a view.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "crater-lake-national-park-visit",
+      "url": "https://www.nps.gov/crla/planyourvisit/index.htm",
+      "title": "Crater Lake National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "eafd328098a7d62e59ba441adb54970363446287c6eee4b13e75193031523007",
+      "facts": [
+        {
+          "id": "crater-lake-national-park-visit-fact-1",
+          "statement": "The National Park Service warns that conditions along Crater Lake roads and trails can change unexpectedly.",
+          "evidence": "Conditions along roads and trails can change unexpectedly.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "crater-lake-national-park-highlights",
+      "url": "https://www.nps.gov/crla/planyourvisit/placestogo.htm",
+      "title": "Crater Lake National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-01",
+      "contentHash": "c13a037cca032b83a0534738549331c98cec47b851f5692b9292961862613bf0",
+      "facts": [
+        {
+          "id": "crater-lake-national-park-highlights-fact-1",
+          "statement": "The National Park Service lists Rim Village as a historic district with a walking tour and includes Crater Lake Lodge in its description.",
+          "evidence": "For many, Rim Village is the first place to see the lake. It is an historic district and walking tour including Crater Lake Lodge.",
+          "checkedAt": "2026-12-01",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
