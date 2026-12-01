@@ -1,6 +1,22 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-11-29，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-01，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-01 部署恢复与定时任务快照
+
+- 11 月 30 日的 Gateway Arch 提交 `116784e` 经 GitHub 对同一提交重跑，Cloudflare 检查通过。正式攻略、两张 JPEG、canonical、英文首页和 476 个 sitemap URL 均已核验，沿用原账本登记。原提交的本地 Cloudflare 构建和 Wrangler 试部署通过，最初失败的具体环节仍需云端构建日志确认。 [重跑记录](https://github.com/jageros/travel/runs/142361791323) · [正式攻略](https://www.cedartrips.com/destinations/gateway-arch-national-park/)
+- 按北京时间账本发布 Carlsbad Caverns（`48c42ea`），计入 12 月 1 日一个英文名额。通过对应 CI、Cloudflare、正式攻略、两张 JPEG、canonical、sitemap 和英文首页验收。 [发布 CI](https://github.com/jageros/travel/actions/runs/46565494991/job/142363247168) · [正式攻略](https://www.cedartrips.com/destinations/carlsbad-caverns-national-park/)
+- 补稿 `85401e8` 追加 Cuyahoga Valley、Chickasaw 和 Crater Lake，核验九项官方来源和三张 Commons 授权实景图，队列从三篇恢复到六篇。三个待发路径均返回 404，sitemap 排除其各语言地址，发布账本逐项一致。 [补稿 CI](https://github.com/jageros/travel/actions/runs/46566149125/job/142365476599)
+- 译文 `b5d521a` 发布 Brices Cross Roads、Gateway Arch 和 Carlsbad Caverns 的 33 份译文。341 份译文校验与 168 项测试通过，生产与预览分别核验 511、517 页。在线检查覆盖 36 个攻略地址、双向 hreflang、6 个本地 JPEG、12 个语言首页及 510 个唯一 sitemap URL。各语言首页首屏指向 Carlsbad Caverns。 [译文 CI](https://github.com/jageros/travel/actions/runs/46566494549/job/142366658788) · [sitemap](https://www.cedartrips.com/sitemap.xml)
+- 现有定时任务保持北京时间每日 09:15。每轮首先恢复未完成的部署，按目标提交及最新检查记录追踪状态；临时或日志暂不可达的失败按限额重跑，并记录检查点。复现的代码故障按受保护 PR 修复。 [恢复流程](../automation.md#recover-an-interrupted-deployment)
+- 最新全量来源报告捕获于 `2026-12-01T03:00:00.950Z`，126 项中 116 项匹配基线，9 项 BART/Clipper 来源返回 403，布朗诉教育委员会国家历史公园的既有证据冲突继续保留。补稿单独核验并登记九项 NPS 来源。
+
+### 2026-11-30 定时任务快照
+
+- Brices Cross Roads National Battlefield Site（`5cdcfac`）上线。对应 GitHub 和 Cloudflare 检查通过，正式攻略、两张 JPEG、canonical、首页及 475 个唯一 sitemap URL 均已核验。 [正式攻略](https://www.cedartrips.com/destinations/brices-cross-roads-national-battlefield-site/)
+- Gateway Arch（`116784e4212f2f0424835efa494872eb9140048c`）在 `main` 账本记录发布，计入当天第二个英文名额。本地生产与预览构建和 GitHub `verify` 通过，Cloudflare 构建失败，正式地址返回 404。构建详情访问超时，失败根因待确认。 [失败检查](https://github.com/jageros/travel/runs/141587745672) · [Cloudflare 构建](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/41b700be-d575-4389-877a-99aa04d84294)
+- 待发队列有四篇。Carlsbad Caverns 保持 `review`，本轮新增入队和上线译文均为零。Cuyahoga Valley、Chickasaw 和 Crater Lake 的候选资料、证据和照片通过预核验，恢复后按最新队列缺口重新验收入队。
+- 最近一次全量来源核验在 `2026-11-30T02:11:29.991Z`，126 项中 116 项匹配基线。9 个 BART/Clipper 来源仍为 403，布朗诉教育委员会国家历史公园的既有证据冲突继续保留。
 
 ### 2026-11-29 定时任务快照
 

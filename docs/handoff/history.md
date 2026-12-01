@@ -195,3 +195,19 @@
 - 补稿 `5919306` 含 Saint-Gaudens National Historical Park、Cape Hatteras National Seashore 和 Theodore Roosevelt National Park。官方证据、照片主体与许可、原图校验和及本地 JPEG 通过核验。三个稿件保留 `review`，发布账本逐项一致。 [Aspet 封面](https://commons.wikimedia.org/wiki/File:Saint-Gaudens_National_Historic_Site_-_Aspet_front_from_green.JPG) · [海角灯塔封面](https://commons.wikimedia.org/wiki/File:Cape_Hatteras_Lighthouse_from_beach_02.jpg) · [小密苏里河封面](https://commons.wikimedia.org/wiki/File:Little_Missouri_in_Theodore_Roosevelt_NP_ND1.jpg)
 - `d06b997` 独立发布 33 份译文，最近四篇原文的翻译计划已无待办。对应 GitHub 和 Cloudflare 均通过，正式站核验 36 个文章地址与 12 个首页。所有首页首屏指向大盆地国家公园攻略。 [译文 CI](https://github.com/jageros/travel/actions/runs/46211376325/job/141185649376) · [sitemap](https://www.cedartrips.com/sitemap.xml)
 - 布朗诉教育委员会国家历史公园访客页更新了概况入口说明，原证据片段缺失。来源监控记录一项冲突，旧证据与基线留待重新核验。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
+
+## 2026-11-30 每日发布与部署阻塞
+
+- 从 `47ab97b` 同步主分支。Brices Cross Roads（`5cdcfac`）通过逐篇发布和正式站验收，首页指向新攻略，sitemap 由 474 个 URL 增至 475 个。 [发布 CI](https://github.com/jageros/travel/actions/runs/46339050391/job/141586086004)
+- Gateway Arch 提交 `116784e` 通过 168 项测试、本地生产 477 页和预览 481 页静态验收及 GitHub CI。对应 Cloudflare 构建返回失败，正式攻略为 404，首页和 sitemap 仍停在上一版，第三篇英文发布及后续提交在此检查点暂停。 [GitHub CI](https://github.com/jageros/travel/actions/runs/46339533003/job/141587645092) · [失败构建](https://github.com/jageros/travel/runs/141587745672)
+- 定时会话对 Cloudflare 和 GitHub 重跑入口的浏览器访问均超时，现有 Wrangler 会话显示未登录。恢复后先重跑 `116784e` 对应的构建，核对该提交的检查与线上攻略、图片、首页、canonical 和 sitemap，再按最新账本和来源报告继续。
+- 完成三个新候选的预核验及三篇稿件 33 份翻译输入的内容校验。队列插入、译文落库和后续生产发布均待部署确认。 [Brandywine Falls 封面](https://commons.wikimedia.org/wiki/File:Brandywine_Falls,_Cuyahoga_Valley_National_Park_2026_01.jpg) · [Chickasaw 封面](https://commons.wikimedia.org/wiki/File:Little_Niagra_Falls_on_Travertine_Creek,_Sulphur_Oklahoma_-_panoramio.jpg) · [Crater Lake 封面](https://commons.wikimedia.org/wiki/File:Crater_Lake_winter_pano2.jpg)
+
+## 2026-12-01 恢复部署与继续发布
+
+- 11 月 30 日的 Gateway Arch 提交 `116784e` 经 GitHub 对同一提交重跑，Cloudflare 检查通过。正式攻略、两张 JPEG、canonical、英文首页和 476 个 sitemap URL 均已核验，沿用原账本登记。原提交的本地 Cloudflare 构建和 Wrangler 试部署通过，最初失败的具体环节仍需云端构建日志确认。 [重跑记录](https://github.com/jageros/travel/runs/142361791323) · [正式攻略](https://www.cedartrips.com/destinations/gateway-arch-national-park/)
+- 按北京时间账本发布 Carlsbad Caverns（`48c42ea`），计入 12 月 1 日一个英文名额。通过对应 CI、Cloudflare、正式攻略、两张 JPEG、canonical、sitemap 和英文首页验收。 [发布 CI](https://github.com/jageros/travel/actions/runs/46565494991/job/142363247168) · [正式攻略](https://www.cedartrips.com/destinations/carlsbad-caverns-national-park/)
+- 补稿 `85401e8` 追加 Cuyahoga Valley、Chickasaw 和 Crater Lake，核验九项官方来源和三张 Commons 授权实景图，队列从三篇恢复到六篇。三个待发路径均返回 404，sitemap 排除其各语言地址，发布账本逐项一致。 [补稿 CI](https://github.com/jageros/travel/actions/runs/46566149125/job/142365476599)
+- 译文 `b5d521a` 发布 Brices Cross Roads、Gateway Arch 和 Carlsbad Caverns 的 33 份译文。341 份译文校验与 168 项测试通过，生产与预览分别核验 511、517 页。在线检查覆盖 36 个攻略地址、双向 hreflang、6 个本地 JPEG、12 个语言首页及 510 个唯一 sitemap URL。各语言首页首屏指向 Carlsbad Caverns。 [译文 CI](https://github.com/jageros/travel/actions/runs/46566494549/job/142366658788) · [sitemap](https://www.cedartrips.com/sitemap.xml)
+- 现有定时任务保持北京时间每日 09:15。每轮首先恢复未完成的部署，按目标提交及最新检查记录追踪状态；临时或日志暂不可达的失败按限额重跑，并记录检查点。复现的代码故障按受保护 PR 修复。 [恢复流程](../automation.md#recover-an-interrupted-deployment)
+- 最新全量来源报告捕获于 `2026-12-01T03:00:00.950Z`，126 项中 116 项匹配基线，9 项 BART/Clipper 来源返回 403，布朗诉教育委员会国家历史公园的既有证据冲突继续保留。补稿单独核验并登记九项 NPS 来源。

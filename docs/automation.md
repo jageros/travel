@@ -78,6 +78,13 @@ GitHub branch protection can reject a direct push. The task treats that as a fai
 
 The manual GitHub diagnostic workflow uploads `automation/reports/`, `automation/review-queue.json` and `automation/source-health.json` as artifacts. The Codex task keeps its raw captures in ignored local reports.
 
+## Recover an interrupted deployment
+
+1. Start each run by reading the latest operational checkpoint, remote main and publication ledger. Track GitHub verification and Cloudflare separately for the target commit. Use the newest check run for each check name and confirm its build ID. Follow a running build to completion or record the timeout.
+2. Inspect the failing step and capture the build ID and error when logs are available. For a transient failure or a failure with logs temporarily unavailable, retry the same commit through the authorized GitHub Re-run action or Cloudflare retry. Check that the target is still current and has no build in progress. Allow at most two retries in that run, with at least 60 seconds before the second attempt.
+3. Reproduce a persistent code or configuration failure and deliver the fix through a protected PR. If access prevents recovery, record the exact blocker and continue work that can proceed independently, such as candidate research and translation preparation. On the next run, check again from the recorded step.
+4. Verify the deployed URL, image, canonical, homepage and sitemap after recovery. Preserve existing ledger entries and their original publication times. Recalculate the current Beijing day's quota from the ledger and resume publication, intake and translations from their incomplete steps. [Cloudflare build troubleshooting](https://developers.cloudflare.com/workers/ci-cd/builds/troubleshoot/)
+
 ## Model configuration
 
 The current Codex session supplies the model for scheduled runs. The publication drafter receives the topic brief and bounded official-source text and returns a title, description and Markdown body. The intake command uses validated research and a controlled proposal to choose file paths and append registries. The publication command controls ledger changes. Both flows exclude executable content and work without `DRAFT_API_KEY`, `DRAFT_MODEL` or an external model endpoint.
