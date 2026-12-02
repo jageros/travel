@@ -268,6 +268,12 @@
       "publishedAt": "2026-12-02T01:15:43.443Z",
       "contentSha256": "f19b6d7b4b33928aafe7a1d4adf05b6a6e03befe217747bbe3de3c5eb869fa67",
       "manualApproval": false
+    },
+    {
+      "slug": "cape-hatteras-national-seashore",
+      "publishedAt": "2026-12-02T01:20:52.239Z",
+      "contentSha256": "c27b65a1365aef19ef9bd1ee67628f74b00f51ce5fc1315558fe1efbf9142c9e",
+      "manualApproval": false
     }
   ]
 }
