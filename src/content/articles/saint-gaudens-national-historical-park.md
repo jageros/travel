@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "saint-gaudens-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-11-29"
 "checkedAt": "2026-11-29"
+"publishedAt": "2026-12-02"
 ---
 
 ## Why this place is worth visiting

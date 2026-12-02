@@ -262,6 +262,12 @@
       "publishedAt": "2026-12-01T03:00:59.787Z",
       "contentSha256": "c3210e211cb9cbd7edcf82d409c122d0d302c0dbc5acbb62696c165fdbc16dd4",
       "manualApproval": false
+    },
+    {
+      "slug": "saint-gaudens-national-historical-park",
+      "publishedAt": "2026-12-02T01:15:43.443Z",
+      "contentSha256": "f19b6d7b4b33928aafe7a1d4adf05b6a6e03befe217747bbe3de3c5eb869fa67",
+      "manualApproval": false
     }
   ]
 }
