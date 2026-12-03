@@ -226,3 +226,11 @@
 - Cloudflare 公告确认，12 月 2 日北京时间 10:20–10:30 的内部故障阻止了 Pages 和 Workers Builds 的 webhook 触发。Theodore Roosevelt 提交 `e0ab467` 的 Cloudflare 检查套件在 10:19:58 创建，随后无构建记录。这与故障窗口和症状吻合。公告未确认单次投递。 [Cloudflare 事故记录](https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej)
 - 12 月 3 日复核时，GitHub CI 已通过，Cloudflare 套件 `126554368918` 仍排队且含零项检查。仪表盘已连接 `jageros/travel` 的 `main`，构建开启，监视路径含 `*`，无部署挂钩。GitHub 仓库没有自管 webhook 可重放。正式站最新仍为 Cape Hatteras，Theodore Roosevelt URL 返回 404，sitemap 有 512 项。 [目标检查](https://github.com/jageros/travel/commit/e0ab46760575eee4315d4789b757e09ea860b70c/checks) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
 - 将故障证据与接续记录交付至 `main`，并使用正常的 Git 集成验证下一次构建。编辑、来源、代码、部署配置和账本维持原提交版本。后续发布、补稿和译文等待正式部署及线上验收。
+
+## 2026-12-03 部署恢复、正文发布和译文
+
+- 恢复提交 `d603a0c` 包含事故文档。原内容构建与恢复提交的 789 个生产文件逐字节相同。GitHub 和 Cloudflare 均通过，Theodore Roosevelt 正式页、封面、canonical、英文首页和 sitemap 已核验，原账本登记保留。 [恢复构建](https://github.com/jageros/travel/runs/143928326186) · [正式攻略](https://www.cedartrips.com/destinations/theodore-roosevelt-national-park/)
+- 依次发布 Cuyahoga Valley（`769d7d8`）、Chickasaw（`3f01269`）、Crater Lake（`b32d471`），用完北京时间当天三个英文名额。逐篇核对目标提交的 GitHub、Cloudflare、正式页、配图、canonical、英文首页和 sitemap。 [Cuyahoga Valley CI](https://github.com/jageros/travel/actions/runs/47011343117/job/143929709249) · [Chickasaw CI](https://github.com/jageros/travel/actions/runs/47011927046/job/143931707135) · [Crater Lake CI](https://github.com/jageros/travel/actions/runs/47012794970/job/143934657353)
+- 补稿 `a90170f` 将 Allegheny Portage Railroad National Historic Site、Great Egg Harbor River、Roger Williams National Memorial 加入待发队列。核验 8 项 NPS 来源及 3 张 Commons 实景照片，补入本轮上限三篇，队列现有 3 篇。新增待发地址返回 404，sitemap 排除各语言待发地址。 [补稿 CI](https://github.com/jageros/travel/actions/runs/47013246865/job/143936192706)
+- 译文 `63cfb8b` 为 Chickasaw、Crater Lake、Cuyahoga Valley、Cape Hatteras 上线 44 份译文，385 份译文校验和 168 项测试通过，生产与预览分别核验 561、564 页。正式检查覆盖 48 个攻略地址、双向 hreflang、8 个本地 JPEG、12 个语言首页和 560 个唯一 sitemap URL。 [译文 CI](https://github.com/jageros/travel/actions/runs/47013663820/job/143937614133) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- Saint-Gaudens National Historical Park、Theodore Roosevelt National Park 的 22 份已准备译文仍在本地交接分支，等待剩余额度和新鲜来源。最后一次全量来源报告 `2026-12-03T01:33:31.052Z` 覆盖 135 项，125 项匹配基线，9 项不可用，1 项证据冲突。
