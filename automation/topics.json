@@ -1435,6 +1435,95 @@
         "Crater Lake National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "great-egg-harbor-river",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start at the Warren E. Fox Nature Center or plan a separate paddle on a first Great Egg Harbor River visit?",
+      "brief": "Help a first-time visitor understand that the Great Egg Harbor is a river system with separately managed public access points. Contrast an easy nature-center or riverbank outing with a planned paddle. Point to the official directions for named access areas and tell readers to confirm both ends of a trip, local rules, water conditions and transport.",
+      "sources": [
+        "great-egg-harbor-river-overview",
+        "great-egg-harbor-river-visit",
+        "great-egg-harbor-river-highlights"
+      ],
+      "facts": [
+        "great-egg-harbor-river-overview-fact-1",
+        "great-egg-harbor-river-visit-fact-1",
+        "great-egg-harbor-river-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "New Jersey",
+      "location": "New Jersey",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "great-egg-harbor-river"
+      },
+      "queryAliases": [
+        "Great Egg Harbor River"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "allegheny-portage-railroad-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should I divide my first Allegheny Portage Railroad visit between the Summit Level exhibits and the separate Staple Bend Tunnel outing?",
+      "brief": "Explain how the Summit Level and Engine House exhibits show the railroad moving canal boats over the mountains. Distinguish the tunnel excursion and its separate trailhead from the main visitor center visit. Tell visitors to verify building schedules, access, trail conditions and the return leg.",
+      "sources": [
+        "allegheny-portage-railroad-national-historic-site-overview",
+        "allegheny-portage-railroad-national-historic-site-visit"
+      ],
+      "facts": [
+        "allegheny-portage-railroad-national-historic-site-overview-fact-1",
+        "allegheny-portage-railroad-national-historic-site-overview-fact-2",
+        "allegheny-portage-railroad-national-historic-site-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Pennsylvania",
+      "location": "Gallitzin",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "allegheny-portage-railroad-national-historic-site"
+      },
+      "queryAliases": [
+        "Allegheny Portage Railroad National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "roger-williams-national-memorial",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can I combine a visit to the Antram-Gray House with a short walk on the grounds of Roger Williams National Memorial?",
+      "brief": "Guide a compact downtown Providence visit to the Roger Williams National Memorial. Contrast the visitor center film and exhibits with outdoor waysides and the historic spring site, keep historical framing grounded, and direct readers to current visitor-center hours, parking rules and access.",
+      "sources": [
+        "roger-williams-national-memorial-overview",
+        "roger-williams-national-memorial-visit",
+        "roger-williams-national-memorial-highlights"
+      ],
+      "facts": [
+        "roger-williams-national-memorial-overview-fact-1",
+        "roger-williams-national-memorial-visit-fact-1",
+        "roger-williams-national-memorial-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Rhode Island",
+      "location": "Providence",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "roger-williams-national-memorial"
+      },
+      "queryAliases": [
+        "Roger Williams National Memorial"
+      ],
+      "priority": 0
     }
   ]
 }

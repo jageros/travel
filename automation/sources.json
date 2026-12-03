@@ -2615,6 +2615,149 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "great-egg-harbor-river-overview",
+      "url": "https://www.nps.gov/greg/index.htm",
+      "title": "Great Egg Harbor River overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "110e9de43714e247ae9d18bf3b436b6a6f28bb6041090b02cfa1253ee31ae9c7",
+      "facts": [
+        {
+          "id": "great-egg-harbor-river-overview-fact-1",
+          "statement": "The National Park Service provides a visitor guide about what to do and where to go at the river.",
+          "evidence": "Plan Your Visit Learn what to do and where to go when you visit!",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-egg-harbor-river-visit",
+      "url": "https://www.nps.gov/greg/planyourvisit/index.htm",
+      "title": "Great Egg Harbor River visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "ac9a8faee7a32434dd7c00bd0d741558ca1c164de149ddc04d115a1ea10cd134",
+      "facts": [
+        {
+          "id": "great-egg-harbor-river-visit-fact-1",
+          "statement": "Great Egg Harbor River is a river system in southern New Jersey.",
+          "evidence": "The Great Egg Harbor River is the name of an entire river system in southern New Jersey.",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-egg-harbor-river-highlights",
+      "url": "https://www.nps.gov/greg/planyourvisit/things2do.htm",
+      "title": "Great Egg Harbor River highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "b7993ca655e9d503b117a5b046606d40cbf8e4f0c8e7851807967bbf8b562a33",
+      "facts": [
+        {
+          "id": "great-egg-harbor-river-highlights-fact-1",
+          "statement": "The park service lists birdwatching, boating and kayaking among river activities.",
+          "evidence": "Biking, Bird Watching, Boating, Camping, Fishing, Hiking, Hunting, Kayaking",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "allegheny-portage-railroad-national-historic-site-overview",
+      "url": "https://www.nps.gov/alpo/index.htm",
+      "title": "Allegheny Portage Railroad National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "1628ccafba849a8e296f930c8c443ad7beed01346107f3f300a072e195760d28",
+      "facts": [
+        {
+          "id": "allegheny-portage-railroad-national-historic-site-overview-fact-1",
+          "statement": "Engine House No. 6 Exhibit Shelter is a replica of the building that housed the stationary steam engines.",
+          "evidence": "a replica of the building that housed stationary steam engines",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        },
+        {
+          "id": "allegheny-portage-railroad-national-historic-site-overview-fact-2",
+          "statement": "The historic Lemon House operated as a tavern in the railroad era.",
+          "evidence": "operated as a tavern during the days of the Allegheny Portage Railroad",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "allegheny-portage-railroad-national-historic-site-visit",
+      "url": "https://www.nps.gov/alpo/planyourvisit/index.htm",
+      "title": "Allegheny Portage Railroad National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "0b553e02d7955bde17df2ff27b9c208c9e871967d552c433752ec6f593dc56dd",
+      "facts": [
+        {
+          "id": "allegheny-portage-railroad-national-historic-site-visit-fact-1",
+          "statement": "The railroad used inclines to move canal boats over the Allegheny Mountains.",
+          "evidence": "provided a unique engineering solution for transporting canal boats across the mountains",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "roger-williams-national-memorial-overview",
+      "url": "https://www.nps.gov/rowi/index.htm",
+      "title": "Roger Williams National Memorial overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "64633f612236b412cf98d4f1d6da7ebf969173c4853608c066fc55f57898e978",
+      "facts": [
+        {
+          "id": "roger-williams-national-memorial-overview-fact-1",
+          "statement": "The memorial visitor center has exhibits and a short film.",
+          "evidence": "The visitor center has exhibits, a short film, restrooms, bookshop, and rangers to provide information.",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "roger-williams-national-memorial-visit",
+      "url": "https://www.nps.gov/rowi/planyourvisit/index.htm",
+      "title": "Roger Williams National Memorial visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "e3cb6da2946a83e4e411ba1c4bc71225884cb8fcb968450c86bb7670d9756696",
+      "facts": [
+        {
+          "id": "roger-williams-national-memorial-visit-fact-1",
+          "statement": "Roger Williams National Memorial is in downtown Providence, Rhode Island.",
+          "evidence": "Roger Williams National Memorial is located in downtown Providence, Rhode Island.",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "roger-williams-national-memorial-highlights",
+      "url": "https://www.nps.gov/rowi/planyourvisit/things2do.htm",
+      "title": "Roger Williams National Memorial highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-03",
+      "contentHash": "fda020ff13201f6ed175162232e1776a8e3b7dc2f307bc517d651b5da85886f0",
+      "facts": [
+        {
+          "id": "roger-williams-national-memorial-highlights-fact-1",
+          "statement": "The memorial’s paved walkway has historical exhibit panels.",
+          "evidence": "Along the paved walkway, exhibit panels reveal the historical landscape",
+          "checkedAt": "2026-12-03",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
