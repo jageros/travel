@@ -109,7 +109,7 @@
     "errors": [
       "bart-sfo: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -117,7 +117,7 @@
     "errors": [
       "bart-advisories: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -125,7 +125,7 @@
     "errors": [
       "bart-paying-fare: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -133,7 +133,7 @@
     "errors": [
       "bart-tap-and-ride: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -141,7 +141,7 @@
     "errors": [
       "bart-schedules: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -149,7 +149,7 @@
     "errors": [
       "bart-official-app: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -188,7 +188,7 @@
       "Fact requires current verification: sausalito-bus-return-manual",
       "Fact requires current verification: sausalito-ferry-daytype-manual"
     ],
-    "detectedAt": "2026-12-03T01:27:36.080Z"
+    "detectedAt": "2026-12-03T01:33:30.779Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -210,7 +210,7 @@
       "Fact requires current verification: bart-youth-fare-eligibility",
       "Fact requires current verification: clipper-youth-birth-date-proof"
     ],
-    "detectedAt": "2026-12-03T01:27:36.080Z"
+    "detectedAt": "2026-12-03T01:33:30.779Z"
   },
   {
     "slug": "sfo-late-arrival-transit-fallbacks",
@@ -223,7 +223,7 @@
       "Fact requires current verification: bart-planner-planned-delays",
       "Fact requires current verification: bart-app-last-train-lookup"
     ],
-    "detectedAt": "2026-12-03T01:27:36.080Z"
+    "detectedAt": "2026-12-03T01:33:30.779Z"
   },
   {
     "slug": "sf-contactless-transit-payment-declined",
@@ -239,7 +239,7 @@
       "Fact requires current verification: bart-contactless-agent-help",
       "Fact requires current verification: bart-clipper-payment-alternative"
     ],
-    "detectedAt": "2026-12-03T01:27:36.080Z"
+    "detectedAt": "2026-12-03T01:33:30.779Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -279,7 +279,7 @@
     "errors": [
       "clipper-contactless: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -287,7 +287,7 @@
     "errors": [
       "clipper-youth-senior: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -295,7 +295,7 @@
     "errors": [
       "clipper-ways-to-pay: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -326,7 +326,7 @@
     "errors": [
       "brown-v-board-of-education-national-historical-park-visit: changed"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "source-monitor",
@@ -334,7 +334,7 @@
     "errors": [
       "brown-v-board-of-education-national-historical-park-visit-fact-1: registered evidence was not found in the current source"
     ],
-    "detectedAt": "2026-12-03T01:27:36.354Z"
+    "detectedAt": "2026-12-03T01:33:31.052Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -347,6 +347,6 @@
       "Fact requires current verification: bart-elevator-alternative-lookup",
       "Fact requires current verification: bart-planner-planned-delays"
     ],
-    "detectedAt": "2026-12-03T01:27:36.080Z"
+    "detectedAt": "2026-12-03T01:33:30.779Z"
   }
 ]

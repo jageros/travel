@@ -292,6 +292,12 @@
       "publishedAt": "2026-12-03T01:28:19.554Z",
       "contentSha256": "5fdf2beb0a35973225efd69e0896b8f8dbe3ba42085fd24303b3513d2e28eb29",
       "manualApproval": false
+    },
+    {
+      "slug": "crater-lake-national-park",
+      "publishedAt": "2026-12-03T01:34:27.779Z",
+      "contentSha256": "cd8f0d99cc980e402025ae2a766e0f86f23273da3e1a66577194515637693b3a",
+      "manualApproval": false
     }
   ]
 }
