@@ -280,6 +280,12 @@
       "publishedAt": "2026-12-02T01:29:46.106Z",
       "contentSha256": "0ffb53d832cfa7bcb6e9f14bc34d7cb60110d6b79782de79fa78f61b1e47f012",
       "manualApproval": false
+    },
+    {
+      "slug": "cuyahoga-valley-national-park",
+      "publishedAt": "2026-12-03T01:24:09.338Z",
+      "contentSha256": "728c709045bd88c6057a5c1b82293896f5bcb2813927089e21c15de0fa1df0a6",
+      "manualApproval": false
     }
   ]
 }
