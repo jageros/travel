@@ -211,3 +211,18 @@
 - 译文 `b5d521a` 发布 Brices Cross Roads、Gateway Arch 和 Carlsbad Caverns 的 33 份译文。341 份译文校验与 168 项测试通过，生产与预览分别核验 511、517 页。在线检查覆盖 36 个攻略地址、双向 hreflang、6 个本地 JPEG、12 个语言首页及 510 个唯一 sitemap URL。各语言首页首屏指向 Carlsbad Caverns。 [译文 CI](https://github.com/jageros/travel/actions/runs/46566494549/job/142366658788) · [sitemap](https://www.cedartrips.com/sitemap.xml)
 - 现有定时任务保持北京时间每日 09:15。每轮首先恢复未完成的部署，按目标提交及最新检查记录追踪状态；临时或日志暂不可达的失败按限额重跑，并记录检查点。复现的代码故障按受保护 PR 修复。 [恢复流程](../automation.md#recover-an-interrupted-deployment)
 - 最新全量来源报告捕获于 `2026-12-01T03:00:00.950Z`，126 项中 116 项匹配基线，9 项 BART/Clipper 来源返回 403，布朗诉教育委员会国家历史公园的既有证据冲突继续保留。补稿单独核验并登记九项 NPS 来源。
+
+## 2026-12-02 每日发布与部署等待
+
+- Saint-Gaudens（`6ef2ca8`）与 Cape Hatteras（`d4621bb`）完成 GitHub、Cloudflare 和正式站验收。Cape Hatteras 的页面及图片短暂出现 404，使用原地址复测后均恢复。 [Saint-Gaudens](https://www.cedartrips.com/destinations/saint-gaudens-national-historical-park/) · [Cape Hatteras](https://www.cedartrips.com/destinations/cape-hatteras-national-seashore/)
+- Theodore Roosevelt（`e0ab467`）使用原 Git 身份通过 GitHub 官方 SSH 443 入口送达 `main`，本地 168 项测试、生产 514 页、预览 517 页及 GitHub CI 通过。账本已计入当日第三个英文名额。 [发布 CI](https://github.com/jageros/travel/actions/runs/46794217076/job/143164149690)
+- 北京时间 10:40:44（`2026-12-02T02:40:44.482Z`），GitHub 的 Cloudflare 检查套件 `126554368918` 排队已超过 20 分钟，仍无 Cloudflare check run 或构建 ID。Cloudflare 仪表盘的最新部署仍为 Cape Hatteras，Theodore Roosevelt 正式地址返回 404，sitemap 有 512 个唯一地址。GitHub 页面只提供 GitHub Actions 的重跑，Cloudflare 历史中暂无对应构建可重跑。 [目标检查](https://github.com/jageros/travel/commit/e0ab46760575eee4315d4789b757e09ea860b70c/checks) · [sitemap](https://www.cedartrips.com/sitemap.xml)
+- 33 份译文、3 篇补稿及 1 篇备用稿已保存在候选目录。隔离副本中 33 份译文和 3 篇补稿通过流水线，168 项测试和生产 547 页、预览 553 页静态检查通过。正式补稿及译文尚待原提交通过部署和正式页验收。
+- 本轮全量来源抓取在 `2026-12-02T01:26:11.708Z` 完成。135 项中 119 项匹配基线、15 项不可用，1 项 Brown v. Board 访客页证据冲突。六项新连接失败随后定向复测，均匹配基线。定时任务已加入线上短暂 404 与 Git 连接中断的恢复步骤。
+- 11 月 30 日 Gateway Arch 原失败构建的仪表盘日志现已可读。日志结束于初始化成功，未记录克隆、安装、构建或部署步骤，详细故障原因未披露。 [原构建](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/41b700be-d575-4389-877a-99aa04d84294)
+
+## 2026-12-03 Cloudflare 构建触发排查
+
+- Cloudflare 公告确认，12 月 2 日北京时间 10:20–10:30 的内部故障阻止了 Pages 和 Workers Builds 的 webhook 触发。Theodore Roosevelt 提交 `e0ab467` 的 Cloudflare 检查套件在 10:19:58 创建，随后无构建记录。这与故障窗口和症状吻合。公告未确认单次投递。 [Cloudflare 事故记录](https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej)
+- 12 月 3 日复核时，GitHub CI 已通过，Cloudflare 套件 `126554368918` 仍排队且含零项检查。仪表盘已连接 `jageros/travel` 的 `main`，构建开启，监视路径含 `*`，无部署挂钩。GitHub 仓库没有自管 webhook 可重放。正式站最新仍为 Cape Hatteras，Theodore Roosevelt URL 返回 404，sitemap 有 512 项。 [目标检查](https://github.com/jageros/travel/commit/e0ab46760575eee4315d4789b757e09ea860b70c/checks) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 将故障证据与接续记录交付至 `main`，并使用正常的 Git 集成验证下一次构建。编辑、来源、代码、部署配置和账本维持原提交版本。后续发布、补稿和译文等待正式部署及线上验收。

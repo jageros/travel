@@ -1,6 +1,6 @@
 # Cedar Trips 接下来做什么
 
-计划维护日期：2026-12-01。以 **2026-10-20 首发**为经营起点。先重新核对 [当前交接](README.md) 中的日期快照。
+计划维护日期：2026-12-03。以 **2026-10-20 首发**为经营起点。先重新核对 [当前交接](README.md) 中的日期快照。
 
 ## 首期美国景点
 
@@ -20,7 +20,7 @@
 3. 每次补稿单独提交，核对生产与预览构建、CI、Cloudflare、待发路由和 sitemap 排除情况。正式发布后检查页面、图片、canonical 和 sitemap，并核对首页首屏是否已更新为最新景点。译文上线后核对对应语言的首页入口。
 4. 照片许可、证据、动态事实或构建未通过时保留阻塞。现有 Search Console 导入是历史数据，当前仍依赖真实 CSV 获取新观测。
 
-下一轮按当日来源和账本配额择优。12 月 1 日收工时有 Saint-Gaudens、Cape Hatteras、Theodore Roosevelt、Cuyahoga Valley、Chickasaw 和 Crater Lake 六篇待发景点稿。先按 [恢复流程](../automation.md#recover-an-interrupted-deployment) 核对是否有后续待验收提交。布朗诉教育委员会国家历史公园的访客页证据冲突继续待核验。
+先确认包含 Theodore Roosevelt 原发布内容的正式部署，核对页面、图片、canonical、首页和 sitemap。按现行账本继续发布。待发队列有 Cuyahoga Valley、Chickasaw 和 Crater Lake。已验证的补稿与译文素材保存在本地接续分支 `codex/editorial-hold-2026-12-02`。布朗诉教育委员会国家历史公园的访客页证据冲突继续待核验。
 
 ## 多语言上线与维护
 
