@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "chickasaw-national-recreation-area"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-01"
 "checkedAt": "2026-12-01"
+"publishedAt": "2026-12-03"
 ---
 
 ## Why this place is worth visiting
