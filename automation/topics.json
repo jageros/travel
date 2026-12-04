@@ -1524,6 +1524,97 @@
         "Roger Williams National Memorial"
       ],
       "priority": 0
+    },
+    {
+      "slug": "congaree-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start on the Boardwalk Trail or plan a separate Cedar Creek paddle on a first visit to Congaree National Park?",
+      "brief": "Help a first-time visitor near Hopkins choose a boardwalk outing in the bottomland forest or a separate canoe or kayak trip on Cedar Creek. Compare what visitors can see and what each outing requires. Direct readers to current trail and flood conditions and to creek-specific guidance without promising access.",
+      "sources": [
+        "congaree-national-park-overview",
+        "congaree-national-park-visit",
+        "congaree-national-park-highlights"
+      ],
+      "facts": [
+        "congaree-national-park-overview-fact-1",
+        "congaree-national-park-visit-fact-1",
+        "congaree-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "South Carolina",
+      "location": "Hopkins",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "congaree-national-park"
+      },
+      "queryAliases": [
+        "Congaree National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "badlands-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Where should I stop on a first Badlands Loop Road drive, and when is Fossil Exhibit Trail worth adding?",
+      "brief": "Help a first-time visitor decide which types of Badlands Loop Road overlooks to pair and whether to spend part of the outing at Fossil Exhibit Trail. Keep the drive flexible, give practical viewing choices and verify road conditions, access and weather with official sources. Avoid claiming that roads, stops or trails are currently open.",
+      "sources": [
+        "badlands-national-park-overview",
+        "badlands-national-park-visit",
+        "badlands-national-park-highlights"
+      ],
+      "facts": [
+        "badlands-national-park-overview-fact-1",
+        "badlands-national-park-visit-fact-1",
+        "badlands-national-park-highlights-fact-1",
+        "badlands-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "South Dakota",
+      "location": "Interior",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "badlands-national-park"
+      },
+      "queryAliases": [
+        "Badlands National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "great-smoky-mountains-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I spend a first visit on the Tennessee side of Great Smoky Mountains National Park at Cades Cove or in the Sugarlands area?",
+      "brief": "Help first-time Tennessee-side visitors choose a Cades Cove scenic loop with a few deliberate stops or an outing based around the Sugarlands Visitor Center and a nearby trail. Acknowledge that the park spans Tennessee and North Carolina. Confirm vehicle access, trail closures and parking rules with the National Park Service instead of listing an unverified schedule.",
+      "sources": [
+        "great-smoky-mountains-national-park-overview",
+        "great-smoky-mountains-national-park-visit",
+        "great-smoky-mountains-national-park-highlights"
+      ],
+      "facts": [
+        "great-smoky-mountains-national-park-overview-fact-1",
+        "great-smoky-mountains-national-park-visit-fact-1",
+        "great-smoky-mountains-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Tennessee",
+      "location": "Cades Cove",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "great-smoky-mountains-national-park"
+      },
+      "queryAliases": [
+        "Great Smoky Mountains National Park"
+      ],
+      "priority": 0
     }
   ]
 }

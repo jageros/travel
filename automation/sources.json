@@ -2758,6 +2758,166 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "congaree-national-park-overview",
+      "url": "https://www.nps.gov/cong/index.htm",
+      "title": "Congaree National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "707222b7843293a31fcd8085dd83afa8a2ed42b7d6b89a3a629937c732d52770",
+      "facts": [
+        {
+          "id": "congaree-national-park-overview-fact-1",
+          "statement": "The park’s overview directs visitors looking to canoe or kayak to Cedar Creek.",
+          "evidence": "Canoe and Kayak Adventures Journey into the heart of the park on Cedar Creek.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "congaree-national-park-visit",
+      "url": "https://www.nps.gov/cong/planyourvisit/index.htm",
+      "title": "Congaree National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "ac7699bd3ec585e7889447bf26f49946831b5c85e4859f7175eb3b81d24099c8",
+      "facts": [
+        {
+          "id": "congaree-national-park-visit-fact-1",
+          "statement": "The boardwalk connects with other trails in the Congaree floodplain.",
+          "evidence": "The boardwalk loop trail provides access to Weston Lake and other trails that wind through the Congaree floodplain.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "congaree-national-park-highlights",
+      "url": "https://www.nps.gov/cong/planyourvisit/things2do.htm",
+      "title": "Congaree National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "e853586e2bbfe87423aa37b1de52f10aa1384b7057c6c90f2439fc659ea98a60",
+      "facts": [
+        {
+          "id": "congaree-national-park-highlights-fact-1",
+          "statement": "The park presents a boardwalk stroll and a Cedar Creek canoe trip as two different ways to visit.",
+          "evidence": "a short stroll on the boardwalk or taking a canoe trip down Cedar Creek",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "badlands-national-park-overview",
+      "url": "https://www.nps.gov/badl/index.htm",
+      "title": "Badlands National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "9cae268324448472f29b71301d90385f36f25b8b1a8e0db41ed20d4ae78306c3",
+      "facts": [
+        {
+          "id": "badlands-national-park-overview-fact-1",
+          "statement": "Badlands National Park protects mixed-grass prairie as well as its geologic formations.",
+          "evidence": "The Badlands host an expanse mixed-grass prairie with plenty to explore.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "badlands-national-park-visit",
+      "url": "https://www.nps.gov/badl/planyourvisit/index.htm",
+      "title": "Badlands National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "af3cb513c6977d415c5862e099e80a710d666c9a2d57367672fb9bd862268392",
+      "facts": [
+        {
+          "id": "badlands-national-park-visit-fact-1",
+          "statement": "The park’s visit planner describes hiking, driving on paved and unpaved roads, and camping.",
+          "evidence": "The park offers a variety of activities -- from hiking, to paved and unpaved roads, to camping!",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "badlands-national-park-highlights",
+      "url": "https://www.nps.gov/badl/planyourvisit/things2do.htm",
+      "title": "Badlands National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "e894a225f2d6d9a45a3ab8db7e4d69bd74ee3e7d80a4271c4967f1446ae7d2a4",
+      "facts": [
+        {
+          "id": "badlands-national-park-highlights-fact-1",
+          "statement": "The National Park Service suggests driving Badlands Loop Road as one way to visit the park.",
+          "evidence": "Drive the Badlands Loop Road and keep an eye out for wildlife!",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        },
+        {
+          "id": "badlands-national-park-highlights-fact-2",
+          "statement": "The park lists Fossil Exhibit Trail as a family hiking option.",
+          "evidence": "hike Fossil Exhibit Trail, a great place for little ones to explore.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-smoky-mountains-national-park-overview",
+      "url": "https://www.nps.gov/grsm/index.htm",
+      "title": "Great Smoky Mountains National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "05b61b50a71830f94a0b00306ba3761d6cf32cd2050e17f1a09b1341eb78d16c",
+      "facts": [
+        {
+          "id": "great-smoky-mountains-national-park-overview-fact-1",
+          "statement": "Cades Cove is a mountain-ringed valley south of Townsend, Tennessee.",
+          "evidence": "A scenic valley surrounded on all sides by mountains south of Townsend, Tennessee.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-smoky-mountains-national-park-visit",
+      "url": "https://www.nps.gov/grsm/planyourvisit/index.htm",
+      "title": "Great Smoky Mountains National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "bcd6727278e6fd1938abc23e3258002c059a875576a5bc2265c00ebe748daefe",
+      "facts": [
+        {
+          "id": "great-smoky-mountains-national-park-visit-fact-1",
+          "statement": "The park extends into Tennessee and North Carolina.",
+          "evidence": "divided almost evenly between Tennessee and North Carolina.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-smoky-mountains-national-park-highlights",
+      "url": "https://www.nps.gov/grsm/planyourvisit/placestogo.htm",
+      "title": "Great Smoky Mountains National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-04",
+      "contentHash": "449074f821f016ed6de83bd5512f47f7afa256e0f55aeaf808378d3f0e63ebd7",
+      "facts": [
+        {
+          "id": "great-smoky-mountains-national-park-highlights-fact-1",
+          "statement": "Sugarlands is a gateway near Gatlinburg, Tennessee, with trails to streams.",
+          "evidence": "Sugarlands is the northern gateway to the Smokies near Gatlinburg, Tennessee. Several trails lead to peaceful streams and more.",
+          "checkedAt": "2026-12-04",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
