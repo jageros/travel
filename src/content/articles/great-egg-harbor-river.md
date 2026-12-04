@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "great-egg-harbor-river"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-03"
 "checkedAt": "2026-12-03"
+"publishedAt": "2026-12-04"
 ---
 
 ## Why this place is worth visiting

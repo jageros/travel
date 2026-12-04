@@ -298,6 +298,12 @@
       "publishedAt": "2026-12-03T01:34:27.779Z",
       "contentSha256": "cd8f0d99cc980e402025ae2a766e0f86f23273da3e1a66577194515637693b3a",
       "manualApproval": false
+    },
+    {
+      "slug": "great-egg-harbor-river",
+      "publishedAt": "2026-12-04T02:56:56.158Z",
+      "contentSha256": "752f57c89b03e04b2c5cb461c1071d6005aab7b43575217c8a05f55edd500d30",
+      "manualApproval": false
     }
   ]
 }
