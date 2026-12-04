@@ -1,6 +1,13 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-03，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-04，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-04 定时任务结果
+
+- 依次发布 Great Egg Harbor River（`0ef3ee0`）、Allegheny Portage Railroad National Historic Site（`74873cc`）、Roger Williams National Memorial（`6f07a99`），用完北京时间当天三个英文名额。逐篇核对 GitHub CI、Cloudflare、正式页、配图、canonical、英文首页和 sitemap。 [Great Egg Harbor River CI](https://github.com/jageros/travel/actions/runs/47255581759/job/144781908048) · [Allegheny Portage Railroad National Historic Site CI](https://github.com/jageros/travel/actions/runs/47256299868/job/144784317163) · [Roger Williams National Memorial CI](https://github.com/jageros/travel/actions/runs/47256997678/job/144786679282)
+- 补稿 `11cf9e5` 将 Badlands National Park、Congaree National Park、Great Smoky Mountains National Park 加入待发队列。核验 9 项 NPS 来源和 3 张 Commons 实景照片，队列现有 3 篇。待发地址返回 404，sitemap 排除各语言待发地址。 [补稿 CI](https://github.com/jageros/travel/actions/runs/47257475575/job/144788315584)
+- 译文 `ba55a59` 为 Allegheny Portage Railroad National Historic Site、Great Egg Harbor River、Roger Williams National Memorial、Saint-Gaudens National Historical Park 上线 44 份译文，429 份译文校验和 168 项测试通过。生产与预览分别核验 608、611 页。正式检查覆盖 48 个攻略地址、双向 hreflang、8 个 JPEG、12 个语言首页和 607 个唯一 sitemap URL。 [译文 CI](https://github.com/jageros/travel/actions/runs/47257885243/job/144789704970) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- Theodore Roosevelt National Park 的 11 份已准备译文保留在本地接续分支，等待下轮额度。最后一次全量来源报告 `2026-12-04T03:06:47.270Z` 覆盖 143 项，133 项匹配基线，9 项不可用，1 项证据冲突。
 
 ### 2026-12-03 部署恢复与定时任务结果
 
