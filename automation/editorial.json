@@ -310,6 +310,12 @@
       "publishedAt": "2026-12-04T03:02:46.189Z",
       "contentSha256": "4f335f1e60ef943152e6cbb7db7dea1861ad51911b920d58fd46dc39ce0d2a0a",
       "manualApproval": false
+    },
+    {
+      "slug": "roger-williams-national-memorial",
+      "publishedAt": "2026-12-04T03:08:12.109Z",
+      "contentSha256": "ca849d3b73c7ea8f7a19b203afe68272661c4bf84573a04ba4ed28703dad8844",
+      "manualApproval": false
     }
   ]
 }
