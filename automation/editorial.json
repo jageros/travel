@@ -304,6 +304,12 @@
       "publishedAt": "2026-12-04T02:56:56.158Z",
       "contentSha256": "752f57c89b03e04b2c5cb461c1071d6005aab7b43575217c8a05f55edd500d30",
       "manualApproval": false
+    },
+    {
+      "slug": "allegheny-portage-railroad-national-historic-site",
+      "publishedAt": "2026-12-04T03:02:46.189Z",
+      "contentSha256": "4f335f1e60ef943152e6cbb7db7dea1861ad51911b920d58fd46dc39ce0d2a0a",
+      "manualApproval": false
     }
   ]
 }
