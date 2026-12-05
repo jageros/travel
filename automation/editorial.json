@@ -322,6 +322,12 @@
       "publishedAt": "2026-12-05T01:22:05.513Z",
       "contentSha256": "68e97a340d844760db21438458bc260f2756335ee17bb7c5f3ced24fd4cf1b05",
       "manualApproval": false
+    },
+    {
+      "slug": "badlands-national-park",
+      "publishedAt": "2026-12-05T01:27:16.320Z",
+      "contentSha256": "eac863c5c4f8da6ef4e0c01563fa8f3c6b680c2f4923519ffe8acb76e011b3f6",
+      "manualApproval": false
     }
   ]
 }
