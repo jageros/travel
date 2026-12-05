@@ -316,6 +316,12 @@
       "publishedAt": "2026-12-04T03:08:12.109Z",
       "contentSha256": "ca849d3b73c7ea8f7a19b203afe68272661c4bf84573a04ba4ed28703dad8844",
       "manualApproval": false
+    },
+    {
+      "slug": "congaree-national-park",
+      "publishedAt": "2026-12-05T01:22:05.513Z",
+      "contentSha256": "68e97a340d844760db21438458bc260f2756335ee17bb7c5f3ced24fd4cf1b05",
+      "manualApproval": false
     }
   ]
 }
