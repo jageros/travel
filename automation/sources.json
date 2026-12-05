@@ -1078,7 +1078,7 @@
       "title": "Acadia National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-05",
-      "contentHash": "e8b90ae63b5a7ef1642a9a0d1b14bf1f08fe38b387164b49a0c6b93c1d50a3e3",
+      "contentHash": "ec1d67e1bb32834ec91ca25df492dc56e01ae52126ed540d96c2de433bb5dae8",
       "facts": [
         {
           "id": "acadia-national-park-overview-fact-1",
@@ -1378,7 +1378,7 @@
       "title": "Lincoln Home National Historic Site overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-05",
-      "contentHash": "f52d1b77ec69330a47bd45a39c9bd00a6c1e293f7006568cb7d5a98f40e2e07b",
+      "contentHash": "e88062f88f923f1b1fc8810bfdba75aefa3e63f1e17a462498260449ad7f58ff",
       "facts": [
         {
           "id": "lincoln-home-national-historic-site-overview-fact-1",
@@ -1871,7 +1871,7 @@
       "title": "Isle Royale National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-05",
-      "contentHash": "79a353748da4277bdab904c994a668c906081cc2740b8376442ee962d7800ddd",
+      "contentHash": "7da01ee0b8870e4c091d347f93fcd981ef66ba37b61f639ff42ec3aeac5f8bd9",
       "facts": [
         {
           "id": "isle-royale-national-park-overview-fact-1",
@@ -2168,7 +2168,7 @@
       "title": "Brices Cross Roads National Battlefield Site overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-05",
-      "contentHash": "3a101d204def7e8494e6957b8fbeb61d448d537186f294b7aed64ebc187b004c",
+      "contentHash": "659523d801d75be0cbc0ae1fb32e5a2dbe065eb9d762f54187729b71b3a8aa57",
       "facts": [
         {
           "id": "brices-cross-roads-national-battlefield-site-overview-fact-1",

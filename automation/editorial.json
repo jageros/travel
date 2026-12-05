@@ -328,6 +328,12 @@
       "publishedAt": "2026-12-05T01:27:16.320Z",
       "contentSha256": "eac863c5c4f8da6ef4e0c01563fa8f3c6b680c2f4923519ffe8acb76e011b3f6",
       "manualApproval": false
+    },
+    {
+      "slug": "great-smoky-mountains-national-park",
+      "publishedAt": "2026-12-05T01:33:03.781Z",
+      "contentSha256": "343a5355f0f999111384401119ba3bdb8b6b2bd67a058d4bdff94a3c5620af99",
+      "manualApproval": false
     }
   ]
 }

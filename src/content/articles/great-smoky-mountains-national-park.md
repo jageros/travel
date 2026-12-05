@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "great-smoky-mountains-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-04"
 "checkedAt": "2026-12-04"
+"publishedAt": "2026-12-05"
 ---
 
 ## Why this place is worth visiting
