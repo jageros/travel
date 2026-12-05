@@ -1615,6 +1615,96 @@
         "Great Smoky Mountains National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "big-bend-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Which west-side Big Bend National Park stops should I make on Ross Maxwell Scenic Drive before deciding whether to hike Santa Elena Canyon?",
+      "brief": "Guide a first visit to the west side of Big Bend around scenic views on the paved Ross Maxwell drive, the history at Castolon and an optional Santa Elena Canyon hike. Explain the variable Terlingua Creek crossing, and verify current conditions, travel time, heat and return route with the park.",
+      "sources": [
+        "big-bend-national-park-overview",
+        "big-bend-national-park-visit",
+        "big-bend-national-park-highlights"
+      ],
+      "facts": [
+        "big-bend-national-park-overview-fact-1",
+        "big-bend-national-park-visit-fact-1",
+        "big-bend-national-park-highlights-fact-1",
+        "big-bend-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Texas",
+      "location": "Castolon",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "big-bend-national-park"
+      },
+      "queryAliases": [
+        "Big Bend National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "arches-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should a first visit to Arches National Park start with Double Arch in the Windows Section or the distant Delicate Arch viewpoint?",
+      "brief": "Help visitors who want to see natural arches near Moab choose between the clustered rock features around Double Arch in the Windows Section and the separate Lower Delicate Arch Viewpoint. Explain the distinct views, verify the paths and avoid suggesting the viewpoint connects with the longer Delicate Arch hike.",
+      "sources": [
+        "arches-national-park-overview",
+        "arches-national-park-visit",
+        "arches-national-park-highlights"
+      ],
+      "facts": [
+        "arches-national-park-overview-fact-1",
+        "arches-national-park-visit-fact-1",
+        "arches-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Utah",
+      "location": "Moab",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "arches-national-park"
+      },
+      "queryAliases": [
+        "Arches National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "marsh-billings-rockefeller-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I plan a first Marsh-Billings-Rockefeller visit around a mansion tour or a walk on the Mount Tom carriage roads?",
+      "brief": "Help visitors to Woodstock choose between a mansion and grounds visit for the history of conservation and a walk in the Mount Tom Forest for the story in the landscape. Link current reservations, seasonal services, grooming restrictions and trail access. Distinguish the separate Billings Farm and Museum, which shares general parking.",
+      "sources": [
+        "marsh-billings-rockefeller-national-historical-park-overview",
+        "marsh-billings-rockefeller-national-historical-park-visit"
+      ],
+      "facts": [
+        "marsh-billings-rockefeller-national-historical-park-overview-fact-1",
+        "marsh-billings-rockefeller-national-historical-park-visit-fact-1",
+        "marsh-billings-rockefeller-national-historical-park-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Vermont",
+      "location": "Woodstock",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "marsh-billings-rockefeller-national-historical-park"
+      },
+      "queryAliases": [
+        "Marsh - Billings - Rockefeller National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }

@@ -2918,6 +2918,156 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "big-bend-national-park-overview",
+      "url": "https://www.nps.gov/bibe/index.htm",
+      "title": "Big Bend National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "f2ecd4424202e44cec7fd8bb0544ae2fa50414da3cd7d3f90a3e5db0bb6c5da3",
+      "facts": [
+        {
+          "id": "big-bend-national-park-overview-fact-1",
+          "statement": "The park offers scenic drives on both paved and dirt roads.",
+          "evidence": "Paved highways and dirt roads provide access to an incredible array of experiences.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "big-bend-national-park-visit",
+      "url": "https://www.nps.gov/bibe/planyourvisit/index.htm",
+      "title": "Big Bend National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "55ab9f0ad111e90fbfe3dde763f38481e8b631acca28cc789b931ce8d1e52962",
+      "facts": [
+        {
+          "id": "big-bend-national-park-visit-fact-1",
+          "statement": "The Panther Junction Visitor Center offers orientation materials and exhibits.",
+          "evidence": "For information, orientation, exhibits, park video, maps, books, and free brochures",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "big-bend-national-park-highlights",
+      "url": "https://www.nps.gov/bibe/planyourvisit/placestogo.htm",
+      "title": "Big Bend National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "ba94a3c87905ebda293e6580be3cfe1cdc685c8db99fc1ebefa69416070dd39f",
+      "facts": [
+        {
+          "id": "big-bend-national-park-highlights-fact-1",
+          "statement": "The Castolon Historic District includes exhibits and historic adobe buildings.",
+          "evidence": "through exhibits and historic adobe buildings.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        },
+        {
+          "id": "big-bend-national-park-highlights-fact-2",
+          "statement": "Ross Maxwell Scenic Drive provides access to hikes and scenic overlooks on the west side.",
+          "evidence": "Ross Maxwell Scenic Drive is the backbone of this part of the park and provides access to numerous hikes and scenic overlooks.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "arches-national-park-overview",
+      "url": "https://www.nps.gov/arch/index.htm",
+      "title": "Arches National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "d5a7aaa3f3bef89ee54f9b3e6179c30c084b4ae546777c42f25ec63e3e8bb43b",
+      "facts": [
+        {
+          "id": "arches-national-park-overview-fact-1",
+          "statement": "The National Park Service provides an Arches planning guide with maps, hiking and accessibility information.",
+          "evidence": "A mobile friendly guide to visiting Arches with a map, information about hikes, camping, accessibility, ranger programs, and more.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "arches-national-park-visit",
+      "url": "https://www.nps.gov/arch/planyourvisit/index.htm",
+      "title": "Arches National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "be60154535f3ee9088a827cd67b9ffec7aa0b6eb226ec3b58181c5e9a5effa4f",
+      "facts": [
+        {
+          "id": "arches-national-park-visit-fact-1",
+          "statement": "Arches National Park contains natural stone arches, pinnacles, rock fins and balanced rocks.",
+          "evidence": "natural stone arches, hundreds of soaring pinnacles, massive rock fins, and giant balanced rocks.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "arches-national-park-highlights",
+      "url": "https://www.nps.gov/arch/planyourvisit/placestogo.htm",
+      "title": "Arches National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "5dbb0369686dcec6609380b011925599a9857aae8c6993989f8367ee61380e9a",
+      "facts": [
+        {
+          "id": "arches-national-park-highlights-fact-1",
+          "statement": "The Windows Section includes Double Arch, Turret Arch and the North and South Windows.",
+          "evidence": "Visit Double Arch, Turret Arch, and North and South windows",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "marsh-billings-rockefeller-national-historical-park-overview",
+      "url": "https://www.nps.gov/mabi/index.htm",
+      "title": "Marsh - Billings - Rockefeller National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "b7d44a149f9e209d24ec7da6621774eabc9c96bef85523b5e74192fb9fc07e13",
+      "facts": [
+        {
+          "id": "marsh-billings-rockefeller-national-historical-park-overview-fact-1",
+          "statement": "The park interprets conservation history and changes in land stewardship.",
+          "evidence": "tells the story of conservation history and the evolving nature of land stewardship.",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "marsh-billings-rockefeller-national-historical-park-visit",
+      "url": "https://www.nps.gov/mabi/planyourvisit/index.htm",
+      "title": "Marsh - Billings - Rockefeller National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-05",
+      "contentHash": "ec89e1d210dea181adbd9c362632458c541b39d06bef9c86044aee3fb56d4959",
+      "facts": [
+        {
+          "id": "marsh-billings-rockefeller-national-historical-park-visit-fact-1",
+          "statement": "General parking for the park is shared with Billings Farm & Museum.",
+          "evidence": "General parking is shared with the Billings Farm & Museum",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        },
+        {
+          "id": "marsh-billings-rockefeller-national-historical-park-visit-fact-2",
+          "statement": "The Pogue is a pond on Mount Tom.",
+          "evidence": "at the Pogue, a pond on Mount Tom",
+          "checkedAt": "2026-12-05",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
