@@ -3068,6 +3068,159 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "shenandoah-national-park-overview",
+      "url": "https://www.nps.gov/shen/index.htm",
+      "title": "Shenandoah National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "7c4b7856b0f4b9d4004764489e8961a521b9df689bcbac439361f51b28db8195",
+      "facts": [
+        {
+          "id": "shenandoah-national-park-overview-fact-1",
+          "statement": "The park describes hundreds of miles of hiking trails.",
+          "evidence": "Hiking There are 500 miles of trail to discover.",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "shenandoah-national-park-visit",
+      "url": "https://www.nps.gov/shen/planyourvisit/index.htm",
+      "title": "Shenandoah National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "bd97ee04e845c3b17705557f0a1dea6906ffaec09d6ce83dd5555653abb6978b",
+      "facts": [
+        {
+          "id": "shenandoah-national-park-visit-fact-1",
+          "statement": "Shenandoah’s official visitor planner links to places to go, activities, safety and accessibility.",
+          "evidence": "Places to Go Things To Do Safety Event Calendar Accessibility FAQs",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "shenandoah-national-park-highlights",
+      "url": "https://www.nps.gov/shen/planyourvisit/placestogo.htm",
+      "title": "Shenandoah National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "afd9c1b88402d7babd87225e90f82f9b04951f515ac2d549f3c9a2406c20e870",
+      "facts": [
+        {
+          "id": "shenandoah-national-park-highlights-fact-1",
+          "statement": "Shenandoah’s directory lists Big Meadows and Skyland among its visitor destinations.",
+          "evidence": "Visitor Centers Exhibits Old Rag Mountain Big Meadows Skyland",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mount-rainier-national-park-overview",
+      "url": "https://www.nps.gov/mora/index.htm",
+      "title": "Mount Rainier National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "53cd269069dbc4ece09719a7a5cec7897fb2f81b8be3ce1673c062ddaf500d72",
+      "facts": [
+        {
+          "id": "mount-rainier-national-park-overview-fact-1",
+          "statement": "The park notes that mountain weather can change quickly.",
+          "evidence": "The weather can change quickly at Mount Rainier, from calm to stormy and back again.",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mount-rainier-national-park-visit",
+      "url": "https://www.nps.gov/mora/planyourvisit/index.htm",
+      "title": "Mount Rainier National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "d1fdb1a1966245dc93199b645dcafeab9739b3b15bf8fdf840a93da03c7e6ffe",
+      "facts": [
+        {
+          "id": "mount-rainier-national-park-visit-fact-1",
+          "statement": "Longmire and Paradise are two of Mount Rainier National Park’s developed areas.",
+          "evidence": "Mount Rainier has five developed areas: Longmire , Paradise , Ohanapecosh , Sunrise , and Carbon River & Mowich .",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mount-rainier-national-park-highlights",
+      "url": "https://www.nps.gov/mora/planyourvisit/placestogo.htm",
+      "title": "Mount Rainier National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "6e9470b9de26ad56befe5281c9fee1a892a4135ba7e2e2854ab702920fd112e2",
+      "facts": [
+        {
+          "id": "mount-rainier-national-park-highlights-fact-1",
+          "statement": "The park identifies subalpine meadows at Paradise and historic buildings at Longmire.",
+          "evidence": "Paradise Experience the colorful subalpine meadows of Paradise. Longmire With historic buildings and low elevation hiking",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-river-gorge-national-park-preserve-overview",
+      "url": "https://www.nps.gov/neri/index.htm",
+      "title": "New River Gorge National Park & Preserve overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "3c8beb5ae34e98f6531e0f20a998a9b26ce9d7168ef688cb4f878f8a14c340ab",
+      "facts": [
+        {
+          "id": "new-river-gorge-national-park-preserve-overview-fact-1",
+          "statement": "The park interprets the area’s cultural history through an oral history project.",
+          "evidence": "Oral History Project Immerse yourself in the history of the New River Gorge",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-river-gorge-national-park-preserve-visit",
+      "url": "https://www.nps.gov/neri/planyourvisit/index.htm",
+      "title": "New River Gorge National Park & Preserve visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "4567bcee92a874cda79c4b61c028b4c890c75f9a965ec7e5065be2985e717188",
+      "facts": [
+        {
+          "id": "new-river-gorge-national-park-preserve-visit-fact-1",
+          "statement": "The park recommends the Canyon Rim boardwalk for bridge views and Grandview’s Main Overlook for gorge views.",
+          "evidence": "Visit Canyon Rim Visitor Center and walk to the boardwalk paths to view the New River Gorge Bridge . Check out the views from the Main Overlook at Grandview.",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-river-gorge-national-park-preserve-highlights",
+      "url": "https://www.nps.gov/neri/planyourvisit/placestogo.htm",
+      "title": "New River Gorge National Park & Preserve highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-07",
+      "contentHash": "eaffe0baf6d5f6ba29be3bcbe743c0cc3d2f95341f9922b4d51d6fc21fc7c550",
+      "facts": [
+        {
+          "id": "new-river-gorge-national-park-preserve-highlights-fact-1",
+          "statement": "Grandview sits above the New River at the edge of the gorge.",
+          "evidence": "Perched on the edge of the gorge 1400 feet above the river",
+          "checkedAt": "2026-12-07",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

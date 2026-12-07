@@ -1705,6 +1705,96 @@
         "Marsh - Billings - Rockefeller National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "shenandoah-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Which Skyline Drive stops make a first Shenandoah visit with flexible walking?",
+      "brief": "Help a first-time visitor pick a manageable stretch of Skyline Drive and decide whether to add Big Meadows. Explain how to check a chosen overlook, entrance and alternate exit.",
+      "sources": [
+        "shenandoah-national-park-overview",
+        "shenandoah-national-park-visit",
+        "shenandoah-national-park-highlights"
+      ],
+      "facts": [
+        "shenandoah-national-park-overview-fact-1",
+        "shenandoah-national-park-visit-fact-1",
+        "shenandoah-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Virginia",
+      "location": "the Blue Ridge Mountains near Luray",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "shenandoah-national-park"
+      },
+      "queryAliases": [
+        "Shenandoah National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "mount-rainier-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Mount Rainier visit choose between Paradise meadows and Longmire?",
+      "brief": "Compare Paradise for the subalpine landscape and Longmire for lower-elevation forest and park history. Use official road and area resources to help visitors choose a realistic first stop.",
+      "sources": [
+        "mount-rainier-national-park-overview",
+        "mount-rainier-national-park-visit",
+        "mount-rainier-national-park-highlights"
+      ],
+      "facts": [
+        "mount-rainier-national-park-overview-fact-1",
+        "mount-rainier-national-park-visit-fact-1",
+        "mount-rainier-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Washington",
+      "location": "Ashford, Enumclaw, Packwood, Wilkeson",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "mount-rainier-national-park"
+      },
+      "queryAliases": [
+        "Mount Rainier National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "new-river-gorge-national-park-preserve",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should I combine a New River Gorge Bridge view with a second rim overlook?",
+      "brief": "Recommend a bridge-focused stop at Canyon Rim and a different gorge view at Grandview. Help visitors verify the boardwalk approach, any stairs, and the drive between the two.",
+      "sources": [
+        "new-river-gorge-national-park-preserve-overview",
+        "new-river-gorge-national-park-preserve-visit",
+        "new-river-gorge-national-park-preserve-highlights"
+      ],
+      "facts": [
+        "new-river-gorge-national-park-preserve-overview-fact-1",
+        "new-river-gorge-national-park-preserve-visit-fact-1",
+        "new-river-gorge-national-park-preserve-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "West Virginia",
+      "location": "Hinton, Beckley, Glen Jean, and Fayetteville",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "new-river-gorge-national-park-preserve"
+      },
+      "queryAliases": [
+        "New River Gorge National Park & Preserve"
+      ],
+      "priority": 0
     }
   ]
 }
