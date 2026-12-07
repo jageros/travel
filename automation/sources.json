@@ -681,7 +681,7 @@
           "evidence": "Yellowstone changes with the seasons"
         }
       ],
-      "contentHash": "fdee7cbcef6d2155c3d71ffd8cffa78871dcf79e89a4e4b325960fc91d4df8cc"
+      "contentHash": "2c1e52e99d001e2afe29cf1aa6312db8e6a7cad12f1c1441f5b55e5196478b32"
     },
     {
       "id": "yellowstone-old-faithful",
@@ -758,7 +758,7 @@
           "evidence": "when most of the snowmelt occurs"
         }
       ],
-      "contentHash": "b97e1ecd9e7e84d72bcb0a0da2d259c59e10de82941890c731bc9236cd5d0194"
+      "contentHash": "bb254ac76b7886934569b4e65130cbbea9ba6c6a4729b7280da7d8d106b9e8ec"
     },
     {
       "id": "yosemite-valley",
@@ -1246,7 +1246,7 @@
       "title": "Haleakalā National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "4cafc3c0abb84fd254181a13202138d362766df57c275ae875897ff556cbf4f5",
+      "contentHash": "7ae6eea286365d12d15922589c8c07b78ef024607cbdba023b3bee7c705cbeb0",
       "facts": [
         {
           "id": "haleakala-national-park-overview-fact-1",
@@ -1520,7 +1520,7 @@
       "title": "City Of Rocks National Reserve overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "4f4c3b8d7bb8ecc2d9f7aff6196877c58a29bd399f54bc72161a95b14b5e9c1a",
+      "contentHash": "570073ae61f5ba9907890be9c474a3f6a12c5a7936129cace229d9d2e7c4318c",
       "facts": [
         {
           "id": "city-of-rocks-national-reserve-overview-fact-1",
@@ -1871,7 +1871,7 @@
       "title": "Isle Royale National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "79a353748da4277bdab904c994a668c906081cc2740b8376442ee962d7800ddd",
+      "contentHash": "7da01ee0b8870e4c091d347f93fcd981ef66ba37b61f639ff42ec3aeac5f8bd9",
       "facts": [
         {
           "id": "isle-royale-national-park-overview-fact-1",
@@ -1936,7 +1936,7 @@
       "title": "Voyageurs National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "c36d8dca85c7254a64433a04516d48760436bfc170d3cbc31af4b266f85f01ff",
+      "contentHash": "89656acdd1e0e8d8b0ff67f334f3f4922802ffbc8d0752ff06c5bcd9b69d6de0",
       "facts": [
         {
           "id": "voyageurs-national-park-overview-fact-1",
@@ -2260,7 +2260,7 @@
       "title": "Carlsbad Caverns National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "059764557a7dc9aca2763129aa2899be83f6a16475bc73289c1c5acad585e584",
+      "contentHash": "6e70ec876e85aca9cc98b0fc18d2933d93301923e43d2762881a24e37f71c557",
       "facts": [
         {
           "id": "carlsbad-caverns-national-park-overview-fact-1",
@@ -2496,7 +2496,7 @@
       "title": "Cuyahoga Valley National Park highlights",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "9f81d227f4fcfd33885e3772ead4e2fb49e4a21545a00245a4c9cc904496ad95",
+      "contentHash": "480a3cc334186b1db75478fca22a01031f8b8a8eff848848b70216b3ea9c8b9b",
       "facts": [
         {
           "id": "cuyahoga-valley-national-park-highlights-fact-1",
@@ -2833,7 +2833,7 @@
       "title": "Badlands National Park visitor information",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "af3cb513c6977d415c5862e099e80a710d666c9a2d57367672fb9bd862268392",
+      "contentHash": "05b21cb3607a4a3af4a1fa75508949ce157f3ff96fdf92d6db92ffb87f903e4d",
       "facts": [
         {
           "id": "badlands-national-park-visit-fact-1",
@@ -2925,7 +2925,7 @@
       "title": "Big Bend National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "f2ecd4424202e44cec7fd8bb0544ae2fa50414da3cd7d3f90a3e5db0bb6c5da3",
+      "contentHash": "40cb0ebf39553219e27826bcc13f223d1a108880e05e80b3cc191903b8ab8cc9",
       "facts": [
         {
           "id": "big-bend-national-park-overview-fact-1",
@@ -3000,7 +3000,7 @@
       "title": "Arches National Park visitor information",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-07",
-      "contentHash": "be60154535f3ee9088a827cd67b9ffec7aa0b6eb226ec3b58181c5e9a5effa4f",
+      "contentHash": "8addd6f5f89b6ec4181a0393c22a2651271c9e265a9ff5a1a64dedf6b0a26c5c",
       "facts": [
         {
           "id": "arches-national-park-visit-fact-1",

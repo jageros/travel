@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "marsh-billings-rockefeller-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-05"
 "checkedAt": "2026-12-05"
+"publishedAt": "2026-12-07"
 ---
 
 ## Why this place is worth visiting
