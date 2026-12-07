@@ -251,3 +251,14 @@
 - Haleakalā 与 Agate Fossil Beds 的访客页在全量抓取和两次定向复测中均超时，保留现有来源阻塞。
 - 补稿时跳过 Birmingham Civil Rights 的雕塑衍生权利疑点、Denali 的照片匹配缺口和 Coltsville 官方研究入口的两次超时。
 - 已复核布朗诉教育委员会国家历史公园访客页。本次官方简介列出开放时间、方向和无障碍信息，联系信息仍位于页面页脚。旧证据片段已消失，后续按内容更新流程重审事实措辞及受影响译文。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
+
+## 2026-12-07 正文发布、补稿和译文
+
+- 依次发布 Big Bend National Park（`e400f8f`）、Arches National Park（`e5c27a3`）、Marsh-Billings-Rockefeller National Historical Park（`11959ff`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [Big Bend National Park CI](https://github.com/jageros/travel/actions/runs/47735006565/job/146352876912) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/be404b06-ef48-4c99-9bce-8e4e0d81917d) · [Arches National Park CI](https://github.com/jageros/travel/actions/runs/47735696280/job/146355106716) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/50fd29f6-b7dc-45ae-baef-2463d166e855) · [Marsh-Billings-Rockefeller National Historical Park CI](https://github.com/jageros/travel/actions/runs/47736411832/job/146357385396) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/36e0abde-fe2e-4a61-88f0-a285c756b15a)
+- 补稿 `f5227d8` 将 Mount Rainier National Park、New River Gorge National Park & Preserve、Shenandoah National Park 加入待发队列。核验 9 项 NPS 来源和 3 张 Commons 实景照片。队列现有 3 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/47736785913/job/146358573878) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/cd9a29d7-912c-4ec4-93c9-da8854cd620d)
+- 译文 `221fc95` 为 Arches National Park、Big Bend National Park、Marsh-Billings-Rockefeller National Historical Park、Muni 通票比较 上线 44 份译文。517 份译文的校验和 168 项测试通过，生产和预览分别核验 702、705 页。线上检查覆盖 48 个攻略地址、8 张响应式图片、12 个语言首页、canonical、双向 hreflang 和 701 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/47737123855/job/146359669325) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/01618b83-ebdf-408b-acbe-0c83991668e6) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-07T02:31:09.259Z` 覆盖 160 项，150 项与基线一致，9 项不可用，1 项证据冲突。布朗诉教育委员会国家历史公园访客页的旧证据仍需更新。
+- Codex 桌面端更新重启后，核对远端与本地 Big Bend 提交一致，等待对应 CI 和 Cloudflare 结束，验证正式页面后继续使用当天账本的剩余额度。
+- Muni 通票的译文保留正文的两张表、票价公式和官方链接。互动票价计算器当前仅在英文页面提供。相关 BART 出行指南有来源阻塞，正文链接仍可访问英文版本。
+- 12 月 5 日超时的 Haleakalā 与 Agate Fossil Beds 访客页本轮均恢复抓取，并通过基线核对。
+- 补稿时跳过 Birmingham Civil Rights 的雕塑衍生权利疑点。Denali 和 Coltsville 的官方研究已可访问，本轮仍无通过景点匹配校验的 Commons JPEG。
