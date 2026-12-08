@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "shenandoah-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-07"
 "checkedAt": "2026-12-07"
+"publishedAt": "2026-12-08"
 ---
 
 ## Why this place is worth visiting

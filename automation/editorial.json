@@ -352,6 +352,12 @@
       "publishedAt": "2026-12-07T02:32:34.291Z",
       "contentSha256": "748fa7d0935e738a98be5f74add5e7137fdaf2d3521ad0747108c6292bc3290f",
       "manualApproval": false
+    },
+    {
+      "slug": "shenandoah-national-park",
+      "publishedAt": "2026-12-08T01:34:40.170Z",
+      "contentSha256": "3439f7ebbaf4cf33e83e44db083fb3f31cfbca5061801097c705e6def8769e0d",
+      "manualApproval": false
     }
   ]
 }
