@@ -1795,6 +1795,34 @@
         "New River Gorge National Park & Preserve"
       ],
       "priority": 0
+    },
+    {
+      "slug": "arkansas-post-national-memorial",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a visitor combine the Arkansas Post museum and a walk through the historic townsite?",
+      "brief": "Connect the park’s waterways and historic townsite. Help visitors choose an order for the museum and trails and check surfaces and conditions before making the trip.",
+      "sources": [
+        "arkansas-post-national-memorial-overview",
+        "arkansas-post-national-memorial-visit"
+      ],
+      "facts": [
+        "arkansas-post-national-memorial-overview-fact-1",
+        "arkansas-post-national-memorial-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Arkansas",
+      "location": "Gillett",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "arkansas-post-national-memorial"
+      },
+      "queryAliases": [
+        "Arkansas Post National Memorial"
+      ],
+      "priority": 0
     }
   ]
 }

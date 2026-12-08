@@ -3221,6 +3221,40 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "arkansas-post-national-memorial-overview",
+      "url": "https://www.nps.gov/arpo/index.htm",
+      "title": "Arkansas Post National Memorial overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-08",
+      "contentHash": "23ad0753bab654319bd6999cb2e07b428d5aafe993e734620d78211facc89ace",
+      "facts": [
+        {
+          "id": "arkansas-post-national-memorial-overview-fact-1",
+          "statement": "At the meeting point of two rivers, Arkansas Post has been a gathering place for many cultures.",
+          "evidence": "Located at the confluence of two rivers, Arkansas Post has served as a gathering place for many cultures throughout human history",
+          "checkedAt": "2026-12-08",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "arkansas-post-national-memorial-visit",
+      "url": "https://www.nps.gov/arpo/planyourvisit/index.htm",
+      "title": "Arkansas Post National Memorial visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-08",
+      "contentHash": "87a76d9c85c1f240e16fb0f5444678fcdf0d648c9520f6b5031dc3696f5e2027",
+      "facts": [
+        {
+          "id": "arkansas-post-national-memorial-visit-fact-1",
+          "statement": "The visitor planner links to directions, activities and accessibility information.",
+          "evidence": "Basic Information Directions and Transportation Things to Do Calendar Safety Accessibility Brochures",
+          "checkedAt": "2026-12-08",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

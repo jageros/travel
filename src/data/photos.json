@@ -1024,5 +1024,25 @@
     "originalSha1": "c972f0e203e33cbec22146f1722c36c936fc6b6a",
     "sha256": "bd71973ece753c6085dba93c85f444ccaffc6ffc12ad631872a4d60f4f2948f4",
     "permissionNote": "Source JPEG oriented, resized, and recompressed. Display crops may differ from the source."
+  },
+  {
+    "id": "arkansas-post-national-memorial",
+    "kind": "photo",
+    "author": "SlapTheWorld",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Arkansas Post National Memorial",
+    "alt": "Tree branches frame a green bayou shoreline and floating water plants.",
+    "caption": "Looking across the bayou from the shore at Arkansas Post National Memorial.",
+    "file": "arkansas-post-national-memorial.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkansas_Post_National_Memorial_2022_-_52694088902.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Arkansas_Post_National_Memorial_2022_-_52694088902.jpg",
+    "sourceTitle": "File:Arkansas Post National Memorial 2022 - 52694088902.jpg",
+    "checkedAt": "2026-12-08",
+    "width": 2048,
+    "height": 1536,
+    "originalSha1": "c499b998935c874f7dc690464d0229d981052df1",
+    "sha256": "5272f5d674a629b65109cd0841ec10839bd5d321d40c7ce2f750977f1f670e76",
+    "permissionNote": "Source JPEG oriented, resized, and recompressed. Display crops may differ from the source."
   }
 ]
