@@ -955,12 +955,12 @@
       "url": "https://www.kennedyspacecenter.com/explore-attractions/space-shuttle-atlantis",
       "title": "Space Shuttle Atlantis Exhibit",
       "publisher": "Kennedy Space Center Visitor Complex",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "facts": [
         {
           "id": "kennedy-space-center-atlantis-exhibit",
           "statement": "The permanent Atlantis exhibit displays the orbiter angled with its payload doors open and its Canadarm extended.",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-08",
           "dynamic": false,
           "evidence": "with payload doors open and Canadarm extended"
         }
@@ -1871,7 +1871,7 @@
       "title": "Isle Royale National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-08",
-      "contentHash": "79a353748da4277bdab904c994a668c906081cc2740b8376442ee962d7800ddd",
+      "contentHash": "7da01ee0b8870e4c091d347f93fcd981ef66ba37b61f639ff42ec3aeac5f8bd9",
       "facts": [
         {
           "id": "isle-royale-national-park-overview-fact-1",
@@ -2260,7 +2260,7 @@
       "title": "Carlsbad Caverns National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-08",
-      "contentHash": "a756a0f64b76a6fd2a0b139c2c3a695a0c1d31da0b26144b445f806d8e091038",
+      "contentHash": "059764557a7dc9aca2763129aa2899be83f6a16475bc73289c1c5acad585e584",
       "facts": [
         {
           "id": "carlsbad-caverns-national-park-overview-fact-1",
@@ -2925,7 +2925,7 @@
       "title": "Big Bend National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-08",
-      "contentHash": "f2ecd4424202e44cec7fd8bb0544ae2fa50414da3cd7d3f90a3e5db0bb6c5da3",
+      "contentHash": "40cb0ebf39553219e27826bcc13f223d1a108880e05e80b3cc191903b8ab8cc9",
       "facts": [
         {
           "id": "big-bend-national-park-overview-fact-1",
