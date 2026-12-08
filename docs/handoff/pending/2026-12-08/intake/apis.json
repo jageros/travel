@@ -1,0 +1,42 @@
+{
+  "region": "Wisconsin",
+  "parkCode": "apis",
+  "primaryIntent": "How should a first Apostle Islands visit choose between mainland sights and an island trip?",
+  "brief": "Help a first-time visitor choose a mainland base or a single island excursion and keep a mainland fallback. Use official safety and conditions pages before making water or ice plans.",
+  "facts": [
+    {
+      "source": "overview",
+      "statement": "The park’s official current-conditions page reports alerts, weather, closures and seasonal conditions.",
+      "evidence": "Alerts, weather, closures, and seasonal conditions at Apostle Islands National Lakeshore.",
+      "dynamic": false
+    },
+    {
+      "source": "visit",
+      "statement": "The park warns that changing conditions can determine which areas are accessible.",
+      "evidence": "The park is open year-round; however, changing conditions can dictate what areas are accessible.",
+      "dynamic": false
+    },
+    {
+      "source": "highlights",
+      "statement": "The park says the islands can be reached only by water.",
+      "evidence": "The islands are accessible by water only.",
+      "dynamic": false
+    },
+    {
+      "source": "highlights",
+      "statement": "The park lists mainland facilities in Bayfield and at Little Sand Bay.",
+      "evidence": "Park headquarters is located on the mainland in Bayfield and another is at Little Sand Bay in the Town of Russell.",
+      "dynamic": false
+    }
+  ],
+  "photo": {
+    "commonsTitle": "File:Lake Superior Sea Cave.jpg",
+    "alt": "Trees frame a sandstone crevice that opens onto dark Lake Superior water.",
+    "caption": "A view of a Lake Superior sea cave from the trail near Meyers Beach in Apostle Islands National Lakeshore."
+  },
+  "draft": {
+    "title": "Apostle Islands National Lakeshore",
+    "description": "Choose a Lake Superior mainland stop or plan a single island outing in Wisconsin’s Apostle Islands. Check conditions and return transport before leaving.",
+    "body": "## Why this place is worth visiting\n\nIn northern Wisconsin, Apostle Islands National Lakeshore gives you a view of Lake Superior as an island landscape. Sandstone shorelines, sea caves and the water between islands make for very different outings depending on where you start. Use the [National Park Service overview](https://www.nps.gov/apis/index.htm) to get oriented before deciding how much of the visit to spend on land or on the water.\n\n## What to see\n\nStart on the mainland to keep your schedule independent of boat departures. The park’s [places to go guide](https://www.nps.gov/apis/planyourvisit/placestogo.htm) distinguishes mainland stops from islands reached by water. Compare the Bayfield headquarters and Little Sand Bay visitor facilities. Check what each offers on your date and choose one as a starting point for the shoreline outing you want.\n\nIf seeing an island is the priority, decide which visit you want before choosing transportation. Look for a service that actually stops where you want to get off and confirm the return. Keep the mainland plan handy so you have another way to spend the day if conditions change. Use the park’s route descriptions and current notices to decide where you can see the shoreline or caves safely.\n\nGive the mainland plan a specific goal, such as visiting a visitor facility and looking out at the lake from a shore location you have checked. If you choose an island trip, keep the route focused on one island so you can allow for boarding, time ashore and the departure you need to make.\n\n## Who it suits\n\nA mainland visit suits a group that wants shoreline scenery with a flexible schedule. An island visit can suit visitors who are comfortable planning around boat logistics and changing weather. If someone needs step-free access or room for mobility equipment, verify the shore approach, boarding and the route at the destination as separate questions.\n\n## What to check before going\n\nCheck the [official visit planner](https://www.nps.gov/apis/planyourvisit/index.htm) and the [park’s current conditions](https://www.nps.gov/apis/planyourvisit/conditions.htm). Confirm which locations and services are available, what permits or reservations may apply and what weather is expected along your route. If you are considering time on the water, read the [park’s safety guidance](https://www.nps.gov/apis/planyourvisit/safety.htm) and verify the conditions appropriate to the activity."
+  }
+}

@@ -262,3 +262,15 @@
 - Muni 通票的译文保留正文的两张表、票价公式和官方链接。互动票价计算器当前仅在英文页面提供。相关 BART 出行指南有来源阻塞，正文链接仍可访问英文版本。
 - 12 月 5 日超时的 Haleakalā 与 Agate Fossil Beds 访客页本轮均恢复抓取，并通过基线核对。
 - 补稿时跳过 Birmingham Civil Rights 的雕塑衍生权利疑点。Denali 和 Coltsville 的官方研究已可访问，本轮仍无通过景点匹配校验的 Commons JPEG。
+
+## 2026-12-08 正文发布、补稿和译文
+
+- 依次发布 Shenandoah National Park（`8c6f91a`）、Mount Rainier National Park（`599da1b`）、New River Gorge National Park & Preserve（`f2f24bd`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [Shenandoah National Park CI](https://github.com/jageros/travel/actions/runs/47963895404/job/147132870813) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/dbe56100-4044-4cc3-b8a5-24e60a91d4f9) · [Mount Rainier National Park CI](https://github.com/jageros/travel/actions/runs/47966520415/job/147141605738) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/21a2205c-0f8d-4cb3-9c1f-84d1ed83c312) · [New River Gorge National Park & Preserve CI](https://github.com/jageros/travel/actions/runs/47968999623/job/147149976764) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/1b7c463c-d42f-4b3e-aa6f-18d1a459e9dc)
+- 补稿 `d53a8ea` 将 Arkansas Post National Memorial 加入待发队列。核验 2 项 NPS 来源和 1 张 Commons 实景照片。队列现有 1 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/47970609968/job/147155443330) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/5d69d147-e58f-4b4c-be56-67f4643c0bf4)
+- 译文 `6f8a4d6` 为 Mount Rainier National Park、New River Gorge National Park & Preserve、Shenandoah National Park、旧金山滨水交通攻略 上线 44 份译文。561 份译文的校验和 168 项测试通过，生产和预览分别核验 749、750 页。线上检查覆盖 48 个攻略地址、8 张响应式图片、12 个语言首页、canonical、双向 hreflang 和 748 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/47976475797/job/147174975550) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/9a9dbaff-e957-4cf7-8a5f-4651fb779034) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-08T02:04:31.718Z` 覆盖 169 项，154 项与基线一致，14 项不可用，1 项证据冲突。布朗诉教育委员会国家历史公园访客页的旧证据仍需更新。
+- 旧金山滨水交通的译文保留六节正文、三张表和站名。正文仍沿用原文的英文站内链接，英文 Muni 通票攻略已有译文可切换。
+- 新河峡谷首次推送在 SSH 443 握手问候阶段超时。确认远端仍在上一发布提交后，同一提交重试成功，未重复登记英文名额。
+- 正式站复测遇到超时，重试取得页面、sitemap 和封面响应。已完整下载核验过的带哈希封面，本轮复测其 HTTP 状态和 JPEG 类型；其余配图按完整字节核验。
+- 最后一轮全量抓取后的只读复测中，Balboa Park、Acadia 的概况和访客页、Hot Springs 概况匹配登记基线及证据，Acadia 亮点页仍超时。定向复测没有改写全量报告。
+- Apostle Islands 和 Chiricahua 的入队复抓反复超时，实际补入一篇。Chattahoochee 原图在 TLS 阶段反复超时，Hawaiʻi Volcanoes 无可用官方正文，New Philadelphia 和 George Rogers Clark 研究请求超时。 [两份可重验提案](pending/2026-12-08/intake/README.md)
