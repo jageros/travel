@@ -364,6 +364,12 @@
       "publishedAt": "2026-12-08T01:53:31.275Z",
       "contentSha256": "733c066c31b418296bbb4a2853bbdfb52ac1e29bdb736847b0970f6914f94d1f",
       "manualApproval": false
+    },
+    {
+      "slug": "new-river-gorge-national-park-preserve",
+      "publishedAt": "2026-12-08T02:08:59.960Z",
+      "contentSha256": "e88cc19704792bbf11cf79357f25cd42254750075b6d3d50b54116e66866bfe0",
+      "manualApproval": false
     }
   ]
 }
