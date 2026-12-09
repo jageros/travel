@@ -382,6 +382,12 @@
       "publishedAt": "2026-12-09T01:33:18.497Z",
       "contentSha256": "6c7b0ff1523021bb37ec9cbfb8a5996631aa8d39975770b25b9fd1da4e2b95c9",
       "manualApproval": false
+    },
+    {
+      "slug": "chiricahua-national-park",
+      "publishedAt": "2026-12-09T01:39:16.921Z",
+      "contentSha256": "d745b03a7d030d52be9b5ed90e024b68439e9beeb35a735bf8c5e3654fbfeae8",
+      "manualApproval": false
     }
   ]
 }
