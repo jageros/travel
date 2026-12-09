@@ -1823,6 +1823,93 @@
         "Arkansas Post National Memorial"
       ],
       "priority": 0
+    },
+    {
+      "slug": "apostle-islands-national-lakeshore",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Apostle Islands visit choose between mainland sights and an island trip?",
+      "brief": "Help a first-time visitor choose a mainland base or a single island excursion and keep a mainland fallback. Use official safety and conditions pages before making water or ice plans.",
+      "sources": [
+        "apostle-islands-national-lakeshore-overview",
+        "apostle-islands-national-lakeshore-visit",
+        "apostle-islands-national-lakeshore-highlights"
+      ],
+      "facts": [
+        "apostle-islands-national-lakeshore-overview-fact-1",
+        "apostle-islands-national-lakeshore-visit-fact-1",
+        "apostle-islands-national-lakeshore-highlights-fact-1",
+        "apostle-islands-national-lakeshore-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Wisconsin",
+      "location": "Lake Superior",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "apostle-islands-national-lakeshore"
+      },
+      "queryAliases": [
+        "Apostle Islands National Lakeshore"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "chiricahua-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Chiricahua visit combine a high viewpoint with a walk among the rock formations?",
+      "brief": "Use Massai Point for the broad scenery and explain how to choose an optional walk among the Echo Canyon rock formations. Check road, vehicle and trail conditions before leaving.",
+      "sources": [
+        "chiricahua-national-park-overview",
+        "chiricahua-national-park-visit"
+      ],
+      "facts": [
+        "chiricahua-national-park-overview-fact-1",
+        "chiricahua-national-park-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Arizona",
+      "location": "Willcox",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "chiricahua-national-park"
+      },
+      "queryAliases": [
+        "Chiricahua National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "great-sand-dunes-national-park-preserve",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "What is a good first Great Sand Dunes visit for a group choosing between a base view and a partial climb?",
+      "brief": "Choose the time and turnaround for a first look at the dunes. Help the reader decide whether to climb or spend time near Medano Creek, with current weather and creek checks before departure.",
+      "sources": [
+        "great-sand-dunes-national-park-preserve-overview",
+        "great-sand-dunes-national-park-preserve-visit"
+      ],
+      "facts": [
+        "great-sand-dunes-national-park-preserve-overview-fact-1",
+        "great-sand-dunes-national-park-preserve-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Colorado",
+      "location": "Mosca",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "great-sand-dunes-national-park-preserve"
+      },
+      "queryAliases": [
+        "Great Sand Dunes National Park & Preserve"
+      ],
+      "priority": 0
     }
   ]
 }

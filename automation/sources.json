@@ -3255,6 +3255,132 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "apostle-islands-national-lakeshore-overview",
+      "url": "https://www.nps.gov/apis/index.htm",
+      "title": "Apostle Islands National Lakeshore overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "1e27d8d360c38f68e31f6b855d2f23556c17b663636350cbc8f9931e9c3d49e7",
+      "facts": [
+        {
+          "id": "apostle-islands-national-lakeshore-overview-fact-1",
+          "statement": "The park’s official current-conditions page reports alerts, weather, closures and seasonal conditions.",
+          "evidence": "Alerts, weather, closures, and seasonal conditions at Apostle Islands National Lakeshore.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "apostle-islands-national-lakeshore-visit",
+      "url": "https://www.nps.gov/apis/planyourvisit/index.htm",
+      "title": "Apostle Islands National Lakeshore visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "4c7bc413a054e0db6510a0ea67139fd3a4d42ad4d481d9a87245571570024564",
+      "facts": [
+        {
+          "id": "apostle-islands-national-lakeshore-visit-fact-1",
+          "statement": "The park warns that changing conditions can determine which areas are accessible.",
+          "evidence": "The park is open year-round; however, changing conditions can dictate what areas are accessible.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "apostle-islands-national-lakeshore-highlights",
+      "url": "https://www.nps.gov/apis/planyourvisit/placestogo.htm",
+      "title": "Apostle Islands National Lakeshore highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "b66d5b2abeecedf0fb199205011600814a64bca931571465e13744999ccaaaa1",
+      "facts": [
+        {
+          "id": "apostle-islands-national-lakeshore-highlights-fact-1",
+          "statement": "The park says the islands can be reached only by water.",
+          "evidence": "The islands are accessible by water only.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        },
+        {
+          "id": "apostle-islands-national-lakeshore-highlights-fact-2",
+          "statement": "The park lists mainland facilities in Bayfield and at Little Sand Bay.",
+          "evidence": "Park headquarters is located on the mainland in Bayfield and another is at Little Sand Bay in the Town of Russell.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chiricahua-national-park-overview",
+      "url": "https://www.nps.gov/chir/index.htm",
+      "title": "Chiricahua National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "e43caf435c947067f219ce4bb7a518d941b11ea61dd4a8b2a0dd6b82f9132869",
+      "facts": [
+        {
+          "id": "chiricahua-national-park-overview-fact-1",
+          "statement": "The park’s scenic drive takes visitors toward Massai Point, Echo Canyon and Sugarloaf.",
+          "evidence": "See thousands of balanced rocks as you drive the 8 miles up to Massai Point, Echo Canyon, and Sugarloaf.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chiricahua-national-park-visit",
+      "url": "https://www.nps.gov/chir/planyourvisit/index.htm",
+      "title": "Chiricahua National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "ff1eeafc2b46e0d5e4f330540c83db2c1ee5ef6458e232e03f1631cd1bb71246",
+      "facts": [
+        {
+          "id": "chiricahua-national-park-visit-fact-1",
+          "statement": "The park describes options for seeing rhyolite pinnacles and balanced rocks on foot or by car.",
+          "evidence": "Explore rhyolite pinnacles and balanced rocks on foot or by car.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-sand-dunes-national-park-preserve-overview",
+      "url": "https://www.nps.gov/grsa/index.htm",
+      "title": "Great Sand Dunes National Park & Preserve overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "2c95c4d7758a7ffb81855bcb7eebef9d78b51e3e6c92ff4c5cfe98cf30956d60",
+      "facts": [
+        {
+          "id": "great-sand-dunes-national-park-preserve-overview-fact-1",
+          "statement": "The park publishes current and forecast flow information for Medano Creek.",
+          "evidence": "Medano Creek Current and Forecast Flow Current and forecast flow of Medano Creek",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "great-sand-dunes-national-park-preserve-visit",
+      "url": "https://www.nps.gov/grsa/planyourvisit/index.htm",
+      "title": "Great Sand Dunes National Park & Preserve visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-09",
+      "contentHash": "deff90f8b8a60c669efefc1814e4feb7ea96aeb32042266e2fa1684a39fd6e87",
+      "facts": [
+        {
+          "id": "great-sand-dunes-national-park-preserve-visit-fact-1",
+          "statement": "The park’s visit planner identifies grasslands, forests, lakes and peaks beyond the dunes.",
+          "evidence": "Take time to explore beyond the dunes into grasslands, forest, alpine lakes and peaks.",
+          "checkedAt": "2026-12-09",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
