@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "arkansas-post-national-memorial"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-08"
 "checkedAt": "2026-12-08"
+"publishedAt": "2026-12-09"
 ---
 
 ## Why this place is worth visiting

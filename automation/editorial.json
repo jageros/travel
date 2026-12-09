@@ -370,6 +370,12 @@
       "publishedAt": "2026-12-08T02:08:59.960Z",
       "contentSha256": "e88cc19704792bbf11cf79357f25cd42254750075b6d3d50b54116e66866bfe0",
       "manualApproval": false
+    },
+    {
+      "slug": "arkansas-post-national-memorial",
+      "publishedAt": "2026-12-09T01:22:02.165Z",
+      "contentSha256": "3bb6f0036af80c4645619181742b2d41aa05d9b713ecdbebf27d5b6971658d1f",
+      "manualApproval": false
     }
   ]
 }
