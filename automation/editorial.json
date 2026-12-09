@@ -376,6 +376,12 @@
       "publishedAt": "2026-12-09T01:22:02.165Z",
       "contentSha256": "3bb6f0036af80c4645619181742b2d41aa05d9b713ecdbebf27d5b6971658d1f",
       "manualApproval": false
+    },
+    {
+      "slug": "apostle-islands-national-lakeshore",
+      "publishedAt": "2026-12-09T01:33:18.497Z",
+      "contentSha256": "6c7b0ff1523021bb37ec9cbfb8a5996631aa8d39975770b25b9fd1da4e2b95c9",
+      "manualApproval": false
     }
   ]
 }
