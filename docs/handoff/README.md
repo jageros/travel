@@ -1,6 +1,15 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-08，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-09，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-09 定时任务结果
+
+- 依次发布 Arkansas Post National Memorial（`d760909`）、Apostle Islands National Lakeshore（`46f1170`）、Chiricahua National Park（`2dbf1c1`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [Arkansas Post National Memorial CI](https://github.com/jageros/travel/actions/runs/48204363805/job/147964385313) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/6d3945c7-1a93-49d4-a012-a4864b52bdaf) · [Apostle Islands National Lakeshore CI](https://github.com/jageros/travel/actions/runs/48205955199/job/147969786064) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/d32dae69-fe7e-47a9-b755-e97f4d62e90a) · [Chiricahua National Park CI](https://github.com/jageros/travel/actions/runs/48206801015/job/147972626087) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/e6abfa6b-bc2f-4e7b-a481-35b6eb9eea13)
+- 补稿 `5d97834` 将 Apostle Islands National Lakeshore、Chiricahua National Park、Great Sand Dunes National Park & Preserve 加入待发队列。核验 7 项 NPS 来源和 3 张 Commons 实景照片。队列现有 1 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/48204876809/job/147966123280) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ff483f1b-d376-4916-915d-94eac0c5182d)
+- 译文 `a7cc897` 为 Apostle Islands National Lakeshore、Arkansas Post National Memorial、Chiricahua National Park 上线 33 份译文。594 份译文的校验和 168 项测试通过，生产和预览分别核验 785、786 页。线上检查覆盖 36 个攻略地址、6 张响应式图片、12 个语言首页、canonical、双向 hreflang 和 784 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/48207255100/job/147974169429) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/c8579b4b-2279-4ab0-8181-6523a2e43b46) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-09T01:38:02.480Z` 覆盖 178 项，168 项与基线一致，9 项不可用，1 项证据冲突。布朗诉教育委员会国家历史公园访客页的旧证据仍需更新。
+- 三篇新稿各发布 11 种译文。旧金山三篇原文仍有 BART、Clipper 来源不可用或事实过期。Golden Gate Bridge 原文仍待多语言模板补齐景点段落和官方引用。
+- 12 月 8 日超时的 Apostle Islands 和 Chiricahua 均已重新抓取 NPS 证据和完整 Commons 原图，验证原图哈希和许可后入队，并经正常发布门禁上线。Great Sand Dunes 的官方来源与原图也通过校验，保留待发。Birmingham Civil Rights 的候选图仍有雕塑权利疑点，Denali 和 Coltsville 暂无符合身份校验的 Commons JPEG。
 
 ### 2026-12-08 定时任务结果
 
