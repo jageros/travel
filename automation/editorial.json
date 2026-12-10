@@ -388,6 +388,12 @@
       "publishedAt": "2026-12-09T01:39:16.921Z",
       "contentSha256": "d745b03a7d030d52be9b5ed90e024b68439e9beeb35a735bf8c5e3654fbfeae8",
       "manualApproval": false
+    },
+    {
+      "slug": "great-sand-dunes-national-park-preserve",
+      "publishedAt": "2026-12-10T01:23:57.245Z",
+      "contentSha256": "ec996844ddff37b309c77525b95966fc8e2b44f11cd163cfd7f4ff92d739aaf6",
+      "manualApproval": false
     }
   ]
 }

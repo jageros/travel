@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "great-sand-dunes-national-park-preserve"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-09"
 "checkedAt": "2026-12-09"
+"publishedAt": "2026-12-10"
 ---
 
 ## Why this place is worth visiting
