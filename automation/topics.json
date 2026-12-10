@@ -1910,6 +1910,92 @@
         "Great Sand Dunes National Park & Preserve"
       ],
       "priority": 0
+    },
+    {
+      "slug": "biscayne-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should I choose a first Biscayne trip between the mainland visitor center and an island outing?",
+      "brief": "Compare a mainland visit to the Dante Fascell Visitor Center with a possible island boat trip for a first-time visitor. Help readers choose a starting point and confirm where a trip actually stops and returns.",
+      "sources": [
+        "biscayne-national-park-overview",
+        "biscayne-national-park-visit",
+        "biscayne-national-park-highlights"
+      ],
+      "facts": [
+        "biscayne-national-park-overview-fact-1",
+        "biscayne-national-park-visit-fact-1",
+        "biscayne-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Florida",
+      "location": "Miami, Key Biscayne & Homestead",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "biscayne-national-park"
+      },
+      "queryAliases": [
+        "Biscayne National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "chattahoochee-river-national-recreation-area",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should I choose between a Vickery Creek waterfall walk and an Island Ford river outing near Atlanta?",
+      "brief": "Help a first-time visitor compare a Vickery Creek woodland outing with time along the main river at Island Ford. Plan around one unit and verify the exact mapped route and entrance.",
+      "sources": [
+        "chattahoochee-river-national-recreation-area-overview",
+        "chattahoochee-river-national-recreation-area-visit"
+      ],
+      "facts": [
+        "chattahoochee-river-national-recreation-area-overview-fact-1",
+        "chattahoochee-river-national-recreation-area-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Georgia",
+      "location": "Atlanta",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "chattahoochee-river-national-recreation-area"
+      },
+      "queryAliases": [
+        "Chattahoochee River National Recreation Area"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "hawai-i-volcanoes-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Hawaiʻi Volcanoes visit choose between a Kīlauea Iki rim view and a crater-floor walk?",
+      "brief": "Recommend starting with the crater rim, then decide whether to add the crater-floor hike. Help visitors check footing, closure, air quality and current parking before choosing an approach.",
+      "sources": [
+        "hawai-i-volcanoes-national-park-overview",
+        "hawai-i-volcanoes-national-park-visit"
+      ],
+      "facts": [
+        "hawai-i-volcanoes-national-park-overview-fact-1",
+        "hawai-i-volcanoes-national-park-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Hawaii",
+      "location": "Hilo",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "hawai-i-volcanoes-national-park"
+      },
+      "queryAliases": [
+        "Hawaiʻi Volcanoes National Park"
+      ],
+      "priority": 0
     }
   ]
 }

@@ -3381,6 +3381,125 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "biscayne-national-park-overview",
+      "url": "https://www.nps.gov/bisc/index.htm",
+      "title": "Biscayne National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "c751e4866d6c027c9b92e88c2f058eb40d96ec38295b364fdb9e1f2f8ba19b48",
+      "facts": [
+        {
+          "id": "biscayne-national-park-overview-fact-1",
+          "statement": "Biscayne National Park protects the bay, mangrove forests, coral reefs and part of the Florida Keys.",
+          "evidence": "Biscayne National Park protects coral reefs, mangrove forests, Biscayne Bay, Florida Keys",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "biscayne-national-park-visit",
+      "url": "https://www.nps.gov/bisc/planyourvisit/index.htm",
+      "title": "Biscayne National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "5f1a8308856bf327b7a8e2b45dcc0892e2a8bd7d3bd71f2a01fcee2b71ec31db",
+      "facts": [
+        {
+          "id": "biscayne-national-park-visit-fact-1",
+          "statement": "Most of Biscayne National Park is covered by water.",
+          "evidence": "95% of the park is covered by water",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "biscayne-national-park-highlights",
+      "url": "https://www.nps.gov/bisc/planyourvisit/placestogo.htm",
+      "title": "Biscayne National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "3b2b36ca48a81f74c03588496560af025b705a92b225e62743e6ee23cee37d52",
+      "facts": [
+        {
+          "id": "biscayne-national-park-highlights-fact-1",
+          "statement": "The park identifies the historic lighthouse on Boca Chita Key.",
+          "evidence": "Boca Chita Key – the most visited island in the park. The iconic and historic lighthouse, built by Mark Honeywell in the late 1930s, is located here.",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chattahoochee-river-national-recreation-area-overview",
+      "url": "https://www.nps.gov/chat/index.htm",
+      "title": "Chattahoochee River National Recreation Area overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "1228beb9e5f310bcb534f12c386152a00a96a8b37bd5c574abe2e30e2d00e90b",
+      "facts": [
+        {
+          "id": "chattahoochee-river-national-recreation-area-overview-fact-1",
+          "statement": "The park website provides maps for hiking.",
+          "evidence": "Park Hiking Maps",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "chattahoochee-river-national-recreation-area-visit",
+      "url": "https://www.nps.gov/chat/planyourvisit/index.htm",
+      "title": "Chattahoochee River National Recreation Area visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "ba3f0614f414823a6441eb8a2b892691f36780a451dd5430567b0a5ade146ec7",
+      "facts": [
+        {
+          "id": "chattahoochee-river-national-recreation-area-visit-fact-1",
+          "statement": "The recreation area follows the Chattahoochee through Atlanta’s northern suburbs and includes separate land units.",
+          "evidence": "as it flows through the northern suburbs of Atlanta. Use your land legs as you explore one of the 15 land units strung like emeralds along the river.",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "hawai-i-volcanoes-national-park-overview",
+      "url": "https://www.nps.gov/havo/index.htm",
+      "title": "Hawaiʻi Volcanoes National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "eaf310f6498cd5b6893bc416d102e9ed6c834709e0a22b7a8f521faf39d5f3d7",
+      "facts": [
+        {
+          "id": "hawai-i-volcanoes-national-park-overview-fact-1",
+          "statement": "The park offers short walks and scenic drives as well as wilderness activities.",
+          "evidence": "From wilderness adventures to short walks and scenic drives, there's plenty to do in Hawaiʻi Volcanoes National Park.",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "hawai-i-volcanoes-national-park-visit",
+      "url": "https://www.nps.gov/havo/planyourvisit/index.htm",
+      "title": "Hawaiʻi Volcanoes National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-10",
+      "contentHash": "1ab82d45ec3b3238d4a933843f777c97d32a1db1af1366582b74b527f1ec4949",
+      "facts": [
+        {
+          "id": "hawai-i-volcanoes-national-park-visit-fact-1",
+          "statement": "The park warns of unstable cliffs, sinkholes and volcanic gases, and directs visitors to designated trails and overlooks.",
+          "evidence": "Stick to designated trails and overlooks for your safety. Hidden sinkholes, unstable cliffs, and volcanic gases pose potential hazards.",
+          "checkedAt": "2026-12-10",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
