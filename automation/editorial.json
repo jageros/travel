@@ -400,6 +400,12 @@
       "publishedAt": "2026-12-10T01:34:03.012Z",
       "contentSha256": "a103423259b8f3817eda18091d1bf41d37193b605efa1362d232fc3a45079ff0",
       "manualApproval": false
+    },
+    {
+      "slug": "chattahoochee-river-national-recreation-area",
+      "publishedAt": "2026-12-10T01:40:48.105Z",
+      "contentSha256": "88b0b67a627fbcd7eb4bb4c6ca60aff14ff2c388548f6c666001cf6ffc43229f",
+      "manualApproval": false
     }
   ]
 }
