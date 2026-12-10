@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "biscayne-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-10"
 "checkedAt": "2026-12-10"
+"publishedAt": "2026-12-10"
 ---
 
 ## Why this place is worth visiting
