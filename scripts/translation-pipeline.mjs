@@ -2,7 +2,8 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isDay, isSlug, parseArticle, readArticles, readJson, serializeArticle, sha256, writeJson } from './content-lib.mjs';
-import goldenGate from '../src/data/golden-gate-attraction.json' with { type: 'json' };
+import { fromMarkdown } from 'mdast-util-from-markdown';
+import { articleSourceIds, articleSupplementalContent, attractionHighlights, carFreePlanningHeading } from '../src/lib/article-supplement.mjs';
 
 const DEFAULT_LOCALES = [
   ['en-US', '', 'English', 'ltr'], ['es', 'es', 'Español', 'ltr'], ['fr', 'fr', 'Français', 'ltr'],
@@ -100,10 +101,28 @@ export async function readTranslations(root) {
 function articleLocaleKey(locale, slug) { return `${locale}:${slug}`; }
 
 export function supplementalDigest(source) {
-  const value = source.data.slug === goldenGate.slug
-    ? goldenGate
-    : { facts: source.data.facts ?? [], hero: source.data.hero ?? null };
-  return sha256(JSON.stringify(value));
+  return sha256(JSON.stringify(articleSupplementalContent(source)));
+}
+
+export function translationSourceInput(source) {
+  if (!source || source.data.status !== 'published') throw new Error('Translation source must be a published article');
+  const highlights = attractionHighlights(source);
+  const body = highlights
+    ? [
+      ...highlights.sections.map(({ heading, text }) => `## ${heading}\n\n${text}`),
+      `## ${carFreePlanningHeading}`,
+      source.body.trim(),
+    ].join('\n\n')
+    : source.body;
+  return {
+    sourceSlug: source.data.slug,
+    sourceDigest: source.digest,
+    supplementalDigest: supplementalDigest(source),
+    title: source.data.title,
+    description: highlights?.reason ?? source.data.description,
+    body,
+    sources: articleSourceIds(source),
+  };
 }
 
 export async function translationPlan(root, { maxOriginals = 4, locales: localeInput } = {}) {
@@ -152,15 +171,45 @@ function validateTranslationText(draft, locale, { minimumH2 = 2 } = {}) {
   return body;
 }
 
+function markdownShape(body) {
+  const tree = fromMarkdown(body);
+  const headings = [];
+  const links = [];
+  for (const node of tree.children) {
+    if (node.type === 'heading' && node.depth === 2) headings.push(body.slice(node.position.start.offset, node.position.end.offset).trim());
+  }
+  function visit(node) {
+    if (node.type === 'link' || node.type === 'definition') links.push(node.url);
+    for (const child of node.children ?? []) visit(child);
+  }
+  visit(tree);
+  return { headings, links };
+}
+
+function validateTranslationForSource(source, locale, draft) {
+  const body = validateTranslationText(draft, locale, { minimumH2: Math.max(2, (source?.body.match(/^##\s+/gm) ?? []).length) });
+  if (!source || !attractionHighlights(source)) return body;
+
+  const expected = markdownShape(translationSourceInput(source).body);
+  const actual = markdownShape(body);
+  if (actual.headings.length !== expected.headings.length ||
+      new Set(actual.headings.map(heading => heading.toLowerCase())).size !== actual.headings.length ||
+      actual.headings.some(heading => expected.headings.some(original => original.toLowerCase() === heading.toLowerCase()))) {
+    throw new Error(`Translation needs all ${expected.headings.length} distinct localized attraction and travel-planning H2 sections`);
+  }
+  if (actual.links.length !== expected.links.length || actual.links.some((link, index) => link !== expected.links[index])) {
+    throw new Error('Translation must preserve the destinations and order of the source Markdown links');
+  }
+  return body;
+}
+
 export function translationFromDraft(source, locale, draft, now = new Date()) {
   if (!source || source.data.status !== 'published') throw new Error('Translations can only be created for published source articles');
-  const body = validateTranslationText(draft, locale, { minimumH2: Math.max(2, (source.body.match(/^##\s+/gm) ?? []).length) });
+  const body = validateTranslationForSource(source, locale, draft);
   const data = {
     title: draft.title.trim(), description: draft.description.trim(),
     locale, sourceSlug: source.data.slug, sourceDigest: source.digest,
-    // Supplemental attraction copy and registered facts are inherited from the source
-    // until their own localized overlay is supplied. Keeping a separate fingerprint
-    // lets the renderer invalidate only affected translations later.
+    // Keep translated attraction copy tied to the original supplemental data.
     supplementalDigest: supplementalDigest(source),
     status: 'review',
     updatedAt: isoDate(now),
@@ -173,13 +222,14 @@ export function translationFromDraft(source, locale, draft, now = new Date()) {
 
 function isoDate(date) { return new Intl.DateTimeFormat('en-CA', { timeZone: 'UTC', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date); }
 
-export async function saveTranslationDraft(root, locale, sourceSlug, draft, { now = new Date(), expectedSourceDigest } = {}) {
+export async function saveTranslationDraft(root, locale, sourceSlug, draft, { now = new Date(), expectedSourceDigest, expectedSupplementalDigest } = {}) {
   const [articles, locales] = await Promise.all([readArticles(root), readLocaleRegistry(root)]);
   const source = articles.find(article => article.data.slug === sourceSlug && article.data.status === 'published');
   if (!source) throw new Error('Translation source must be a published article');
   const localeRecord = locales.find(record => record.code === locale && record.enabled && record.path !== '');
   if (!localeRecord) throw new Error(`Locale is not enabled for translation: ${locale}`);
   if (expectedSourceDigest && expectedSourceDigest !== source.digest) throw new Error('Source article changed since translation was planned');
+  if (expectedSupplementalDigest && expectedSupplementalDigest !== supplementalDigest(source)) throw new Error('Source supplement changed since translation was planned');
   const translation = translationFromDraft(source, locale, draft, now);
   const file = path.join(root, safeTranslationPath(locale, sourceSlug, localeRecord.path));
   await fs.mkdir(path.dirname(file), { recursive: true });
@@ -209,12 +259,12 @@ export async function publishTranslations(root, { now = new Date(), locales: loc
     if (!enabled.has(translation.data.locale)) errors.push('locale is not enabled');
     if (source && translation.data.sourceDigest !== source.digest) errors.push('source article digest changed');
     if (source && translation.data.supplementalDigest !== supplementalDigest(source)) errors.push('source supplemental content changed');
-    if (sourceRegistry) errors.push(...sourceGateErrors(source, sourceRegistry, report, now));
+    if (source && sourceRegistry) errors.push(...sourceGateErrors(source, sourceRegistry, report, now));
     if (typeof sourceCheck === 'function') {
       const check = await sourceCheck(source, translation);
       if (check !== true) errors.push(typeof check === 'string' ? check : 'source verification failed');
     }
-    try { validateTranslationText({ title: translation.data.title, description: translation.data.description, body: translation.body, photoAlt: translation.data.photoAlt, photoCaption: translation.data.photoCaption }, translation.data.locale, { minimumH2: Math.max(2, (source?.body.match(/^##\s+/gm) ?? []).length) }); }
+    try { validateTranslationForSource(source, translation.data.locale, { title: translation.data.title, description: translation.data.description, body: translation.body, photoAlt: translation.data.photoAlt, photoCaption: translation.data.photoCaption }); }
     catch (error) { errors.push(error.message); }
     if (errors.length) { results.push({ locale: translation.data.locale, sourceSlug: translation.data.sourceSlug, status: 'held', errors }); continue; }
     const data = { ...translation.data, status: 'published', updatedAt: isoDate(now) };
@@ -231,7 +281,7 @@ function sourceGateErrors(source, registry, report, now) {
   if (!Number.isFinite(checked) || checked > now.getTime() || now.getTime() - checked > 24 * 3600000) return ['official source report is missing or stale'];
   const sourceById = new Map((registry.sources ?? []).map(item => [item.id, item]));
   const reportById = new Map((report.sources ?? []).map(item => [item.id, item]));
-  for (const id of source.data.sources ?? []) {
+  for (const id of articleSourceIds(source)) {
     const registered = sourceById.get(id);
     const observed = reportById.get(id);
     const observedAt = Date.parse(observed?.checkedAt);
@@ -240,7 +290,9 @@ function sourceGateErrors(source, registry, report, now) {
       errors.push(`official source requires fresh verification: ${id}`);
     }
   }
-  const facts = new Set(source.data.facts ?? []);
+  const supplementalFacts = (attractionHighlights(source)?.sources ?? [])
+    .flatMap(id => (sourceById.get(id)?.facts ?? []).map(fact => fact.id));
+  const facts = new Set([...(source.data.facts ?? []), ...supplementalFacts]);
   for (const conflict of report.conflicts ?? []) if (facts.has(conflict)) errors.push(`registered fact evidence requires fresh verification: ${conflict}`);
   return errors;
 }
@@ -263,7 +315,7 @@ export async function validateTranslations(root, { now = new Date(), locales: lo
     if (source && translation.data.supplementalDigest !== supplementalDigest(source)) errors.push(`${translation.file}: supplemental content digest is stale`);
     if (translation.data.updatedAt > isoDate(now)) errors.push(`${translation.file}: updatedAt is in the future`);
     if (source) {
-      try { validateTranslationText({ title: translation.data.title, description: translation.data.description, body: translation.body, photoAlt: translation.data.photoAlt, photoCaption: translation.data.photoCaption }, translation.data.locale, { minimumH2: Math.max(2, (source.body.match(/^##\s+/gm) ?? []).length) }); }
+      try { validateTranslationForSource(source, translation.data.locale, { title: translation.data.title, description: translation.data.description, body: translation.body, photoAlt: translation.data.photoAlt, photoCaption: translation.data.photoCaption }); }
       catch (error) { errors.push(`${translation.file}: ${error.message}`); }
     }
   }
@@ -302,11 +354,19 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       const result = await validateTranslations(root);
       console.log(JSON.stringify(result, null, 2));
       if (result.errors.length) process.exitCode = 1;
+    } else if (args.includes('--source')) {
+      const slug = args[args.indexOf('--source') + 1];
+      const source = (await readArticles(root)).find(article => article.data.slug === slug);
+      console.log(JSON.stringify(translationSourceInput(source), null, 2));
     } else if (args.includes('--save')) {
       const locale = args[args.indexOf('--save') + 1];
       const sourceSlug = args[args.indexOf('--save') + 2];
-      console.log(JSON.stringify(await saveTranslationDraft(root, locale, sourceSlug, await readStdin()), null, 2));
+      const option = name => args.includes(name) ? args[args.indexOf(name) + 1] : undefined;
+      console.log(JSON.stringify(await saveTranslationDraft(root, locale, sourceSlug, await readStdin(), {
+        expectedSourceDigest: option('--expected-source-digest'),
+        expectedSupplementalDigest: option('--expected-supplemental-digest'),
+      }), null, 2));
     } else if (args.includes('--publish')) console.log(JSON.stringify(await runTranslationPipeline(root, { publish: true, max: args.includes('--max') ? Number(args[args.indexOf('--max') + 1]) : Infinity }), null, 2));
-    else throw new Error('Use --plan, --save <locale> <source-slug>, --publish, or --validate');
+    else throw new Error('Use --plan, --source <source-slug>, --save <locale> <source-slug>, --publish, or --validate');
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }

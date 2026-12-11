@@ -5,6 +5,7 @@ import ArticleFactPanel from '../../components/ArticleFactPanel.astro';
 import Photo from '../../components/Photo.astro';
 import { articleHref, destinationDetails, destinationPlace, formatDate } from '../../lib/content';
 import { articleFacts, articleSources } from '../../lib/sources';
+import { articleSourceIds } from '../../lib/article-supplement.mjs';
 import { getArticlePhoto } from '../../lib/photos';
 import { getLocale, localeLabels, localePath, sourceArticleDigest, sourceSupplementalDigest } from '../../lib/i18n.mjs';
 import { SITE_EDITORIAL_TEAM, SITE_NAME, SITE_URL, isReviewPreview } from '../../lib/site';
@@ -40,7 +41,7 @@ const sourcePath = articleHref(source);
 const path = localePath(locale.code, sourcePath);
 const topicPath = localePath(locale.code, destination ? '/destinations/' : '/guides/');
 const facts = articleFacts(source.data.facts);
-const sources = articleSources([...new Set(source.data.sources)]);
+const sources = articleSources(articleSourceIds(source));
 const canonical = new URL(path, SITE_URL).href;
 const place = destination ? {
   '@type': 'TouristAttraction',

@@ -9,6 +9,7 @@ import Photo from '../components/Photo.astro';
 import { getArticlePhoto } from './photos';
 import { type Article, articleHref, visibleArticles, formatDate, getTopic, destinationTopic, destinationDetails, destinationPlace, destinationCategories, attractionHighlights } from './content';
 import { articleSources, articleFacts } from './sources';
+import { articleSourceIds, carFreePlanningHeading } from './article-supplement.mjs';
 import { SITE_URL, SITE_NAME, SITE_EDITORIAL_TEAM } from './site';
 interface Props { article: Article }
 const {article}=Astro.props;
@@ -16,7 +17,7 @@ const {Content,headings}=await render(article);
 const destination = destinationDetails(article);
 const highlights = attractionHighlights(article);
 const topic = destination ? destinationTopic : getTopic(article.data.topic);
-const sources = articleSources([...new Set([...article.data.sources, ...(highlights?.sources ?? [])])]);
+const sources = articleSources(articleSourceIds(article));
 const facts=articleFacts(article.data.facts);
 const related=(await visibleArticles()).filter(item=>article.data.related.includes(item.data.slug));
 const heroPhoto = await getArticlePhoto(article.data.hero);
@@ -64,7 +65,7 @@ const articleData=isPublished?{
   <aside class="article-sidebar" aria-label="On this page"><p class="eyebrow">On this page</p><nav><ul>
     {highlights ? <>
       {highlights.sections.map(({ heading }, index) => <li><a href={`#visit-${index + 1}`}>{heading}</a></li>)}
-      <li><a href="#car-free-planning">Plan a car-free visit</a></li>
+      <li><a href="#car-free-planning">{carFreePlanningHeading}</a></li>
     </> : headings.filter(heading => heading.depth === 2).map(heading => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}
     <li><a href="#official-sources">Official sources</a></li>
   </ul></nav></aside>
@@ -73,7 +74,7 @@ const articleData=isPublished?{
     {!destination && <ArticleFactPanel facts={facts} title="Source notes for this guide" />}
     {highlights && <div class="prose">
       {highlights.sections.map(({ heading, text }, index) => <section id={`visit-${index + 1}`}><h2>{heading}</h2><p>{text}</p></section>)}
-      <h2 id="car-free-planning">Plan a car-free visit</h2>
+      <h2 id="car-free-planning">{carFreePlanningHeading}</h2>
     </div>}
     <div class="prose"><Content/></div>
     {destination && <ArticleFactPanel facts={facts} title="Check current visitor details" />}
