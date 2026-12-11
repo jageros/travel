@@ -1603,14 +1603,14 @@
       "url": "https://www.nps.gov/brvb/planyourvisit/index.htm",
       "title": "Brown v. Board of Education National Historical Park visitor information",
       "publisher": "National Park Service",
-      "checkedAt": "2026-11-28",
-      "contentHash": "a7449e002bfcb963f153ce02de3858705003ef1c4c63d68dcadb261b3c5bccbd",
+      "checkedAt": "2026-12-11",
+      "contentHash": "d8151e7c8098172306b2bcf83cd9f06271d9f63bedc0f3c54512f0f8fb5660d0",
       "facts": [
         {
           "id": "brown-v-board-of-education-national-historical-park-visit-fact-1",
-          "statement": "The park’s visit planner directs visitors to basic information, including directions, contact information, and hours.",
-          "evidence": "Basic Information Find hours of operation, contact information, and directions here.",
-          "checkedAt": "2026-11-28",
+          "statement": "The park’s visit planner directs visitors to basic information, including hours, directions, and accessibility.",
+          "evidence": "Basic Information Find essential information for visiting Brown v. Board of Education National Historical Park, including hours, directions, and accessibility",
+          "checkedAt": "2026-12-11",
           "dynamic": false
         }
       ]
@@ -2260,7 +2260,7 @@
       "title": "Carlsbad Caverns National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-11",
-      "contentHash": "059764557a7dc9aca2763129aa2899be83f6a16475bc73289c1c5acad585e584",
+      "contentHash": "a756a0f64b76a6fd2a0b139c2c3a695a0c1d31da0b26144b445f806d8e091038",
       "facts": [
         {
           "id": "carlsbad-caverns-national-park-overview-fact-1",
@@ -3439,7 +3439,7 @@
       "title": "Chattahoochee River National Recreation Area overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-11",
-      "contentHash": "f22e6164bf28fdb6123b2a0237ff0c31f53e8eeb0fb0c90dbb16db9ad7ba3a20",
+      "contentHash": "1228beb9e5f310bcb534f12c386152a00a96a8b37bd5c574abe2e30e2d00e90b",
       "facts": [
         {
           "id": "chattahoochee-river-national-recreation-area-overview-fact-1",
@@ -3496,6 +3496,159 @@
           "id": "hawai-i-volcanoes-national-park-visit-fact-1",
           "statement": "The park warns of unstable cliffs, sinkholes and volcanic gases, and directs visitors to designated trails and overlooks.",
           "evidence": "Stick to designated trails and overlooks for your safety. Hidden sinkholes, unstable cliffs, and volcanic gases pose potential hazards.",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "craters-of-the-moon-national-monument-preserve-overview",
+      "url": "https://www.nps.gov/crmo/index.htm",
+      "title": "Craters Of The Moon National Monument & Preserve overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "2b27b9c5723dffb1e296e92a338201275afbbbb1084ead40693cbbf75a1c05b2",
+      "facts": [
+        {
+          "id": "craters-of-the-moon-national-monument-preserve-overview-fact-1",
+          "statement": "The park’s current conditions information covers the visitor center, roads, trails and campgrounds.",
+          "evidence": "Check the status of the visitor center, roads, trails, & campgrounds.",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "craters-of-the-moon-national-monument-preserve-visit",
+      "url": "https://www.nps.gov/crmo/planyourvisit/index.htm",
+      "title": "Craters Of The Moon National Monument & Preserve visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "7adcfbc46b156468749971dd0f43dfba02369cd81f8ebd3a9faa1f84c8a779a2",
+      "facts": [
+        {
+          "id": "craters-of-the-moon-national-monument-preserve-visit-fact-1",
+          "statement": "The park’s trip planning pages organize visits around the Loop Road and additional areas.",
+          "evidence": "Places to Go Travel the Loop Road or explore off the beaten path",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "craters-of-the-moon-national-monument-preserve-highlights",
+      "url": "https://www.nps.gov/crmo/planyourvisit/placestogo.htm",
+      "title": "Craters Of The Moon National Monument & Preserve highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "2a8fdc7437affcf46adf406b42bc8129ef7c79e79821e545038605249962410c",
+      "facts": [
+        {
+          "id": "craters-of-the-moon-national-monument-preserve-highlights-fact-1",
+          "statement": "The Robert Limbert Visitor Center is just inside the entrance and provides maps and exhibits.",
+          "evidence": "Start your visit at the Robert Limbert Visitor Center , just inside the entrance, where you'll find maps, exhibits",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-philadelphia-national-historic-site-overview",
+      "url": "https://www.nps.gov/neph/index.htm",
+      "title": "New Philadelphia National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "e063fc9fc8432136e2558ea6b49dad6798868d90b4fe7c4db74622005a02f6c2",
+      "facts": [
+        {
+          "id": "new-philadelphia-national-historic-site-overview-fact-1",
+          "statement": "The National Park Service provides planning guidance for this national historic site.",
+          "evidence": "Check out helpful information to plan your visit and know what to expect at this new national park.",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-philadelphia-national-historic-site-visit",
+      "url": "https://www.nps.gov/neph/planyourvisit/index.htm",
+      "title": "New Philadelphia National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "0c7be1afb3e0e3f332937a4510d28f57f3789a78fc1b6877b55a2026041002ed",
+      "facts": [
+        {
+          "id": "new-philadelphia-national-historic-site-visit-fact-1",
+          "statement": "New Philadelphia is in Barry, Illinois, and has an information kiosk with outdoor exhibits at the entrance.",
+          "evidence": "An information kiosk is at the park entrance. Stop here for brochures, outdoor exhibits, and public Wi Fi.",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "new-philadelphia-national-historic-site-highlights",
+      "url": "https://www.nps.gov/neph/planyourvisit/things2do.htm",
+      "title": "New Philadelphia National Historic Site highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "71c121c3d8db18ef08c59757a37fd23ced92d099cb709f932ea349e49f41f0bb",
+      "facts": [
+        {
+          "id": "new-philadelphia-national-historic-site-highlights-fact-1",
+          "statement": "The New Philadelphia Association manages an augmented reality walking tour.",
+          "evidence": "walking tour of the site using an augmented virtual reality app managed by the New Philadelphia Association.",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "george-rogers-clark-national-historical-park-overview",
+      "url": "https://www.nps.gov/gero/index.htm",
+      "title": "George Rogers Clark National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "6a522a5fe08c58fc2fca125a91be8d457807004dc731671281eb91acf0815d18",
+      "facts": [
+        {
+          "id": "george-rogers-clark-national-historical-park-overview-fact-1",
+          "statement": "The memorial draws on Beaux-Arts architecture.",
+          "evidence": "The George Rogers Clark Memorial embraces the Beaux-Arts style of architecture",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "george-rogers-clark-national-historical-park-visit",
+      "url": "https://www.nps.gov/gero/planyourvisit/index.htm",
+      "title": "George Rogers Clark National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "e481a5ed5c7a21cf2e6db770f23a508bf12a9a35a3fc803ea97c24d6204e0fbf",
+      "facts": [
+        {
+          "id": "george-rogers-clark-national-historical-park-visit-fact-1",
+          "statement": "The visitor planner directs visitors to check with rangers regarding memorial entry.",
+          "evidence": "To go inside the memorial building, please check with rangers at the Visitor Center first",
+          "checkedAt": "2026-12-11",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "george-rogers-clark-national-historical-park-highlights",
+      "url": "https://www.nps.gov/gero/planyourvisit/placestogo.htm",
+      "title": "George Rogers Clark National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-11",
+      "contentHash": "1ddf48ea2d456ad1757b01ccd998f8f0d25626923026ecd29eec50f4acfbfab9",
+      "facts": [
+        {
+          "id": "george-rogers-clark-national-historical-park-highlights-fact-1",
+          "statement": "The park’s places guide lists a film, a museum and ranger information at the visitor center.",
+          "evidence": "Watch the park movie, visit the museum, shop in the bookstore, and talk to rangers.",
           "checkedAt": "2026-12-11",
           "dynamic": false
         }
