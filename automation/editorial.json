@@ -406,6 +406,12 @@
       "publishedAt": "2026-12-10T01:40:48.105Z",
       "contentSha256": "88b0b67a627fbcd7eb4bb4c6ca60aff14ff2c388548f6c666001cf6ffc43229f",
       "manualApproval": false
+    },
+    {
+      "slug": "hawai-i-volcanoes-national-park",
+      "publishedAt": "2026-12-11T02:17:15.686Z",
+      "contentSha256": "71af2dbdec98f3f2538632b47c337f5f98941f046eecd834942d6131d52eead1",
+      "manualApproval": false
     }
   ]
 }

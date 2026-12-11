@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "hawai-i-volcanoes-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-10"
 "checkedAt": "2026-12-10"
+"publishedAt": "2026-12-11"
 ---
 
 ## Why this place is worth visiting
