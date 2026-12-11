@@ -418,6 +418,12 @@
       "publishedAt": "2026-12-11T02:29:12.093Z",
       "contentSha256": "17b80670d3d1e3703d1530371149d2df7404c3d2069c175112a57ab2d54982e5",
       "manualApproval": false
+    },
+    {
+      "slug": "new-philadelphia-national-historic-site",
+      "publishedAt": "2026-12-11T02:36:44.134Z",
+      "contentSha256": "b0747df89b2544a2cc13a9d89a3382a2eb5d4e111c09ec9455b83575bd10e29c",
+      "manualApproval": false
     }
   ]
 }
