@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { parseDocument } from 'yaml';
-import goldenGate from '../data/golden-gate-attraction.json' with { type: 'json' };
+import { articleSupplementalContent } from './article-supplement.mjs';
 
 /** @typedef {{ code: string, path: string, hreflang: string, label: string, dir: 'ltr'|'rtl' }} Locale */
 /** @type {ReadonlyArray<Locale>} */
@@ -87,8 +87,5 @@ export function sourceArticleDigest(article) {
 }
 
 export function sourceSupplementalDigest(article) {
-  const value = article.data.slug === goldenGate.slug
-    ? goldenGate
-    : { facts: article.data.facts ?? [], hero: article.data.hero ?? null };
-  return digest(JSON.stringify(value));
+  return digest(JSON.stringify(articleSupplementalContent(article)));
 }

@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { isReviewPreview } from './site';
 import topicRecords from '../data/topics.json';
 import categoryLabels from '../data/destination-categories.json';
-import goldenGate from '../data/golden-gate-attraction.json';
+import { attractionHighlights } from './article-supplement.mjs';
 import editorial from '../../automation/editorial.json';
 
 export type Article = CollectionEntry<'articles'>;
@@ -19,9 +19,7 @@ export function getTopic(slug: string) {
 export const destinationTopic = getTopic('us-destinations');
 export const sanFranciscoTopic = getTopic('san-francisco-without-a-car');
 
-export function attractionHighlights(article: Article) {
-  return article.data.slug === goldenGate.slug ? goldenGate : undefined;
-}
+export { attractionHighlights };
 
 export function destinationDetails(article: Article) {
   const special = attractionHighlights(article);

@@ -4,7 +4,8 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { parseArticle, serializeArticle, writeJson } from '../scripts/content-lib.mjs';
-import { publishTranslations, readTranslations, saveTranslationDraft, translationFromDraft, translationLocales, translationPlan, validateTranslations } from '../scripts/translation-pipeline.mjs';
+import { publishTranslations, readTranslations, saveTranslationDraft, translationFromDraft, translationLocales, translationPlan, translationSourceInput, validateTranslations } from '../scripts/translation-pipeline.mjs';
+import { sourceSupplementalDigest } from '../src/lib/i18n.mjs';
 
 const now = new Date('2026-11-19T09:00:00.000Z');
 const sourceBody = `## Why this place is worth visiting\n\n${'A practical planning detail for this destination. '.repeat(18)}\n\n## What to see\n\nReview the official visitor information before you travel.`;
@@ -103,3 +104,70 @@ test('publication requires a fresh unchanged official-source report when a regis
   assert.deepEqual(await publishTranslations(root, { now }), [{ locale: 'fr', sourceSlug: 'sample-park', status: 'published' }]);
 });
 
+
+test('Golden Gate translation includes the attraction supplement, car-free guide and unchanged link targets', async () => {
+  const raw = await fs.readFile(new URL('../src/content/articles/golden-gate-bridge-without-a-car.md', import.meta.url), 'utf8');
+  const bridge = parseArticle(raw, 'golden-gate-bridge-without-a-car.md');
+  const input = translationSourceInput(bridge);
+  assert.equal(input.sourceDigest, bridge.digest);
+  assert.equal(input.supplementalDigest, sourceSupplementalDigest(bridge));
+  assert.deepEqual(input.sources, [...bridge.data.sources, 'golden-gate-visit']);
+  assert.match(input.body, /^## Why this place is worth visiting\n/);
+  assert.match(input.body, /## What to check before going[\s\S]+## Plan a car-free visit[\s\S]+## Pick a visit pattern with a clear finish/);
+  assert.ok(input.body.endsWith(bridge.body.trim()));
+  assert.equal((input.body.match(/^## /gm) ?? []).length, 10);
+
+  const headings = [
+    'Pourquoi visiter ce lieu', 'Que voir', 'À qui cette visite convient', 'Que vérifier avant de partir',
+    'Organiser une visite sans voiture', 'Choisir le parcours', 'Préparer les deux arrêts',
+    'Préparer la traversée', 'Vérifier les règles pour les piétons', 'Séparer les tarifs et les correspondances',
+  ];
+  let sectionIndex = 0;
+  const body = input.body.replace(/^## .+$/gm, () => `## ${headings[sectionIndex++]}`);
+  const draft = {
+    title: 'Visiter le pont du Golden Gate sans voiture',
+    description: 'Découvrez les points de vue et préparez une promenade ou une traversée.',
+    body,
+  };
+  assert.throws(() => translationFromDraft(bridge, 'fr', { ...draft, body: bridge.body }, now), /10 distinct localized/);
+  assert.throws(() => translationFromDraft(bridge, 'fr', { ...draft, body: `${input.body}` }, now), /localized attraction/);
+  assert.throws(() => translationFromDraft(bridge, 'fr', { ...draft, body: body.replace('/guides/bart-vs-muni-clipper/', '/guides/') }, now), /preserve the destinations/);
+  const review = translationFromDraft(bridge, 'fr', draft, now);
+  assert.equal(review.data.sourceDigest, bridge.digest);
+  assert.equal(review.data.supplementalDigest, input.supplementalDigest);
+});
+
+test('Golden Gate translation publication requires the supplemental source and its evidence', async t => {
+  const root = await fixture(t);
+  const slug = 'golden-gate-bridge-without-a-car';
+  const articleFile = path.join(root, 'src/content/articles', `${slug}.md`);
+  const raw = await fs.readFile(new URL('../src/content/articles/golden-gate-bridge-without-a-car.md', import.meta.url), 'utf8');
+  const bridge = parseArticle(raw, `${slug}.md`);
+  await fs.writeFile(articleFile, raw);
+  const input = translationSourceInput(bridge);
+  const supplementalFact = 'golden-gate-onsite-exhibits';
+  const sources = input.sources.map(id => ({
+    id, contentHash: 'a'.repeat(64), ...(id === 'golden-gate-visit' ? { facts: [{ id: supplementalFact }] } : {}),
+  }));
+  const checkedAt = now.toISOString();
+  const observed = sources.map(({ id, contentHash }) => ({ id, contentHash, status: 'unchanged', checkedAt }));
+  await writeJson(path.join(root, 'automation/sources.json'), { sources });
+  let sectionIndex = 1;
+  const draft = {
+    title: 'Visiter le pont du Golden Gate sans voiture',
+    description: 'Découvrez les points de vue et préparez une promenade ou une traversée.',
+    body: input.body.replace(/^## .+$/gm, () => `## Préparer le parcours, partie ${sectionIndex++}`),
+  };
+  await assert.rejects(saveTranslationDraft(root, 'fr', slug, draft, { now, expectedSupplementalDigest: '1'.repeat(64) }), /supplement changed/);
+  await saveTranslationDraft(root, 'fr', slug, draft, {
+    now, expectedSourceDigest: input.sourceDigest, expectedSupplementalDigest: input.supplementalDigest,
+  });
+  const attempt = sourceReport => publishTranslations(root, { now, sourceReport });
+  const missing = await attempt({ checkedAt, sources: observed.filter(item => item.id !== 'golden-gate-visit'), conflicts: [] });
+  assert.deepEqual(missing[0].errors, ['official source requires fresh verification: golden-gate-visit']);
+  const conflict = await attempt({ checkedAt, sources: observed, conflicts: [supplementalFact] });
+  assert.deepEqual(conflict[0].errors, [`registered fact evidence requires fresh verification: ${supplementalFact}`]);
+  assert.deepEqual(await attempt({ checkedAt, sources: observed, conflicts: [] }), [{ locale: 'fr', sourceSlug: slug, status: 'published' }]);
+  assert.equal(await fs.readFile(articleFile, 'utf8'), raw);
+  assert.deepEqual((await validateTranslations(root, { now })).errors, []);
+});
