@@ -1996,6 +1996,96 @@
         "Hawaiʻi Volcanoes National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "craters-of-the-moon-national-monument-preserve",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Craters of the Moon trip choose a Loop Road stop and a manageable walk on the lava landscape?",
+      "brief": "Help first-time visitors choose their main view of the lava landscape and a walk that fits their group. Check the Loop Road and choose a smaller outing if the road or trails are unavailable.",
+      "sources": [
+        "craters-of-the-moon-national-monument-preserve-overview",
+        "craters-of-the-moon-national-monument-preserve-visit",
+        "craters-of-the-moon-national-monument-preserve-highlights"
+      ],
+      "facts": [
+        "craters-of-the-moon-national-monument-preserve-overview-fact-1",
+        "craters-of-the-moon-national-monument-preserve-visit-fact-1",
+        "craters-of-the-moon-national-monument-preserve-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Idaho",
+      "location": "Arco, Carey and Rupert",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "craters-of-the-moon-national-monument-preserve"
+      },
+      "queryAliases": [
+        "Craters Of The Moon National Monument & Preserve"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "new-philadelphia-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first visit to New Philadelphia use the outdoor exhibits and choose whether to take the augmented reality walk?",
+      "brief": "Help first-time visitors understand what they will find at this former pioneer town in Illinois, choose between the entrance exhibits and an outdoor walk, and verify current access and facilities.",
+      "sources": [
+        "new-philadelphia-national-historic-site-overview",
+        "new-philadelphia-national-historic-site-visit",
+        "new-philadelphia-national-historic-site-highlights"
+      ],
+      "facts": [
+        "new-philadelphia-national-historic-site-overview-fact-1",
+        "new-philadelphia-national-historic-site-visit-fact-1",
+        "new-philadelphia-national-historic-site-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Illinois",
+      "location": "Barry",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "new-philadelphia-national-historic-site"
+      },
+      "queryAliases": [
+        "New Philadelphia National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "george-rogers-clark-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first visit to George Rogers Clark National Historical Park combine the visitor center, the memorial and the grounds?",
+      "brief": "Help visitors decide whether to focus on the story of Fort Sackville, the memorial architecture or an outdoor stop. Tie entry arrangements and accessibility to the official visitor pages.",
+      "sources": [
+        "george-rogers-clark-national-historical-park-overview",
+        "george-rogers-clark-national-historical-park-visit",
+        "george-rogers-clark-national-historical-park-highlights"
+      ],
+      "facts": [
+        "george-rogers-clark-national-historical-park-overview-fact-1",
+        "george-rogers-clark-national-historical-park-visit-fact-1",
+        "george-rogers-clark-national-historical-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Indiana",
+      "location": "Vincennes",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "george-rogers-clark-national-historical-park"
+      },
+      "queryAliases": [
+        "George Rogers Clark National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }
