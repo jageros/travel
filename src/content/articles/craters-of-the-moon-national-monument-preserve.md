@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "craters-of-the-moon-national-monument-preserve"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-11"
 "checkedAt": "2026-12-11"
+"publishedAt": "2026-12-11"
 ---
 
 ## Why this place is worth visiting

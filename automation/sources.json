@@ -1603,14 +1603,14 @@
       "url": "https://www.nps.gov/brvb/planyourvisit/index.htm",
       "title": "Brown v. Board of Education National Historical Park visitor information",
       "publisher": "National Park Service",
-      "checkedAt": "2026-11-28",
-      "contentHash": "a7449e002bfcb963f153ce02de3858705003ef1c4c63d68dcadb261b3c5bccbd",
+      "checkedAt": "2026-12-11",
+      "contentHash": "d8151e7c8098172306b2bcf83cd9f06271d9f63bedc0f3c54512f0f8fb5660d0",
       "facts": [
         {
           "id": "brown-v-board-of-education-national-historical-park-visit-fact-1",
-          "statement": "The park’s visit planner directs visitors to basic information, including directions, contact information, and hours.",
-          "evidence": "Basic Information Find hours of operation, contact information, and directions here.",
-          "checkedAt": "2026-11-28",
+          "statement": "The park’s visit planner directs visitors to basic information, including hours, directions, and accessibility.",
+          "evidence": "Basic Information Find essential information for visiting Brown v. Board of Education National Historical Park, including hours, directions, and accessibility",
+          "checkedAt": "2026-12-11",
           "dynamic": false
         }
       ]

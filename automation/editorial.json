@@ -412,6 +412,12 @@
       "publishedAt": "2026-12-11T02:17:15.686Z",
       "contentSha256": "71af2dbdec98f3f2538632b47c337f5f98941f046eecd834942d6131d52eead1",
       "manualApproval": false
+    },
+    {
+      "slug": "craters-of-the-moon-national-monument-preserve",
+      "publishedAt": "2026-12-11T02:29:12.093Z",
+      "contentSha256": "17b80670d3d1e3703d1530371149d2df7404c3d2069c175112a57ab2d54982e5",
+      "manualApproval": false
     }
   ]
 }
