@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "fort-larned-national-historic-site"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-12"
 "checkedAt": "2026-12-12"
+"publishedAt": "2026-12-12"
 ---
 
 ## Why this place is worth visiting
