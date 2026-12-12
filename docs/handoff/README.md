@@ -1,6 +1,15 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-11，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-12，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-12 定时任务结果
+
+- 依次发布 George Rogers Clark National Historical Park（`354da34`）、Herbert Hoover National Historic Site（`e9b3645`）、Fort Larned National Historic Site（`f2af043`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [George Rogers Clark National Historical Park CI](https://github.com/jageros/travel/actions/runs/48912228339/job/150430249444) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/9f81ae70-dab2-494f-9d8e-7367b2325ec5) · [Herbert Hoover National Historic Site CI](https://github.com/jageros/travel/actions/runs/48913702437/job/150435255198) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/f47bd44b-8eb4-4bb6-885d-ee0efb8afb5c) · [Fort Larned National Historic Site CI](https://github.com/jageros/travel/actions/runs/48914565059/job/150438176790) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/3b2797ec-ffd2-4996-9e20-53f4ad73417d)
+- 补稿 `511a08a` 将 Abraham Lincoln Birthplace National Historical Park、Fort Larned National Historic Site、Herbert Hoover National Historic Site 加入待发队列。核验 8 项 NPS 来源和 3 张 Commons 实景照片。队列现有 1 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/48912763146/job/150432065724) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/31b06052-71e2-467f-985d-c187b16436b6)
+- 译文 `4e94589` 为 Fort Larned National Historic Site、George Rogers Clark National Historical Park、Herbert Hoover National Historic Site上线 33 份译文。内容校验覆盖 704 份译文，170 项测试通过。生产和预览分别核验 904、905 页。线上检查覆盖 36 个攻略地址、6 个响应式图片地址、12 个语言首页、canonical、双向 hreflang 和 903 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/48915059556/job/150439857321) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/11557e93-d6fa-4cfe-8d90-2ec132bfe7b3) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-12T01:39:41.195Z` 覆盖 202 项，193 项与基线一致，9 项不可用，0 项证据冲突。布朗诉教育委员会国家历史公园访客页现行证据继续匹配基线。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
+- 旧金山三篇交通指南的译文继续等待 BART、Clipper 官方来源恢复及到期事实复核。
+- Birmingham 的匹配图片含复用权利尚未确认的当代雕塑。Denali 和 Coltsville 未找到同时通过现有景点身份及许可校验的照片。
 
 ### 2026-12-11 定时任务结果
 
