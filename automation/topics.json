@@ -2086,6 +2086,96 @@
         "George Rogers Clark National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "herbert-hoover-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first visit to Herbert Hoover National Historic Site prioritize the Birthplace Cottage and nearby historic buildings?",
+      "brief": "Build a walk around the tiny birthplace cottage and a historic-building pairing. Explain how visitors can extend it to the gravesite or make separate plans for the library and museum.",
+      "sources": [
+        "herbert-hoover-national-historic-site-overview",
+        "herbert-hoover-national-historic-site-visit",
+        "herbert-hoover-national-historic-site-highlights"
+      ],
+      "facts": [
+        "herbert-hoover-national-historic-site-overview-fact-1",
+        "herbert-hoover-national-historic-site-visit-fact-1",
+        "herbert-hoover-national-historic-site-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Iowa",
+      "location": "West Branch",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "herbert-hoover-national-historic-site"
+      },
+      "queryAliases": [
+        "Herbert Hoover National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "fort-larned-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "What should I see around the Fort Larned parade ground, and when should I add the History and Nature Trail?",
+      "brief": "Help a first-time visitor near Larned, Kansas decide between a focused walk around Fort Larned’s parade ground and an outing that also explores the History and Nature Trail. Explain how the two parts illuminate surviving and vanished structures. Point to site-specific routes and conditions without promising any interior, event, or trail access.",
+      "sources": [
+        "fort-larned-national-historic-site-overview",
+        "fort-larned-national-historic-site-visit"
+      ],
+      "facts": [
+        "fort-larned-national-historic-site-overview-fact-1",
+        "fort-larned-national-historic-site-overview-fact-2",
+        "fort-larned-national-historic-site-visit-fact-1",
+        "fort-larned-national-historic-site-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Kansas",
+      "location": "Larned",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "fort-larned-national-historic-site"
+      },
+      "queryAliases": [
+        "Fort Larned National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "abraham-lincoln-birthplace-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I visit Lincoln’s Birthplace Unit or also add the separate Boyhood Home Unit at Knob Creek?",
+      "brief": "Help first-time visitors near Hodgenville plan the Birthplace Unit as a focused stop and decide whether to add the separate Boyhood Home Unit at Knob Creek. Distinguish the symbolic cabin in the Memorial Building from the actual birthplace and the later childhood landscape. Verify each unit’s hours, routes, and access independently without promising entry.",
+      "sources": [
+        "abraham-lincoln-birthplace-national-historical-park-overview",
+        "abraham-lincoln-birthplace-national-historical-park-visit",
+        "abraham-lincoln-birthplace-national-historical-park-highlights"
+      ],
+      "facts": [
+        "abraham-lincoln-birthplace-national-historical-park-overview-fact-1",
+        "abraham-lincoln-birthplace-national-historical-park-visit-fact-1",
+        "abraham-lincoln-birthplace-national-historical-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Kentucky",
+      "location": "Hodgenville",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "abraham-lincoln-birthplace-national-historical-park"
+      },
+      "queryAliases": [
+        "Abraham Lincoln Birthplace National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }

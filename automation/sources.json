@@ -3653,6 +3653,156 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "herbert-hoover-national-historic-site-overview",
+      "url": "https://www.nps.gov/heho/index.htm",
+      "title": "Herbert Hoover National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "5ec762a94a61bd268a08879a96de8500bfd4ae33c2eca80e10ef73a83c4bece0",
+      "facts": [
+        {
+          "id": "herbert-hoover-national-historic-site-overview-fact-1",
+          "statement": "The memorial landscape includes historic buildings, exhibits and natural areas.",
+          "evidence": "A landscape of historic buildings, exhibits, and natural areas commemorate the life of Herbert Hoover.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "herbert-hoover-national-historic-site-visit",
+      "url": "https://www.nps.gov/heho/planyourvisit/index.htm",
+      "title": "Herbert Hoover National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "c336e70df8c72a3ad76d4efacd5ad824a9af06724edc0b7f968ec6ef1ef6fc62",
+      "facts": [
+        {
+          "id": "herbert-hoover-national-historic-site-visit-fact-1",
+          "statement": "The Presidential Library and Museum is on park grounds and operated by the National Archives and Records Administration.",
+          "evidence": "The Herbert Hoover Presidential Library and Museum is on park grounds. It is one of 16 presidential libraries operated by the National Archives and Records Administration",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "herbert-hoover-national-historic-site-highlights",
+      "url": "https://www.nps.gov/heho/planyourvisit/placestogo.htm",
+      "title": "Herbert Hoover National Historic Site highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "0911b9b3ff51112650d0c676e76b2e30b2ec8c8699885bce1195edc579adac32",
+      "facts": [
+        {
+          "id": "herbert-hoover-national-historic-site-highlights-fact-1",
+          "statement": "The historic structures include the Birthplace Cottage, Blacksmith Shop, Schoolhouse and Friends Meetinghouse.",
+          "evidence": "the Birthplace Cottage , the Blacksmith Shop , the Schoolhouse , and the Friends Meetinghouse",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-larned-national-historic-site-overview",
+      "url": "https://www.nps.gov/fols/index.htm",
+      "title": "Fort Larned National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "0fffcc523df68f48b5456328d9b7cbc35a2559fe67ca894328117cad8ef68214",
+      "facts": [
+        {
+          "id": "fort-larned-national-historic-site-overview-fact-1",
+          "statement": "The History and Nature Trail interpretation helps visitors learn about parts of Fort Larned and structures that no longer stand.",
+          "evidence": "Explore Fort Larned's natural areas and discover some of the long-lost structures",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        },
+        {
+          "id": "fort-larned-national-historic-site-overview-fact-2",
+          "statement": "The fort has historically restored sandstone buildings that the park introduces through a virtual tour.",
+          "evidence": "Discover the historically restored sandstone buildings.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-larned-national-historic-site-visit",
+      "url": "https://www.nps.gov/fols/planyourvisit/index.htm",
+      "title": "Fort Larned National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "994ab2a0c12309e08963b2dd3564d57d7340408c181d18a4ad7e1dd4eb682529",
+      "facts": [
+        {
+          "id": "fort-larned-national-historic-site-visit-fact-1",
+          "statement": "The park describes nine original buildings restored to their historic appearance and one reconstructed building.",
+          "evidence": "nine original buildings restored to their historic appearance (and one reconstructed building)",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        },
+        {
+          "id": "fort-larned-national-historic-site-visit-fact-2",
+          "statement": "The visitor planner directs visitors to check alerts and temporary closures, with particular attention to winter visits.",
+          "evidence": "Check for alerts and temporary closures, especially if you're planning a visit in the winter.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "abraham-lincoln-birthplace-national-historical-park-overview",
+      "url": "https://www.nps.gov/abli/index.htm",
+      "title": "Abraham Lincoln Birthplace National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "27e572e0282212ac80250e3389d48c0108d0d802cdf2afff56d4ebb04892fcf8",
+      "facts": [
+        {
+          "id": "abraham-lincoln-birthplace-national-historical-park-overview-fact-1",
+          "statement": "The park places the Symbolic Cabin inside the Memorial Building at the site where Abraham Lincoln was born.",
+          "evidence": "the place Abraham Lincoln was born. Step inside the Memorial Building which houses the Symbolic Cabin.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "abraham-lincoln-birthplace-national-historical-park-visit",
+      "url": "https://www.nps.gov/abli/planyourvisit/index.htm",
+      "title": "Abraham Lincoln Birthplace National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "4421f7018c5534af301e95084645cc87ca336e7cfe404ff68064f0b717767d9b",
+      "facts": [
+        {
+          "id": "abraham-lincoln-birthplace-national-historical-park-visit-fact-1",
+          "statement": "The National Park Service directs visitors to the operating-hours page to check the Boyhood Home Unit’s seasonal schedule.",
+          "evidence": "The Boyhood Home at Knob Creek Unit hours vary by season.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "abraham-lincoln-birthplace-national-historical-park-highlights",
+      "url": "https://www.nps.gov/abli/planyourvisit/placestogo.htm",
+      "title": "Abraham Lincoln Birthplace National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-12",
+      "contentHash": "2019234345150e6c71ae0b30dcc3608385ee6594b0141f13ed9730a0f82be630",
+      "facts": [
+        {
+          "id": "abraham-lincoln-birthplace-national-historical-park-highlights-fact-1",
+          "statement": "The park’s places guide links the Boyhood Home Unit with Lincoln’s earliest childhood memories.",
+          "evidence": "the place where Abraham Lincoln formed his earliest childhood memories.",
+          "checkedAt": "2026-12-12",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
