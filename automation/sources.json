@@ -268,7 +268,7 @@
           "evidence": "Muni Metro Elevator Status"
         }
       ],
-      "contentHash": "d77797502608e83f5f35e2c7cfe44f87ce29d4561de4d887ececf947ceab6503"
+      "contentHash": "b66855a7ad6e72e4fae020fee1ff17cc9f4d367be48020ce651f9309ff7a3af5"
     },
     {
       "id": "sfmta-trip-planner",
@@ -1246,7 +1246,7 @@
       "title": "Haleakalā National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-12",
-      "contentHash": "4cafc3c0abb84fd254181a13202138d362766df57c275ae875897ff556cbf4f5",
+      "contentHash": "7ae6eea286365d12d15922589c8c07b78ef024607cbdba023b3bee7c705cbeb0",
       "facts": [
         {
           "id": "haleakala-national-park-overview-fact-1",
@@ -1871,7 +1871,7 @@
       "title": "Isle Royale National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-12",
-      "contentHash": "79a353748da4277bdab904c994a668c906081cc2740b8376442ee962d7800ddd",
+      "contentHash": "7da01ee0b8870e4c091d347f93fcd981ef66ba37b61f639ff42ec3aeac5f8bd9",
       "facts": [
         {
           "id": "isle-royale-national-park-overview-fact-1",
@@ -2168,7 +2168,7 @@
       "title": "Brices Cross Roads National Battlefield Site overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-12",
-      "contentHash": "3a101d204def7e8494e6957b8fbeb61d448d537186f294b7aed64ebc187b004c",
+      "contentHash": "659523d801d75be0cbc0ae1fb32e5a2dbe065eb9d762f54187729b71b3a8aa57",
       "facts": [
         {
           "id": "brices-cross-roads-national-battlefield-site-overview-fact-1",
@@ -3177,7 +3177,7 @@
       "title": "New River Gorge National Park & Preserve overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-12",
-      "contentHash": "3c8beb5ae34e98f6531e0f20a998a9b26ce9d7168ef688cb4f878f8a14c340ab",
+      "contentHash": "eb7baec1bbaa91e6ac51c5e4ddf504c5f77a65dcb630bd675cb2ebe53d01f728",
       "facts": [
         {
           "id": "new-river-gorge-national-park-preserve-overview-fact-1",
@@ -3439,7 +3439,7 @@
       "title": "Chattahoochee River National Recreation Area overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-12",
-      "contentHash": "1228beb9e5f310bcb534f12c386152a00a96a8b37bd5c574abe2e30e2d00e90b",
+      "contentHash": "f22e6164bf28fdb6123b2a0237ff0c31f53e8eeb0fb0c90dbb16db9ad7ba3a20",
       "facts": [
         {
           "id": "chattahoochee-river-national-recreation-area-overview-fact-1",

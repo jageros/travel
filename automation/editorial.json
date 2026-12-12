@@ -430,6 +430,12 @@
       "publishedAt": "2026-12-12T01:20:07.695Z",
       "contentSha256": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b",
       "manualApproval": false
+    },
+    {
+      "slug": "herbert-hoover-national-historic-site",
+      "publishedAt": "2026-12-12T01:33:19.405Z",
+      "contentSha256": "cfd4baeac6832f91de07e47de08453499aa0dd0a382e7f90046f49156b7a1545",
+      "manualApproval": false
     }
   ]
 }
