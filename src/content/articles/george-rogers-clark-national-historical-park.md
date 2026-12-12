@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "george-rogers-clark-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-11"
 "checkedAt": "2026-12-11"
+"publishedAt": "2026-12-12"
 ---
 
 ## Why this place is worth visiting

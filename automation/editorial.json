@@ -424,6 +424,12 @@
       "publishedAt": "2026-12-11T02:36:44.134Z",
       "contentSha256": "b0747df89b2544a2cc13a9d89a3382a2eb5d4e111c09ec9455b83575bd10e29c",
       "manualApproval": false
+    },
+    {
+      "slug": "george-rogers-clark-national-historical-park",
+      "publishedAt": "2026-12-12T01:20:07.695Z",
+      "contentSha256": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b",
+      "manualApproval": false
     }
   ]
 }
