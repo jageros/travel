@@ -2176,6 +2176,95 @@
         "Abraham Lincoln Birthplace National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "el-camino-real-de-los-tejas-national-historic-trail",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should visitors choose between Los Adaes and Fort St. Jean Baptiste on the Louisiana end of El Camino Real de los Tejas?",
+      "brief": "Help a first-time visitor plan one or two Louisiana stops on the historic trail, comparing Los Adaes near Robeline with Fort St. Jean Baptiste in Natchitoches. Explain that access is checked site by site.",
+      "sources": [
+        "el-camino-real-de-los-tejas-national-historic-trail-overview",
+        "el-camino-real-de-los-tejas-national-historic-trail-visit",
+        "el-camino-real-de-los-tejas-national-historic-trail-highlights"
+      ],
+      "facts": [
+        "el-camino-real-de-los-tejas-national-historic-trail-overview-fact-1",
+        "el-camino-real-de-los-tejas-national-historic-trail-visit-fact-1",
+        "el-camino-real-de-los-tejas-national-historic-trail-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Louisiana",
+      "location": "Natchitoches",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "el-camino-real-de-los-tejas-national-historic-trail"
+      },
+      "queryAliases": [
+        "El Camino Real de los Tejas National Historic Trail"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "baltimore-washington-parkway",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should Baltimore-Washington Parkway drivers choose between a Greenbelt Park break and a separate Greenbelt history stop?",
+      "brief": "Explain the parkway as a scenic driving corridor, with optional off-highway stops for an outdoor pause or history visit. Point readers to current operating conditions and separate access details.",
+      "sources": [
+        "baltimore-washington-parkway-overview",
+        "baltimore-washington-parkway-visit"
+      ],
+      "facts": [
+        "baltimore-washington-parkway-overview-fact-1",
+        "baltimore-washington-parkway-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Maryland",
+      "location": "Greenbelt",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "baltimore-washington-parkway"
+      },
+      "queryAliases": [
+        "Baltimore-Washington Parkway"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "keweenaw-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start in Calumet or at Quincy Mine on a first visit to Keweenaw National Historical Park?",
+      "brief": "Help first-time Michigan Copper Country visitors choose between learning about community life in Calumet and focusing on industrial history at Quincy Mine. Use pedestrian observations, the visitor center and separate site planning, while clearly distinguishing public access from private property and keeping all entry, tours and hours conditional.",
+      "sources": [
+        "keweenaw-national-historical-park-overview",
+        "keweenaw-national-historical-park-visit",
+        "keweenaw-national-historical-park-highlights"
+      ],
+      "facts": [
+        "keweenaw-national-historical-park-overview-fact-1",
+        "keweenaw-national-historical-park-visit-fact-1",
+        "keweenaw-national-historical-park-highlights-fact-1",
+        "keweenaw-national-historical-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Michigan",
+      "location": "Calumet",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "keweenaw-national-historical-park"
+      },
+      "queryAliases": [
+        "Keweenaw National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }

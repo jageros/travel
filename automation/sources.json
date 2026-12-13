@@ -3803,6 +3803,149 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "el-camino-real-de-los-tejas-national-historic-trail-overview",
+      "url": "https://www.nps.gov/elte/index.htm",
+      "title": "El Camino Real de los Tejas National Historic Trail overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "0ab76e55a37979d234ea17488ac0cc7736844e0b481af1d4c038e6f85d59ed11",
+      "facts": [
+        {
+          "id": "el-camino-real-de-los-tejas-national-historic-trail-overview-fact-1",
+          "statement": "The National Park Service offers maps to plan a trail visit.",
+          "evidence": "Take a look at interactive, historic, brochure maps",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "el-camino-real-de-los-tejas-national-historic-trail-visit",
+      "url": "https://www.nps.gov/elte/planyourvisit/index.htm",
+      "title": "El Camino Real de los Tejas National Historic Trail visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "87ef1ed2423f8b3d832020e7d96dd1dee36b4828639483f52f2974b649988191",
+      "facts": [
+        {
+          "id": "el-camino-real-de-los-tejas-national-historic-trail-visit-fact-1",
+          "statement": "The national historic trail crosses Texas into northwestern Louisiana.",
+          "evidence": "across Texas and into northwest Louisiana",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "el-camino-real-de-los-tejas-national-historic-trail-highlights",
+      "url": "https://www.nps.gov/elte/planyourvisit/placestogo.htm",
+      "title": "El Camino Real de los Tejas National Historic Trail highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "dce006ee2ee64c165ddf6e4890cca8bee5cd25f7794d55aa1d8f481ad89e7f78",
+      "facts": [
+        {
+          "id": "el-camino-real-de-los-tejas-national-historic-trail-highlights-fact-1",
+          "statement": "The official places guide provides separate Louisiana and Texas trail resources.",
+          "evidence": "Trail Sites to Visit: Louisiana Trail Places Texas Trail Places",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "baltimore-washington-parkway-overview",
+      "url": "https://www.nps.gov/bawa/index.htm",
+      "title": "Baltimore-Washington Parkway overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "923c3bfa7337d2c60c2f372cb34f4f6024ac08f878055c7713995ec25bde136a",
+      "facts": [
+        {
+          "id": "baltimore-washington-parkway-overview-fact-1",
+          "statement": "The parkway connects Baltimore and Washington, D.C.",
+          "evidence": "connects Baltimore, MD and Washington, D.C.",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "baltimore-washington-parkway-visit",
+      "url": "https://www.nps.gov/bawa/planyourvisit/index.htm",
+      "title": "Baltimore-Washington Parkway visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "960a3c577ed5f8263af7e32f1689b90a275212090261580fb77e600620270d07",
+      "facts": [
+        {
+          "id": "baltimore-washington-parkway-visit-fact-1",
+          "statement": "The National Park Service asks visitors to give their full attention to driving.",
+          "evidence": "Please give your full time and attention to your driving.",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "keweenaw-national-historical-park-overview",
+      "url": "https://www.nps.gov/kewe/index.htm",
+      "title": "Keweenaw National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "13ef74870a6f50d93b79168da340be6169b8e2d72a225d2208f274b303ff95fc",
+      "facts": [
+        {
+          "id": "keweenaw-national-historical-park-overview-fact-1",
+          "statement": "The park’s Keweenaw Heritage Sites introduce the peninsula’s copper mining and cultural heritage.",
+          "evidence": "Explore the Keweenaw's rich copper mining and cultural heritage through our Heritage Sites.",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "keweenaw-national-historical-park-visit",
+      "url": "https://www.nps.gov/kewe/planyourvisit/index.htm",
+      "title": "Keweenaw National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "cfc79b2070c5761b87f0e8e61aeeecabbe0fcd671b16ea209da0f064bc71d15e",
+      "facts": [
+        {
+          "id": "keweenaw-national-historical-park-visit-fact-1",
+          "statement": "The National Park Service describes Keweenaw as a partnership park with heritage sites spread across the region.",
+          "evidence": "the park embraces many diverse partners including the Keweenaw NHP Advisory Commission and Keweenaw Heritage Sites",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "keweenaw-national-historical-park-highlights",
+      "url": "https://www.nps.gov/kewe/planyourvisit/placestogo.htm",
+      "title": "Keweenaw National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-13",
+      "contentHash": "cb741304f498b0acdc2da5da893da2c70f8311e2e0226f1140c2433e91301c16",
+      "facts": [
+        {
+          "id": "keweenaw-national-historical-park-highlights-fact-1",
+          "statement": "The Calumet Visitor Center exhibits explore life in the mining community.",
+          "evidence": "interactive exhibits about what life was once like in this mining community.",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        },
+        {
+          "id": "keweenaw-national-historical-park-highlights-fact-2",
+          "statement": "The National Park Service advises visitors to view historic buildings on private property from the exterior.",
+          "evidence": "most buildings are private property and should only be viewed from the exterior.",
+          "checkedAt": "2026-12-13",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
