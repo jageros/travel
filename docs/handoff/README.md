@@ -1,6 +1,15 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-12，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-13，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-13 定时任务结果
+
+- 依次发布 Abraham Lincoln Birthplace National Historical Park（`10f36bf`）、El Camino Real de los Tejas National Historic Trail（`6918849`）、Baltimore-Washington Parkway（`e830c82`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [Abraham Lincoln Birthplace National Historical Park CI](https://github.com/jageros/travel/actions/runs/49050174389/job/150877104426) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/2b613224-9f99-4a34-ad49-1f566434f076) · [El Camino Real de los Tejas National Historic Trail CI](https://github.com/jageros/travel/actions/runs/49051174883/job/150880362218) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/44ef3e3b-57e2-419a-a96b-8532c57711f6) · [Baltimore-Washington Parkway CI](https://github.com/jageros/travel/actions/runs/49051840971/job/150882506958) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/7ed5d950-96cb-47e9-8449-6ddcf784f5be)
+- 补稿 `40eb728` 将 Baltimore-Washington Parkway、El Camino Real de los Tejas National Historic Trail、Keweenaw National Historical Park 加入待发队列。核验 8 项 NPS 来源和 3 张 Commons 实景照片。队列现有 1 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/49050552261/job/150878347596) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/458f1df9-5dc0-492d-b161-0c184828e7ff)
+- 译文 `3b0d275` 为 Abraham Lincoln Birthplace National Historical Park、Baltimore-Washington Parkway、El Camino Real de los Tejas National Historic Trail上线 33 份译文。内容校验覆盖 737 份译文，170 项测试通过。生产和预览分别核验 940、941 页。线上检查覆盖 36 个攻略地址、6 个响应式图片地址、12 个语言首页、canonical、双向 hreflang 和 939 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/49052255441/job/150883843124) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/e9b73c2f-e6c6-4205-91ad-d1dcfde4f344) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-13T01:31:43.119Z` 覆盖 210 项，201 项与基线一致，9 项不可用，0 项证据冲突。布朗诉教育委员会国家历史公园访客页现行证据继续匹配基线。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
+- 旧金山三篇交通指南的译文继续等待 BART、Clipper 官方来源恢复及到期事实复核。
+- Frances Perkins 暂无符合许可及景点身份校验的照片。Boston 唯一通过身份匹配的照片为旧游客中心，本轮保留待选，采用了顺位候选 Keweenaw。
 
 ### 2026-12-12 定时任务结果
 
