@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "baltimore-washington-parkway"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-13"
 "checkedAt": "2026-12-13"
+"publishedAt": "2026-12-13"
 ---
 
 ## Why this place is worth visiting

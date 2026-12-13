@@ -454,6 +454,12 @@
       "publishedAt": "2026-12-13T01:26:18.394Z",
       "contentSha256": "baf28020ba313e1b1b483590e7576b07d129d293f832d90e54424bb96728549b",
       "manualApproval": false
+    },
+    {
+      "slug": "baltimore-washington-parkway",
+      "publishedAt": "2026-12-13T01:33:40.357Z",
+      "contentSha256": "8ba27a6ec8679689b7fc5bdf4ca26af692517d8905310aa2c34cb97b45d816fc",
+      "manualApproval": false
     }
   ]
 }
