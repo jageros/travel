@@ -442,6 +442,12 @@
       "publishedAt": "2026-12-12T01:41:23.268Z",
       "contentSha256": "ef194e8853a270ecfa3caca39958377449f2dcc6c58f6b58303c682a8589bbef",
       "manualApproval": false
+    },
+    {
+      "slug": "abraham-lincoln-birthplace-national-historical-park",
+      "publishedAt": "2026-12-13T01:15:02.603Z",
+      "contentSha256": "25f8a96501e78cd2ff5e3dbf055a72de3495ca88707008dd6d0e1acc4d9043d2",
+      "manualApproval": false
     }
   ]
 }

@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "abraham-lincoln-birthplace-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-12"
 "checkedAt": "2026-12-12"
+"publishedAt": "2026-12-13"
 ---
 
 ## Why this place is worth visiting
