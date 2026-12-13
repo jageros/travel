@@ -448,6 +448,12 @@
       "publishedAt": "2026-12-13T01:15:02.603Z",
       "contentSha256": "25f8a96501e78cd2ff5e3dbf055a72de3495ca88707008dd6d0e1acc4d9043d2",
       "manualApproval": false
+    },
+    {
+      "slug": "el-camino-real-de-los-tejas-national-historic-trail",
+      "publishedAt": "2026-12-13T01:26:18.394Z",
+      "contentSha256": "baf28020ba313e1b1b483590e7576b07d129d293f832d90e54424bb96728549b",
+      "manualApproval": false
     }
   ]
 }
