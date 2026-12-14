@@ -3946,6 +3946,139 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "boston-national-historical-park-overview",
+      "url": "https://www.nps.gov/bost/index.htm",
+      "title": "Boston National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "c76a7c76155ca407f07a1b68c897ac28ce8e823101981eda7f2ff7227a338cc8",
+      "facts": [
+        {
+          "id": "boston-national-historical-park-overview-fact-1",
+          "statement": "The National Park Service offers an audio tour for the Freedom Trail.",
+          "evidence": "Listen to stories of the Freedom Trail, whether in Downtown Boston or at home.",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "boston-national-historical-park-visit",
+      "url": "https://www.nps.gov/bost/planyourvisit/index.htm",
+      "title": "Boston National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "3107006921aab9ff329de1ecda933a3f3317e5bd723110d80f81231754780041",
+      "facts": [
+        {
+          "id": "boston-national-historical-park-visit-fact-1",
+          "statement": "The visitor planner identifies Faneuil Hall and Charlestown Navy Yard as places to find visitor information.",
+          "evidence": "visitor centers at Faneuil Hall and in the Charlestown Navy Yard",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "boston-national-historical-park-highlights",
+      "url": "https://www.nps.gov/bost/planyourvisit/placestogo.htm",
+      "title": "Boston National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "4463837a8f2f1b3f04c4997288a3a17293d287b1975ea1dd7a494a1b1af26c0a",
+      "facts": [
+        {
+          "id": "boston-national-historical-park-highlights-fact-1",
+          "statement": "Boston National Historical Park sites are operated by a mix of public and private organizations.",
+          "evidence": "the park sites in downtown Boston are part of a unique collaboration of public and private organizations.",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "grand-portage-national-monument-overview",
+      "url": "https://www.nps.gov/grpo/index.htm",
+      "title": "Grand Portage National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "fb906744ce5b55dadb54537a6fe8a88917b556551c7a018ac7cf1df7601b6e44",
+      "facts": [
+        {
+          "id": "grand-portage-national-monument-overview-fact-1",
+          "statement": "The National Park Service identifies the Heritage Center as a place to learn about the fur trade and Anishinaabe culture.",
+          "evidence": "Stop in at the Heritage Center to learn about the fur trade and Anishinaabe culture.",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        },
+        {
+          "id": "grand-portage-national-monument-overview-fact-2",
+          "statement": "The depot that visitors see represents the old fur trade site and is a reconstruction.",
+          "evidence": "Visit the reconstructed fur trade depot.",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "grand-portage-national-monument-visit",
+      "url": "https://www.nps.gov/grpo/planyourvisit/index.htm",
+      "title": "Grand Portage National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "2d0bc5884117799a8d224a5811d0a0ff9cba33a48d2dcf51fd9255dcfdcb723d",
+      "facts": [
+        {
+          "id": "grand-portage-national-monument-visit-fact-1",
+          "statement": "The park’s visitor planner links to maps for the Depot area, Mount Rose, and the Grand Portage Trail.",
+          "evidence": "Maps of Grand Portage Trail highlights, Mount Rose and the Depot area, and more.",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "medgar-and-myrlie-evers-home-national-monument-overview",
+      "url": "https://www.nps.gov/memy/index.htm",
+      "title": "Medgar and Myrlie Evers Home National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "cfb61ef02b11e9d1bada65b8d30c7b0beedced8b0a1a703fbe8eabc186de8ba7",
+      "facts": [
+        {
+          "id": "medgar-and-myrlie-evers-home-national-monument-overview-fact-1",
+          "statement": "The monument’s overview directs readers to learn about both Medgar and Myrlie Evers.",
+          "evidence": "Who are the Evers? Meet Medgar and Myrlie",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "medgar-and-myrlie-evers-home-national-monument-visit",
+      "url": "https://www.nps.gov/memy/planyourvisit/index.htm",
+      "title": "Medgar and Myrlie Evers Home National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-14",
+      "contentHash": "e0accc9b10125b0aad7cece26363c4178490fa5b49b4e82d39ef2adba80ad924",
+      "facts": [
+        {
+          "id": "medgar-and-myrlie-evers-home-national-monument-visit-fact-1",
+          "statement": "The national monument is in the Medgar Evers Historic District, which is on the National Register of Historic Places.",
+          "evidence": "The national monument is located in the Medgar Evers Historic District, listed on the National Register of Historic Places",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        },
+        {
+          "id": "medgar-and-myrlie-evers-home-national-monument-visit-fact-2",
+          "statement": "The National Park Service’s visitor planner links to civil rights sites around Jackson.",
+          "evidence": "Things to Do Visit civil rights sites throughout Jackson",
+          "checkedAt": "2026-12-14",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

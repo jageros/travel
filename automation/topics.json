@@ -2265,6 +2265,94 @@
         "Keweenaw National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "boston-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Boston National Historical Park outing choose a downtown Freedom Trail stop and whether to add Charlestown?",
+      "brief": "Help first-time visitors plan one or two historic stops around downtown and the North End, then decide whether to make Charlestown a separate part of the day. Point to current visitor access for each site.",
+      "sources": [
+        "boston-national-historical-park-overview",
+        "boston-national-historical-park-visit",
+        "boston-national-historical-park-highlights"
+      ],
+      "facts": [
+        "boston-national-historical-park-overview-fact-1",
+        "boston-national-historical-park-visit-fact-1",
+        "boston-national-historical-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Massachusetts",
+      "location": "Boston",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "boston-national-historical-park"
+      },
+      "queryAliases": [
+        "Boston National Historical Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "grand-portage-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start at the Grand Portage Heritage Center or add the reconstructed fur trade depot on a first visit?",
+      "brief": "Help a visitor to the north shore of Lake Superior start with Anishinaabe culture and the fur trade at the Heritage Center and decide whether to add the reconstructed lakeside depot. Explain the connection between the landscape and the portage and require separate checks for the center, historic site, and trail.",
+      "sources": [
+        "grand-portage-national-monument-overview",
+        "grand-portage-national-monument-visit"
+      ],
+      "facts": [
+        "grand-portage-national-monument-overview-fact-1",
+        "grand-portage-national-monument-overview-fact-2",
+        "grand-portage-national-monument-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Minnesota",
+      "location": "Grand Portage",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "grand-portage-national-monument"
+      },
+      "queryAliases": [
+        "Grand Portage National Monument"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "medgar-and-myrlie-evers-home-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should I plan a visit to the Evers family home in Jackson, and what should I do if a home tour is unavailable?",
+      "brief": "Help a first-time visitor understand why the family home matters, check official access and tour arrangements, and make a meaningful Jackson civil rights history plan if a tour is unavailable. Treat the house as a home in a residential historic district and avoid promising walk-up access.",
+      "sources": [
+        "medgar-and-myrlie-evers-home-national-monument-overview",
+        "medgar-and-myrlie-evers-home-national-monument-visit"
+      ],
+      "facts": [
+        "medgar-and-myrlie-evers-home-national-monument-overview-fact-1",
+        "medgar-and-myrlie-evers-home-national-monument-visit-fact-1",
+        "medgar-and-myrlie-evers-home-national-monument-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Mississippi",
+      "location": "Jackson",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "medgar-and-myrlie-evers-home-national-monument"
+      },
+      "queryAliases": [
+        "Medgar and Myrlie Evers Home National Monument"
+      ],
+      "priority": 0
     }
   ]
 }
