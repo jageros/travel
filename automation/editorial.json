@@ -460,6 +460,12 @@
       "publishedAt": "2026-12-13T01:33:40.357Z",
       "contentSha256": "8ba27a6ec8679689b7fc5bdf4ca26af692517d8905310aa2c34cb97b45d816fc",
       "manualApproval": false
+    },
+    {
+      "slug": "keweenaw-national-historical-park",
+      "publishedAt": "2026-12-14T01:17:08.890Z",
+      "contentSha256": "701bd7eaee075b252fd2aff67ab62eacd0fe29ea66623ede07b7f216d3c99df3",
+      "manualApproval": false
     }
   ]
 }

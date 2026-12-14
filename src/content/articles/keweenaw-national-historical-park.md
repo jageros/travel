@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "keweenaw-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-13"
 "checkedAt": "2026-12-13"
+"publishedAt": "2026-12-14"
 ---
 
 ## Why this place is worth visiting
