@@ -466,6 +466,12 @@
       "publishedAt": "2026-12-14T01:17:08.890Z",
       "contentSha256": "701bd7eaee075b252fd2aff67ab62eacd0fe29ea66623ede07b7f216d3c99df3",
       "manualApproval": false
+    },
+    {
+      "slug": "boston-national-historical-park",
+      "publishedAt": "2026-12-14T01:30:01.809Z",
+      "contentSha256": "79b939c71030ff8d93510726d3f20e50354cb3f65b223ce7b5ae7cdf23ec55b0",
+      "manualApproval": false
     }
   ]
 }

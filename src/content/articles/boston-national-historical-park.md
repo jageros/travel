@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "boston-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-14"
 "checkedAt": "2026-12-14"
+"publishedAt": "2026-12-14"
 ---
 
 ## Why this place is worth visiting
