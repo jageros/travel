@@ -1,6 +1,15 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-13，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-14，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-14 定时任务结果
+
+- 依次发布 Keweenaw National Historical Park（`0454e12`）、Boston National Historical Park（`0d56970`）、Grand Portage National Monument（`5362f38`），北京时间当天使用 3 个英文名额。逐篇核验 GitHub CI、Cloudflare、正式页、图片、canonical、首页和 sitemap。 [Keweenaw National Historical Park CI](https://github.com/jageros/travel/actions/runs/49190818273/job/151325276956) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/747ffc14-0871-4567-84dd-c4ab18b14b2c) · [Boston National Historical Park CI](https://github.com/jageros/travel/actions/runs/49192244828/job/151329919525) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ff1d0789-b0f6-42aa-8e0b-dbe96e88657f) · [Grand Portage National Monument CI](https://github.com/jageros/travel/actions/runs/49193549479/job/151334113716) · [部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/563c6758-372d-41c4-b0c4-59f4f0530302)
+- 补稿 `e119374` 将 Boston National Historical Park、Grand Portage National Monument、Medgar and Myrlie Evers Home National Monument 加入待发队列。核验 7 项 NPS 来源和 3 张 Commons 实景照片。队列现有 1 篇。正式待发地址返回 404，各语言待发地址均排除在 sitemap 之外。 [补稿 CI](https://github.com/jageros/travel/actions/runs/49191330298/job/151326982722) · [补稿部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/481d940e-b5c8-4964-9d05-678d1a15504d)
+- 译文 `558091b` 为 Boston National Historical Park、Grand Portage National Monument、Keweenaw National Historical Park上线 33 份译文。内容校验覆盖 770 份译文，170 项测试通过。生产和预览分别核验 976、977 页。线上检查覆盖 36 个攻略地址、6 个响应式图片地址、12 个语言首页、canonical、双向 hreflang 和 975 个 sitemap 地址。 [译文 CI](https://github.com/jageros/travel/actions/runs/49194079328/job/151335802681) · [译文部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/adaf24d6-5e71-43ad-8aa5-2159aa26b5cd) · [Sitemap](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-14T01:37:05.403Z` 覆盖 217 项，208 项与基线一致，9 项不可用，0 项证据冲突。布朗诉教育委员会国家历史公园访客页现行证据继续匹配基线。 [NPS 访客页](https://www.nps.gov/brvb/planyourvisit/index.htm)
+- 旧金山三篇交通指南的译文继续等待 BART、Clipper 官方来源恢复及到期事实复核。
+- 波士顿已找到拍到老北教堂及港湾一带的授权实景照片，替代旧游客中心候选。埃弗斯故居采用核验通过的实景原图及当前官方概况、访客页，可选亮点页的超时未影响已登记证据。Birmingham、Denali、Coltsville 和 Frances Perkins 继续等待满足景点身份及复用许可要求的照片。
 
 ### 2026-12-13 定时任务结果
 
