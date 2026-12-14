@@ -472,6 +472,12 @@
       "publishedAt": "2026-12-14T01:30:01.809Z",
       "contentSha256": "79b939c71030ff8d93510726d3f20e50354cb3f65b223ce7b5ae7cdf23ec55b0",
       "manualApproval": false
+    },
+    {
+      "slug": "grand-portage-national-monument",
+      "publishedAt": "2026-12-14T01:41:56.940Z",
+      "contentSha256": "3cf10b34bbd17e1122592818c3afa2cbd6479fce20d98b9bdbb69a6a50f6fa8e",
+      "manualApproval": false
     }
   ]
 }
