@@ -490,6 +490,12 @@
       "publishedAt": "2026-12-15T01:38:53.098Z",
       "contentSha256": "4d3f7a8f0c3f5314f1a3051fe13865781c06257176851866843e216be4ae4ef7",
       "manualApproval": false
+    },
+    {
+      "slug": "big-hole-national-battlefield",
+      "publishedAt": "2026-12-15T01:47:58.763Z",
+      "contentSha256": "2c2699134f5684cae6072d0607af3204084ea41ea37c7c4a88c33370403d0c21",
+      "manualApproval": false
     }
   ]
 }
