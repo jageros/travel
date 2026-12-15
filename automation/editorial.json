@@ -478,6 +478,12 @@
       "publishedAt": "2026-12-14T01:41:56.940Z",
       "contentSha256": "3cf10b34bbd17e1122592818c3afa2cbd6479fce20d98b9bdbb69a6a50f6fa8e",
       "manualApproval": false
+    },
+    {
+      "slug": "medgar-and-myrlie-evers-home-national-monument",
+      "publishedAt": "2026-12-15T01:25:05.049Z",
+      "contentSha256": "9ab8c60d76ba07b74c8c93d83977769d6414594d1f88f9dc786707e380329a79",
+      "manualApproval": false
     }
   ]
 }
