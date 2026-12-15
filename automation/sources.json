@@ -4079,6 +4079,156 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "george-washington-carver-national-monument-overview",
+      "url": "https://www.nps.gov/gwca/index.htm",
+      "title": "George Washington Carver National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "8cd63a07df749413bfe592d5ebdbd5b22e1f76d58bf1ae22ff8a093b1a9bab1d",
+      "facts": [
+        {
+          "id": "george-washington-carver-national-monument-overview-fact-1",
+          "statement": "The monument homepage links to an orientation film.",
+          "evidence": "Watch the park orientation film.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "george-washington-carver-national-monument-visit",
+      "url": "https://www.nps.gov/gwca/planyourvisit/index.htm",
+      "title": "George Washington Carver National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "bfcae0ae34b51e9ef0a3b2e312b210a24c36b4e6de5b3cd0a527fded3c7e36a7",
+      "facts": [
+        {
+          "id": "george-washington-carver-national-monument-visit-fact-1",
+          "statement": "The monument preserves the birthplace and childhood home of George Washington Carver, a scientist, educator, and humanitarian.",
+          "evidence": "the birthplace and childhood home of the famed scientist, educator, and humanitarian.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        },
+        {
+          "id": "george-washington-carver-national-monument-visit-fact-2",
+          "statement": "The self-guided Carver Trail passes through woodlands and crosses streams before passing a tallgrass prairie restoration area.",
+          "evidence": "leads you into the woodlands, across streams, and along a tallgrass prairie restoration area.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "big-hole-national-battlefield-overview",
+      "url": "https://www.nps.gov/biho/index.htm",
+      "title": "Big Hole National Battlefield overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "0195d875b861bae63a7de498c6f3a7a9868e6d889e0ba78c8cd2d3d55e48fd59",
+      "facts": [
+        {
+          "id": "big-hole-national-battlefield-overview-fact-1",
+          "statement": "The National Park Service describes a surprise attack by U.S. troops against the nımí·pu·, also known as the Nez Perce.",
+          "evidence": "U.S. troops surprised the nımí·pu· (Nez Perce)",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "big-hole-national-battlefield-visit",
+      "url": "https://www.nps.gov/biho/planyourvisit/index.htm",
+      "title": "Big Hole National Battlefield visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "eeb2400f2eb7c98a0f2ffd9a00c1cecdfd0269a3c863ef014e17eb3fa19fcec5",
+      "facts": [
+        {
+          "id": "big-hole-national-battlefield-visit-fact-1",
+          "statement": "The visitor center interpretation includes a film and museum exhibits about the site.",
+          "evidence": "you can watch a film, explore the museum exhibits, and browse the bookstore",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "big-hole-national-battlefield-highlights",
+      "url": "https://www.nps.gov/biho/planyourvisit/placestogo.htm",
+      "title": "Big Hole National Battlefield highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "6c5c1e5546ef900f450979d24360bf6093c6d080ca209d75a7710ebbd94be510",
+      "facts": [
+        {
+          "id": "big-hole-national-battlefield-highlights-fact-1",
+          "statement": "Big Hole National Battlefield is one of the sites in the wider Nez Perce National Historical Park.",
+          "evidence": "sites that make up the Nez Perce National Historical Park.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "homestead-national-historical-park-overview",
+      "url": "https://www.nps.gov/home/index.htm",
+      "title": "Homestead National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "dfacaddce85b45a3bd3aa74d4b269fa968eb4ca5be6b12b6f9b232bb590f84e3",
+      "facts": [
+        {
+          "id": "homestead-national-historical-park-overview-fact-1",
+          "statement": "The park interprets homesteading through experiences of migration, work, risk and hardship.",
+          "evidence": "Discover homesteading stories of migration, risk taking, labor, sacrifice, hardship, and courage",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "homestead-national-historical-park-visit",
+      "url": "https://www.nps.gov/home/planyourvisit/index.htm",
+      "title": "Homestead National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "88f91e47f96ddedccbcc7f2699c364e7ca255b8a578a09cb003e927824ff2c96",
+      "facts": [
+        {
+          "id": "homestead-national-historical-park-visit-fact-1",
+          "statement": "The National Park Service describes the Homestead Act as a law whose effects were significant and long lasting.",
+          "evidence": "The Homestead Act of 1862 brought about significant and enduring change to the United States of America.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "homestead-national-historical-park-highlights",
+      "url": "https://www.nps.gov/home/planyourvisit/placestogo.htm",
+      "title": "Homestead National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-15",
+      "contentHash": "3e76db51573a4aa619be3a15e21362abad5472eb488df6b46223bef3b14ec46e",
+      "facts": [
+        {
+          "id": "homestead-national-historical-park-highlights-fact-1",
+          "statement": "The Palmer-Epard Cabin is near the Heritage Center.",
+          "evidence": "Don't miss the Palmer-Epard Cabin near the Heritage Center.",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        },
+        {
+          "id": "homestead-national-historical-park-highlights-fact-2",
+          "statement": "The places guide identifies trails for exploring the park’s restored tallgrass prairie.",
+          "evidence": "see the restored Tallgrass Prairie by exploring it on our trails",
+          "checkedAt": "2026-12-15",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

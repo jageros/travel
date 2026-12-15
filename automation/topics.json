@@ -2353,6 +2353,96 @@
         "Medgar and Myrlie Evers Home National Monument"
       ],
       "priority": 0
+    },
+    {
+      "slug": "george-washington-carver-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start with the visitor center exhibits or the Carver Trail at George Washington Carver National Monument?",
+      "brief": "Help first-time visitors in southwestern Missouri connect Carver’s birthplace and childhood landscape to the visitor center’s history and science exhibits. Explain what to look for at each stop and keep trail, program and building access conditional.",
+      "sources": [
+        "george-washington-carver-national-monument-overview",
+        "george-washington-carver-national-monument-visit"
+      ],
+      "facts": [
+        "george-washington-carver-national-monument-overview-fact-1",
+        "george-washington-carver-national-monument-visit-fact-1",
+        "george-washington-carver-national-monument-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Missouri",
+      "location": "Diamond",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "george-washington-carver-national-monument"
+      },
+      "queryAliases": [
+        "George Washington Carver National Monument"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "big-hole-national-battlefield",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I begin at the Big Hole visitor center or include a battlefield trail on a first visit?",
+      "brief": "Help a first-time visitor at Big Hole near Wisdom, Montana understand the nımí·pu· history first, then decide whether to add a quiet walk at this place of remembrance. Use the official visitor planner and separate trail checks without asserting access or describing violence in unnecessary detail.",
+      "sources": [
+        "big-hole-national-battlefield-overview",
+        "big-hole-national-battlefield-visit",
+        "big-hole-national-battlefield-highlights"
+      ],
+      "facts": [
+        "big-hole-national-battlefield-overview-fact-1",
+        "big-hole-national-battlefield-visit-fact-1",
+        "big-hole-national-battlefield-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Montana",
+      "location": "Wisdom",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "big-hole-national-battlefield"
+      },
+      "queryAliases": [
+        "Big Hole National Battlefield"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "homestead-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I focus on the Heritage Center and Palmer-Epard Cabin or add a prairie walk at Homestead National Historical Park?",
+      "brief": "Help first-time visitors near Beatrice, Nebraska connect the Heritage Center and Palmer-Epard Cabin to the restored tallgrass prairie without reducing the consequences of homesteading to one story. Explain how to choose a route and check site access, weather, and surfaces before committing.",
+      "sources": [
+        "homestead-national-historical-park-overview",
+        "homestead-national-historical-park-visit",
+        "homestead-national-historical-park-highlights"
+      ],
+      "facts": [
+        "homestead-national-historical-park-overview-fact-1",
+        "homestead-national-historical-park-visit-fact-1",
+        "homestead-national-historical-park-highlights-fact-1",
+        "homestead-national-historical-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Nebraska",
+      "location": "Beatrice",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "homestead-national-historical-park"
+      },
+      "queryAliases": [
+        "Homestead National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }
