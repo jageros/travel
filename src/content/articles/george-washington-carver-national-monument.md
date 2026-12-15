@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "george-washington-carver-national-monument"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-15"
 "checkedAt": "2026-12-15"
+"publishedAt": "2026-12-15"
 ---
 
 ## Why this place is worth visiting

@@ -484,6 +484,12 @@
       "publishedAt": "2026-12-15T01:25:05.049Z",
       "contentSha256": "9ab8c60d76ba07b74c8c93d83977769d6414594d1f88f9dc786707e380329a79",
       "manualApproval": false
+    },
+    {
+      "slug": "george-washington-carver-national-monument",
+      "publishedAt": "2026-12-15T01:38:53.098Z",
+      "contentSha256": "4d3f7a8f0c3f5314f1a3051fe13865781c06257176851866843e216be4ae4ef7",
+      "manualApproval": false
     }
   ]
 }
