@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "morristown-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-16"
 "checkedAt": "2026-12-16"
+"publishedAt": "2026-12-16"
 ---
 
 ## Why this place is worth visiting

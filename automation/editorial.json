@@ -502,6 +502,12 @@
       "publishedAt": "2026-12-16T02:14:16.057Z",
       "contentSha256": "95494b8d3083a40a1f96fe71e80a06efc6764fa0beffb66579a00820dbe0934e",
       "manualApproval": false
+    },
+    {
+      "slug": "morristown-national-historical-park",
+      "publishedAt": "2026-12-16T02:28:06.969Z",
+      "contentSha256": "cf35a85636c4195650a4b440c48bba5db6a4d3c9cdfbb4e2fc7af215392cb1aa",
+      "manualApproval": false
     }
   ]
 }
