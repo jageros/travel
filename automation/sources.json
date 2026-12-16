@@ -4229,6 +4229,132 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "morristown-national-historical-park-overview",
+      "url": "https://www.nps.gov/morr/index.htm",
+      "title": "Morristown National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "d28a1e49097258ff8fce127557697d7751e650ad20560a9732fb2f86fb2b0019",
+      "facts": [
+        {
+          "id": "morristown-national-historical-park-overview-fact-1",
+          "statement": "The park introduces guided visits to the Wick House and Ford Mansion.",
+          "evidence": "Join our guides to go inside the historic homes, including the Wick House and the Ford Mansion.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "morristown-national-historical-park-visit",
+      "url": "https://www.nps.gov/morr/planyourvisit/index.htm",
+      "title": "Morristown National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "b7f579d0a063a06ce47d79e97638753694c5f18ee30b8086ffcfcc68518e2d0c",
+      "facts": [
+        {
+          "id": "morristown-national-historical-park-visit-fact-1",
+          "statement": "The National Park Service visitor planner has separate directions for the Washington’s Headquarters and Jockey Hollow areas.",
+          "evidence": "directions to either Washington's Headquarters area or the Jockey Hollow area",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "white-sands-national-park-overview",
+      "url": "https://www.nps.gov/whsa/index.htm",
+      "title": "White Sands National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "0c7eade66f3df2a839a9f71aea370960dec71772a8ff3da1477124e0a8a3a91e",
+      "facts": [
+        {
+          "id": "white-sands-national-park-overview-fact-1",
+          "statement": "The National Park Service homepage directs White Sands visitors to guidance on how to visit safely.",
+          "evidence": "Understand what it takes to be safe when visiting the park.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "white-sands-national-park-visit",
+      "url": "https://www.nps.gov/whsa/planyourvisit/index.htm",
+      "title": "White Sands National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "dce46bcd3ba2d29dd5022578b3df2f31cbb73d18ba578e3fa85cd8ca3909f005",
+      "facts": [
+        {
+          "id": "white-sands-national-park-visit-fact-1",
+          "statement": "The National Park Service says visitors may not remove sand or other park resources.",
+          "evidence": "Federal laws and policies prohibit the taking of sand and any resource from within the national park.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        },
+        {
+          "id": "white-sands-national-park-visit-fact-2",
+          "statement": "The planning guide points to operating hours and current conditions.",
+          "evidence": "Find operating hours and fee, permit, reservation and pet information as well as park regulations and current conditions here.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-lookout-national-seashore-overview",
+      "url": "https://www.nps.gov/calo/index.htm",
+      "title": "Cape Lookout National Seashore overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "ce1723e2af583b1c16259c04f975957af6b944c7f18c094518a5d404a847c2c5",
+      "facts": [
+        {
+          "id": "cape-lookout-national-seashore-overview-fact-1",
+          "statement": "The National Park Service points visitors to ferry information for Cape Lookout’s islands.",
+          "evidence": "Find information on the ferry services that provide transport to and from the islands.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-lookout-national-seashore-visit",
+      "url": "https://www.nps.gov/calo/planyourvisit/index.htm",
+      "title": "Cape Lookout National Seashore visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "4ead911176bf21e1f53e09f7950310b9358a98cbc74fdafda1706cbd088c7b68",
+      "facts": [
+        {
+          "id": "cape-lookout-national-seashore-visit-fact-1",
+          "statement": "Cape Lookout’s barrier islands are accessed by boat or ferry, with no bridge from the mainland.",
+          "evidence": "Unlike neighboring beaches, no bridges cross from the mainland to the islands. A boat ride is a must for reaching the area - either your own boat or a ferry .",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cape-lookout-national-seashore-highlights",
+      "url": "https://www.nps.gov/calo/planyourvisit/placestogo.htm",
+      "title": "Cape Lookout National Seashore highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-16",
+      "contentHash": "84657fa00cefb4b2460827b5afc94f5f317db124bae0ee51aa417223940ab57e",
+      "facts": [
+        {
+          "id": "cape-lookout-national-seashore-highlights-fact-1",
+          "statement": "A light station includes the lighthouse and its supporting buildings.",
+          "evidence": "A \"Light Station\" consists not only of the actual lighthouse but also any supporting structures.",
+          "checkedAt": "2026-12-16",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

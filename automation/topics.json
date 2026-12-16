@@ -2443,6 +2443,93 @@
         "Homestead National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "morristown-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Morristown National Historical Park visit choose between Washington’s Headquarters and Jockey Hollow?",
+      "brief": "Help visitors plan a headquarters stop around the museum and Ford Mansion or an outdoor stop at Jockey Hollow. Compare what each visit reveals about the Revolutionary War winter encampment and verify access separately.",
+      "sources": [
+        "morristown-national-historical-park-overview",
+        "morristown-national-historical-park-visit"
+      ],
+      "facts": [
+        "morristown-national-historical-park-overview-fact-1",
+        "morristown-national-historical-park-visit-fact-1"
+      ],
+      "related": [],
+      "region": "New Jersey",
+      "location": "Morristown",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "morristown-national-historical-park"
+      },
+      "queryAliases": [
+        "Morristown National Historical Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "white-sands-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start at the Interdune Boardwalk or add a marked dune walk on a first visit to White Sands?",
+      "brief": "Help visitors plan a first White Sands outing around the Interdune Boardwalk and a confirmed stop along Dunes Drive, with an optional marked walk. Describe what to see at each stop and route-specific access. Keep heat, wind, visibility, and road status central and avoid promising that any road or trail is open.",
+      "sources": [
+        "white-sands-national-park-overview",
+        "white-sands-national-park-visit"
+      ],
+      "facts": [
+        "white-sands-national-park-overview-fact-1",
+        "white-sands-national-park-visit-fact-1",
+        "white-sands-national-park-visit-fact-2"
+      ],
+      "related": [],
+      "region": "New Mexico",
+      "location": "Alamogordo",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "white-sands-national-park"
+      },
+      "queryAliases": [
+        "White Sands National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "cape-lookout-national-seashore",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I choose the Cape Lookout Light Station or a Shackleford Banks ferry trip for a first seashore visit?",
+      "brief": "Help a first-time visitor choose between the Cape Lookout Light Station on South Core Banks and a Shackleford Banks beach outing. Explain why each destination merits its own boat plan and what to check about the landing, weather, tower access, and wildlife before committing.",
+      "sources": [
+        "cape-lookout-national-seashore-overview",
+        "cape-lookout-national-seashore-visit",
+        "cape-lookout-national-seashore-highlights"
+      ],
+      "facts": [
+        "cape-lookout-national-seashore-overview-fact-1",
+        "cape-lookout-national-seashore-visit-fact-1",
+        "cape-lookout-national-seashore-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "North Carolina",
+      "location": "Harkers Island",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "cape-lookout-national-seashore"
+      },
+      "queryAliases": [
+        "Cape Lookout National Seashore"
+      ],
+      "priority": 0
     }
   ]
 }
