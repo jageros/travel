@@ -340,3 +340,16 @@
 - 旧金山三篇交通指南的译文继续等待 BART、Clipper 官方来源恢复及到期事实复核。
 - 开轮复验上一版 `5852cc2`（Cloudflare `674be8dd-e015-43f1-9032-6276b66ee4fd`）时，繁体中文首页及大波蒂奇一张正式配图先后遇到 curl 35 `LibreSSL SSL_connect: SSL_ERROR_SYSCALL`。按 15 秒、30 秒间隔对相同规范地址复测，北京时间 09:21:56 完成全部 12 个语言首页、最新文章及配图复验，sitemap 仍为 975 项。这两次错误发生在 TLS 连接阶段，未收到 HTTP 状态或 CDN 响应头。
 - Birmingham 授权候选的当代雕塑仍缺独立复用确认。Denali、Coltsville 和 Frances Perkins 暂无同时通过景点身份及许可检查的照片。本轮改用已核验的顺位候选。
+
+## 2026-12-16 正文发布、补稿和译文
+
+- 发布 Homestead National Historical Park（`9fc094b`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49699919108/job/153094440283) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/54f4162e-e2b7-49f3-80f1-61da6bf9fc98)
+- 发布 Morristown National Historical Park（`4407428`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49701986196/job/153101323194) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/49ad40cd-d942-4c84-8ca4-4a75b161b7f1)
+- 发布 White Sands National Park（`1dfbfca`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49704329167/job/153109091655) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/749c6386-36d2-4998-ab73-d165dbe6aaac)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `ada6e85` 将 Cape Lookout National Seashore、Morristown National Historical Park、White Sands National Park 加入待发队列。核验 7 项 NPS 来源和 3 张授权实景照片。当前 1 篇待发稿的正式地址返回 404，且所有语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49700649078/job/153096862483) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/67c8e3e4-bc98-414c-9ab2-bad555165a47)
+- 译文 `5139fb1` 上线 33 份，覆盖 Homestead National Historical Park、Morristown National Historical Park、White Sands National Park。内容校验覆盖 836 份译文，170 项测试通过。生产和预览分别核验 1048、1049 页。正式站核对 36 个攻略页面、6 个图片地址、12 个语言首页、规范链接和语言互链。站点地图共有 1047 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49705047228/job/153111492713) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/f1bbef6b-6ab1-44d8-bfe3-fbd89beee796) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-16T02:41:14.864Z` 覆盖 232 项，222 项与基线一致，10 项不可用，0 项证据冲突。
+- 第三篇英文稿的来源监测记录 Golden Gate Bridge 官方公交页一次抓取失败。02:46 UTC 在同一官方地址复测，内容哈希与基线一致且登记证据齐全。三篇旧金山指南的译文仍因 BART、Clipper 和到期事实保持待核。
+- 本轮重建了工作环境清理掉的临时验收脚本。初次复验误将 HTTPS 代理的 CONNECT 头当作图片响应头，修正后按原址复验上一提交 `345df89`，12 个语言首页和 12 个最新攻略地址均通过，站点地图为 1011 项。
+- Birmingham 的当代雕塑照片，以及 Denali、Coltsville 和 Frances Perkins 的候选图继续等待景点身份和复用许可核验。African Burial Ground 的当代纪念设施图片缺少清晰的复用依据，沿用候选顺序补入 Cape Lookout。
