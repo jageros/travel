@@ -496,6 +496,12 @@
       "publishedAt": "2026-12-15T01:47:58.763Z",
       "contentSha256": "2c2699134f5684cae6072d0607af3204084ea41ea37c7c4a88c33370403d0c21",
       "manualApproval": false
+    },
+    {
+      "slug": "homestead-national-historical-park",
+      "publishedAt": "2026-12-16T02:14:16.057Z",
+      "contentSha256": "95494b8d3083a40a1f96fe71e80a06efc6764fa0beffb66579a00820dbe0934e",
+      "manualApproval": false
     }
   ]
 }

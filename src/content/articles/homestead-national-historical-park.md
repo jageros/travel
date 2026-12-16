@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "homestead-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-15"
 "checkedAt": "2026-12-15"
+"publishedAt": "2026-12-16"
 ---
 
 ## Why this place is worth visiting
