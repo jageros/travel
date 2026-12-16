@@ -508,6 +508,12 @@
       "publishedAt": "2026-12-16T02:28:06.969Z",
       "contentSha256": "cf35a85636c4195650a4b440c48bba5db6a4d3c9cdfbb4e2fc7af215392cb1aa",
       "manualApproval": false
+    },
+    {
+      "slug": "white-sands-national-park",
+      "publishedAt": "2026-12-16T02:44:26.180Z",
+      "contentSha256": "4bc03811df450f43bff8ab419ca2350014625df32620fc5c670a38fd2a8d6801",
+      "manualApproval": false
     }
   ]
 }
