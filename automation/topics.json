@@ -2530,6 +2530,94 @@
         "Cape Lookout National Seashore"
       ],
       "priority": 0
+    },
+    {
+      "slug": "fort-union-trading-post-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first Fort Union Trading Post visit combine the Bourgeois House exhibits with the reconstructed trading post?",
+      "brief": "Help visitors read the post’s layout, explore the Bourgeois House exhibits, and consider another trading space if it is accessible. Explain the role of the reconstructed buildings and refer current access and directions to NPS.",
+      "sources": [
+        "fort-union-trading-post-national-historic-site-overview",
+        "fort-union-trading-post-national-historic-site-visit"
+      ],
+      "facts": [
+        "fort-union-trading-post-national-historic-site-overview-fact-1",
+        "fort-union-trading-post-national-historic-site-visit-fact-1",
+        "fort-union-trading-post-national-historic-site-visit-fact-2"
+      ],
+      "related": [],
+      "region": "North Dakota",
+      "location": "Two States: MT",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "fort-union-trading-post-national-historic-site"
+      },
+      "queryAliases": [
+        "Fort Union Trading Post National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "charles-young-buffalo-soldiers-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time visitor connect Charles Young’s home with his life and the larger history of the Buffalo Soldiers?",
+      "brief": "Start at the Charles Young home when access is confirmed. Use the official film and Buffalo Soldiers material to connect the house with wider history. Give visitors a plan if the interior is unavailable.",
+      "sources": [
+        "charles-young-buffalo-soldiers-national-monument-overview",
+        "charles-young-buffalo-soldiers-national-monument-visit"
+      ],
+      "facts": [
+        "charles-young-buffalo-soldiers-national-monument-overview-fact-1",
+        "charles-young-buffalo-soldiers-national-monument-overview-fact-2",
+        "charles-young-buffalo-soldiers-national-monument-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Ohio",
+      "location": "Xenia",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "charles-young-buffalo-soldiers-national-monument"
+      },
+      "queryAliases": [
+        "Charles Young Buffalo Soldiers National Monument"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "john-day-fossil-beds-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Which unit of John Day Fossil Beds should a first-time visitor choose for colorful hills, fossils, or a short outdoor stop?",
+      "brief": "Help visitors choose among the Painted Hills, Sheep Rock and Clarno. Explain which stop fits their reason for visiting, and check road, visitor center and trail conditions before adding a second unit.",
+      "sources": [
+        "john-day-fossil-beds-national-monument-overview",
+        "john-day-fossil-beds-national-monument-visit",
+        "john-day-fossil-beds-national-monument-highlights"
+      ],
+      "facts": [
+        "john-day-fossil-beds-national-monument-overview-fact-1",
+        "john-day-fossil-beds-national-monument-visit-fact-1",
+        "john-day-fossil-beds-national-monument-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Oregon",
+      "location": "Kimberly",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "john-day-fossil-beds-national-monument"
+      },
+      "queryAliases": [
+        "John Day Fossil Beds National Monument"
+      ],
+      "priority": 0
     }
   ]
 }

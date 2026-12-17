@@ -4355,6 +4355,139 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "fort-union-trading-post-national-historic-site-overview",
+      "url": "https://www.nps.gov/fous/index.htm",
+      "title": "Fort Union Trading Post National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "ded5f753f8e16b6a6f0959b94c61681f053a5558abfc1c4be294ffa634d2624f",
+      "facts": [
+        {
+          "id": "fort-union-trading-post-national-historic-site-overview-fact-1",
+          "statement": "Archaeological work helped the National Park Service rebuild the trading post.",
+          "evidence": "Archeologists needed to unearth the answers before the fort could be accurately rebuilt.",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-union-trading-post-national-historic-site-visit",
+      "url": "https://www.nps.gov/fous/planyourvisit/index.htm",
+      "title": "Fort Union Trading Post National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "0584ff6eb804ece1461217ecaacc869dbca50ff0cbcb696652d2836e182994c2",
+      "facts": [
+        {
+          "id": "fort-union-trading-post-national-historic-site-visit-fact-1",
+          "statement": "The Bourgeois House contains the visitor center and museum.",
+          "evidence": "visitor center and museum in the Bourgeois House.",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        },
+        {
+          "id": "fort-union-trading-post-national-historic-site-visit-fact-2",
+          "statement": "The official planner identifies the Trade House, trade room, and clerk’s office as additional stops.",
+          "evidence": "Other places to visit are the trade house, trade room and the clerk's office",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "charles-young-buffalo-soldiers-national-monument-overview",
+      "url": "https://www.nps.gov/chyo/index.htm",
+      "title": "Charles Young Buffalo Soldiers National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "c308f416b12c7872b61817567664daf0b0c5bf2f4854d49a77ef9ab203a0f641",
+      "facts": [
+        {
+          "id": "charles-young-buffalo-soldiers-national-monument-overview-fact-1",
+          "statement": "The National Park Service offers an introductory film about Charles Young.",
+          "evidence": "The official introductory film of Charles Young Buffalo Soldiers National Monument.",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        },
+        {
+          "id": "charles-young-buffalo-soldiers-national-monument-overview-fact-2",
+          "statement": "The park overview links to a history of the Buffalo Soldiers over several decades.",
+          "evidence": "Buffalo Soldiers by the Decades Discover the people, places and events that shaped the Buffalo Soldiers",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "charles-young-buffalo-soldiers-national-monument-visit",
+      "url": "https://www.nps.gov/chyo/planyourvisit/index.htm",
+      "title": "Charles Young Buffalo Soldiers National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "fc5a7bf7fcd1734f27f88b7a6275133326966a54a914c9ccec2c7eefe02f3c7b",
+      "facts": [
+        {
+          "id": "charles-young-buffalo-soldiers-national-monument-visit-fact-1",
+          "statement": "The park’s visit planner links to opening hours, directions and things to do.",
+          "evidence": "Get the Basics Basic Park Information Hours of Operations, Directions, Things to Do, and more.",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "john-day-fossil-beds-national-monument-overview",
+      "url": "https://www.nps.gov/joda/index.htm",
+      "title": "John Day Fossil Beds National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "2ecac2adfcc6f6ad037471bc2b376ba7b345a8633eeb89ae2a133a328f6fafa7",
+      "facts": [
+        {
+          "id": "john-day-fossil-beds-national-monument-overview-fact-1",
+          "statement": "The National Park Service features the Thomas Condon Visitor Center as the place to see fossil exhibits.",
+          "evidence": "The Best Place To See Fossils Thomas Condon Visitor Center",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "john-day-fossil-beds-national-monument-visit",
+      "url": "https://www.nps.gov/joda/planyourvisit/index.htm",
+      "title": "John Day Fossil Beds National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "ec3fad50fe8928e01d6c0d0af21324ff73c2321185ebb0e3b1a1018a3943f565",
+      "facts": [
+        {
+          "id": "john-day-fossil-beds-national-monument-visit-fact-1",
+          "statement": "The monument has three units, Clarno, Painted Hills and Sheep Rock, separated across east-central Oregon.",
+          "evidence": "consists of three units: Clarno , Painted Hills , and Sheep Rock . These three locations are dispersed through east-central Oregon.",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "john-day-fossil-beds-national-monument-highlights",
+      "url": "https://www.nps.gov/joda/planyourvisit/placestogo.htm",
+      "title": "John Day Fossil Beds National Monument highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-17",
+      "contentHash": "7e42718d97a4e4eb03a4210ea6a790903e0245d5635e7614e91e49a7d1ec2d9e",
+      "facts": [
+        {
+          "id": "john-day-fossil-beds-national-monument-highlights-fact-1",
+          "statement": "Clarno has the oldest exposed layers in the monument.",
+          "evidence": "The Clarno Unit is home to the oldest exposed layers of the John Day Fossil Beds",
+          "checkedAt": "2026-12-17",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
