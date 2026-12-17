@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "fort-union-trading-post-national-historic-site"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-17"
 "checkedAt": "2026-12-17"
+"publishedAt": "2026-12-17"
 ---
 
 ## Why this place is worth visiting

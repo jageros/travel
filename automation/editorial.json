@@ -520,6 +520,12 @@
       "publishedAt": "2026-12-17T01:21:16.100Z",
       "contentSha256": "7735d31894c68daf1dbd6b183553a598a5aad616509b597f9bf5f3aed7aea800",
       "manualApproval": false
+    },
+    {
+      "slug": "fort-union-trading-post-national-historic-site",
+      "publishedAt": "2026-12-17T01:38:28.182Z",
+      "contentSha256": "4fad5a3d31e6a29dae8cad447fd96ef33460a05aac79f6c1a9bf51bea3b0469a",
+      "manualApproval": false
     }
   ]
 }
