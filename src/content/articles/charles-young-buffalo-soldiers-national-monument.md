@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "charles-young-buffalo-soldiers-national-monument"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-17"
 "checkedAt": "2026-12-17"
+"publishedAt": "2026-12-17"
 ---
 
 ## Why this place is worth visiting

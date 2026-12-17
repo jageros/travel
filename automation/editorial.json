@@ -526,6 +526,12 @@
       "publishedAt": "2026-12-17T01:38:28.182Z",
       "contentSha256": "4fad5a3d31e6a29dae8cad447fd96ef33460a05aac79f6c1a9bf51bea3b0469a",
       "manualApproval": false
+    },
+    {
+      "slug": "charles-young-buffalo-soldiers-national-monument",
+      "publishedAt": "2026-12-17T01:47:57.919Z",
+      "contentSha256": "e7a3f8eef06a498c5b34b4052b2736153ecd0d929e3218af7c6a095c79793aa2",
+      "manualApproval": false
     }
   ]
 }
