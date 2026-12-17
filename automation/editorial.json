@@ -514,6 +514,12 @@
       "publishedAt": "2026-12-16T02:44:26.180Z",
       "contentSha256": "4bc03811df450f43bff8ab419ca2350014625df32620fc5c670a38fd2a8d6801",
       "manualApproval": false
+    },
+    {
+      "slug": "cape-lookout-national-seashore",
+      "publishedAt": "2026-12-17T01:21:16.100Z",
+      "contentSha256": "7735d31894c68daf1dbd6b183553a598a5aad616509b597f9bf5f3aed7aea800",
+      "manualApproval": false
     }
   ]
 }
