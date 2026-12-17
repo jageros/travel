@@ -353,3 +353,16 @@
 - 第三篇英文稿的来源监测记录 Golden Gate Bridge 官方公交页一次抓取失败。02:46 UTC 在同一官方地址复测，内容哈希与基线一致且登记证据齐全。三篇旧金山指南的译文仍因 BART、Clipper 和到期事实保持待核。
 - 本轮重建了工作环境清理掉的临时验收脚本。初次复验误将 HTTPS 代理的 CONNECT 头当作图片响应头，修正后按原址复验上一提交 `345df89`，12 个语言首页和 12 个最新攻略地址均通过，站点地图为 1011 项。
 - Birmingham 的当代雕塑照片，以及 Denali、Coltsville 和 Frances Perkins 的候选图继续等待景点身份和复用许可核验。African Burial Ground 的当代纪念设施图片缺少清晰的复用依据，沿用候选顺序补入 Cape Lookout。
+
+## 2026-12-17 正文发布、补稿和译文
+
+- 发布 Cape Lookout National Seashore（`b3fcedf`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49950049498/job/153959377118) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/a169c1eb-efa9-4f79-862f-bc88ff03505f)
+- 发布 Fort Union Trading Post National Historic Site（`40cb969`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49952567035/job/153967829518) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/50a1135c-7cdb-492b-a089-5832c5c0e444)
+- 发布 Charles Young Buffalo Soldiers National Monument（`cc6a7a7`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49953964928/job/153972462905) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/42fe8d3e-a5b2-4669-a53b-7e0de8769cfc)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `ff08ed6` 将 Charles Young Buffalo Soldiers National Monument、Fort Union Trading Post National Historic Site、John Day Fossil Beds National Monument 加入待发队列。核验 7 项 NPS 来源和 3 张授权实景照片。当前 1 篇待发稿的正式地址返回 404，且所有语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49950930244/job/153962382367) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/2ab84340-a57e-4034-8a6d-13d5a11002fd)
+- 译文 `a663cac` 上线 33 份，覆盖 Cape Lookout National Seashore、Charles Young Buffalo Soldiers National Monument、Fort Union Trading Post National Historic Site。内容校验覆盖 869 份译文，170 项测试通过。生产和预览分别核验 1084、1085 页。正式站核对 36 个攻略页面、6 个图片地址、12 个语言首页、规范链接和语言互链。站点地图共有 1083 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/49954990918/job/153975859422) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/c7a0cf8f-a7c3-4a47-9059-41322420930c) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-17T01:45:55.478Z` 覆盖 239 项，230 项与基线一致，9 项不可用，0 项证据冲突。
+- 三篇旧金山交通攻略译文仍待核。BART、Clipper 的登记来源继续返回 HTTP 403，关联动态事实已到期。
+- 伯明翰的两张教堂候选照核验了许可和原图，现有 Commons 元数据缺少纪念地身份匹配。德纳里的近似候选仍受景点名称匹配、许可、尺寸或大小限制。俄克拉荷马市国家纪念地的纪念椅候选照未核清设施的复用许可。
+- 约翰戴化石床初稿在隔离入队时低于 350 词，补充羊岩参观内容后通过入队校验。该稿配图为经过裁切预览的彩丘实景。 [彩丘封面](https://commons.wikimedia.org/wiki/File:Painted_Hills_at_John_Day_Fossil_Beds_in_Oregon_2.jpg)
