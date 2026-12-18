@@ -538,6 +538,12 @@
       "publishedAt": "2026-12-18T01:25:00.900Z",
       "contentSha256": "d40e48e9ce888b0f43cbd4858e668b96e4aafcdf60352771f76d42618bcb2e8a",
       "manualApproval": false
+    },
+    {
+      "slug": "oklahoma-city-national-memorial",
+      "publishedAt": "2026-12-18T01:37:37.801Z",
+      "contentSha256": "c695a0330714d0942f59565c28ba7404f492fcb1387b45cb812ae7174241bd9d",
+      "manualApproval": false
     }
   ]
 }
