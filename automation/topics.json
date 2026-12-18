@@ -2618,6 +2618,96 @@
         "John Day Fossil Beds National Monument"
       ],
       "priority": 0
+    },
+    {
+      "slug": "oklahoma-city-national-memorial",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time visitor plan the outdoor memorial and museum at Oklahoma City National Memorial?",
+      "brief": "Help readers choose a quiet outdoor visit or a visit that also includes the museum. Distinguish their purposes and planning requirements. Describe the memorial through remembrance, survivors, rescue and community response.",
+      "sources": [
+        "oklahoma-city-national-memorial-overview",
+        "oklahoma-city-national-memorial-visit",
+        "oklahoma-city-national-memorial-highlights"
+      ],
+      "facts": [
+        "oklahoma-city-national-memorial-overview-fact-1",
+        "oklahoma-city-national-memorial-visit-fact-1",
+        "oklahoma-city-national-memorial-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Oklahoma",
+      "location": "Oklahoma City",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "oklahoma-city-national-memorial"
+      },
+      "queryAliases": [
+        "Oklahoma City National Memorial"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "touro-synagogue-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first-time visitor plan around a Touro Synagogue tour, an exterior stop and the separate Loeb Visitors Center?",
+      "brief": "Help Newport visitors choose a confirmed synagogue tour or an exterior stop. Explain what to look for and how to connect the building to local Jewish history and religious freedom. Check the Loeb center separately and avoid fixed opening or booking claims.",
+      "sources": [
+        "touro-synagogue-national-historic-site-overview",
+        "touro-synagogue-national-historic-site-visit"
+      ],
+      "facts": [
+        "touro-synagogue-national-historic-site-overview-fact-1",
+        "touro-synagogue-national-historic-site-visit-fact-1",
+        "touro-synagogue-national-historic-site-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Rhode Island",
+      "location": "Newport",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "touro-synagogue-national-historic-site"
+      },
+      "queryAliases": [
+        "Touro Synagogue National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "charles-pinckney-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start with the cottage exhibits or plan an outdoor visit to the grounds at Charles Pinckney National Historic Site?",
+      "brief": "Plan a visit to Snee Farm that connects the cottage exhibits to the plantation landscape. Keep indoor, outdoor and program availability conditional and center the lives of enslaved people.",
+      "sources": [
+        "charles-pinckney-national-historic-site-overview",
+        "charles-pinckney-national-historic-site-visit",
+        "charles-pinckney-national-historic-site-highlights"
+      ],
+      "facts": [
+        "charles-pinckney-national-historic-site-overview-fact-1",
+        "charles-pinckney-national-historic-site-visit-fact-1",
+        "charles-pinckney-national-historic-site-visit-fact-2",
+        "charles-pinckney-national-historic-site-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "South Carolina",
+      "location": "Mt. Pleasant",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "charles-pinckney-national-historic-site"
+      },
+      "queryAliases": [
+        "Charles Pinckney National Historic Site"
+      ],
+      "priority": 0
     }
   ]
 }

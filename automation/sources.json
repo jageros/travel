@@ -4488,6 +4488,157 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "oklahoma-city-national-memorial-overview",
+      "url": "https://www.nps.gov/okci/index.htm",
+      "title": "Oklahoma City National Memorial overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "67016515713760a97555f6b0c311905dbfbbba07684fc864678b16a4c36fd69b",
+      "facts": [
+        {
+          "id": "oklahoma-city-national-memorial-overview-fact-1",
+          "statement": "The National Park Service highlights the Survivor Tree as a place to reflect on resilience.",
+          "evidence": "The Survivor Tree stands as a testament to resilience, strength, and community",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "oklahoma-city-national-memorial-visit",
+      "url": "https://www.nps.gov/okci/planyourvisit/index.htm",
+      "title": "Oklahoma City National Memorial visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "a0cf6b5567e5091473b6205d84dbb57df6866122af21cdb5d2857dd89592d591",
+      "facts": [
+        {
+          "id": "oklahoma-city-national-memorial-visit-fact-1",
+          "statement": "The National Park Service describes an outdoor public memorial and a museum with separate admission.",
+          "evidence": "opportunities to experience a free public outdoor space and a fee based museum",
+          "checkedAt": "2026-12-18",
+          "dynamic": true,
+          "expiresAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "oklahoma-city-national-memorial-highlights",
+      "url": "https://www.nps.gov/okci/planyourvisit/things2do.htm",
+      "title": "Oklahoma City National Memorial highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "21ac3126d27efba98d22c63100f4d8bd53e2ea8c198d46322ac382ee217ff4a4",
+      "facts": [
+        {
+          "id": "oklahoma-city-national-memorial-highlights-fact-1",
+          "statement": "The memorial and museum honor people killed, people who survived and people changed by the 1995 bombing.",
+          "evidence": "created to honor those who were killed, those who survived and those changed forever by the 1995 bombing",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "touro-synagogue-national-historic-site-overview",
+      "url": "https://www.nps.gov/tosy/index.htm",
+      "title": "Touro Synagogue National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "8e23e3ccb4ef40f3922b1ee0bccf4cade4eed5b552abfcb0c54c6e191fc2ed2c",
+      "facts": [
+        {
+          "id": "touro-synagogue-national-historic-site-overview-fact-1",
+          "statement": "The National Park Service identifies Touro as the oldest synagogue in the United States.",
+          "evidence": "Visit the oldest synagogue in the United States.",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "touro-synagogue-national-historic-site-visit",
+      "url": "https://www.nps.gov/tosy/planyourvisit/index.htm",
+      "title": "Touro Synagogue National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "ea236e72b84861ec1ea8a110e4d9c0b6c922f09448fe4b4617df3cd62b69a100",
+      "facts": [
+        {
+          "id": "touro-synagogue-national-historic-site-visit-fact-1",
+          "statement": "Touro Synagogue is an active place of worship.",
+          "evidence": "is still an active place of worship today.",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        },
+        {
+          "id": "touro-synagogue-national-historic-site-visit-fact-2",
+          "statement": "The Loeb Visitors Center is next to the synagogue and interprets its history in exhibits.",
+          "evidence": "The Loeb Visitors Center , adjacent to the Synagogue, contains additional exhibits about the history of the Synagogue",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "charles-pinckney-national-historic-site-overview",
+      "url": "https://www.nps.gov/chpi/index.htm",
+      "title": "Charles Pinckney National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "96752b7bba2d62c0549c7854946bdef921a5e1af8f653b74c510139aa2e7422c",
+      "facts": [
+        {
+          "id": "charles-pinckney-national-historic-site-overview-fact-1",
+          "statement": "NPS interprets rice and indigo as the principal Lowcountry cash crops at Snee Farm.",
+          "evidence": "Learn about rice and indigo, the primary cash crops of the Lowcountry",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "charles-pinckney-national-historic-site-visit",
+      "url": "https://www.nps.gov/chpi/planyourvisit/index.htm",
+      "title": "Charles Pinckney National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "eb4eb3033f826518a531af14e225f035c27be5968d4315ad17227ee03d0bcc1a",
+      "facts": [
+        {
+          "id": "charles-pinckney-national-historic-site-visit-fact-1",
+          "statement": "The 1828 Lowcountry coastal cottage serves as the museum and visitor center.",
+          "evidence": "an 1828 Lowcountry coastal cottage that serves as a museum and visitor center",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        },
+        {
+          "id": "charles-pinckney-national-historic-site-visit-fact-2",
+          "statement": "The exhibits interpret Charles Pinckney's contributions to the U.S. Constitution.",
+          "evidence": "Charles Pinckney and his contributions to the U.S. Constitution",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "charles-pinckney-national-historic-site-highlights",
+      "url": "https://www.nps.gov/chpi/planyourvisit/things2do.htm",
+      "title": "Charles Pinckney National Historic Site highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-18",
+      "contentHash": "40df2c5ae7c0f831f1d27cdf6bed60c5071b5e8d420d02f1effe9d0387bc68b9",
+      "facts": [
+        {
+          "id": "charles-pinckney-national-historic-site-highlights-fact-1",
+          "statement": "Guided programs may address Pinckney's political work and the operation of the plantation.",
+          "evidence": "Topics may include Charles Pinckney's life and political work, plantation life and operations",
+          "checkedAt": "2026-12-18",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
