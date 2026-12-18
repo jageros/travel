@@ -532,6 +532,12 @@
       "publishedAt": "2026-12-17T01:47:57.919Z",
       "contentSha256": "e7a3f8eef06a498c5b34b4052b2736153ecd0d929e3218af7c6a095c79793aa2",
       "manualApproval": false
+    },
+    {
+      "slug": "john-day-fossil-beds-national-monument",
+      "publishedAt": "2026-12-18T01:25:00.900Z",
+      "contentSha256": "d40e48e9ce888b0f43cbd4858e668b96e4aafcdf60352771f76d42618bcb2e8a",
+      "manualApproval": false
     }
   ]
 }
