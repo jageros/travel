@@ -544,6 +544,12 @@
       "publishedAt": "2026-12-18T01:37:37.801Z",
       "contentSha256": "c695a0330714d0942f59565c28ba7404f492fcb1387b45cb812ae7174241bd9d",
       "manualApproval": false
+    },
+    {
+      "slug": "touro-synagogue-national-historic-site",
+      "publishedAt": "2026-12-18T01:46:06.727Z",
+      "contentSha256": "8e5f9c2fb0124809197d685025af55ca9f8b252f14a55ab693114377d4fa81db",
+      "manualApproval": false
     }
   ]
 }

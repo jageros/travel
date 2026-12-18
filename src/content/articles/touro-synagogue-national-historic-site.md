@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "touro-synagogue-national-historic-site"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-18"
 "checkedAt": "2026-12-18"
+"publishedAt": "2026-12-18"
 ---
 
 ## Why this place is worth visiting
