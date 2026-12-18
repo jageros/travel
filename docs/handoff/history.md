@@ -366,3 +366,16 @@
 - 三篇旧金山交通攻略译文仍待核。BART、Clipper 的登记来源继续返回 HTTP 403，关联动态事实已到期。
 - 伯明翰的两张教堂候选照核验了许可和原图，现有 Commons 元数据缺少纪念地身份匹配。德纳里的近似候选仍受景点名称匹配、许可、尺寸或大小限制。俄克拉荷马市国家纪念地的纪念椅候选照未核清设施的复用许可。
 - 约翰戴化石床初稿在隔离入队时低于 350 词，补充羊岩参观内容后通过入队校验。该稿配图为经过裁切预览的彩丘实景。 [彩丘封面](https://commons.wikimedia.org/wiki/File:Painted_Hills_at_John_Day_Fossil_Beds_in_Oregon_2.jpg)
+
+## 2026-12-18 正文发布、补稿和译文
+
+- 发布 John Day Fossil Beds National Monument（`4393595`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50201138638/job/154822495136) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/95ae8239-0baf-4cf6-9552-35989739717c)
+- 发布 Oklahoma City National Memorial（`49fd44a`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50202982433/job/154828566501) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/d19a2dee-a76f-4454-a397-d9cb8be799fc)
+- 发布 Touro Synagogue National Historic Site（`6d71f12`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50204086135/job/154832205389) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/4f31a70e-28c3-4be5-b617-df0760c2d5d7)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `30ca986` 将 Charles Pinckney National Historic Site、Oklahoma City National Memorial、Touro Synagogue National Historic Site 加入待发队列。核验 8 项 NPS 来源和 3 张授权实景照片。当前 1 篇待发稿的正式地址返回 404，且所有语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50201816016/job/154824739074) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/1aeefbcf-f9f8-4c44-88e6-ac8b867af59c)
+- 译文 `64d6553` 上线 33 份，覆盖 John Day Fossil Beds National Monument、Oklahoma City National Memorial、Touro Synagogue National Historic Site。内容校验覆盖 902 份译文，170 项测试通过。生产和预览分别核验 1120、1121 页。正式站核对 36 个攻略页面、6 个图片地址、12 个语言首页、规范链接和语言互链。站点地图共有 1119 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50204727838/job/154834299810) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/fe145ee8-fb71-4acb-a0a3-1185d0e6ec9c) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-18T01:43:42.381Z` 覆盖 247 项，238 项与基线一致，9 项不可用，0 项证据冲突。
+- 俄克拉荷马市国家纪念地初稿的完整历史日期触发正文校验，改用 1995 年后通过。补稿选用经核验的博物馆外观照片。 [博物馆封面](https://commons.wikimedia.org/wiki/File:Oklahoma_City_National_Memorial_Museum.jpg)
+- Coltsville 的军械厂圆顶实景虽通过原图和许可检查，现有 Commons 元数据的地点名称仍未匹配。Frances Perkins 和 Carlisle 的候选 JPEG 未通过照片门禁，Carlisle 官方访客资料还列出现役营区的访问限制。
+- 旧金山仍有 3 篇交通攻略译文等待官方来源和事实复核。BART 登记来源返回 HTTP 403。Clipper 登记来源返回 HTTP 403。相关动态事实已到期。
