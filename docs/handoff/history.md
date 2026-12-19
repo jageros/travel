@@ -379,3 +379,18 @@
 - 俄克拉荷马市国家纪念地初稿的完整历史日期触发正文校验，改用 1995 年后通过。补稿选用经核验的博物馆外观照片。 [博物馆封面](https://commons.wikimedia.org/wiki/File:Oklahoma_City_National_Memorial_Museum.jpg)
 - Coltsville 的军械厂圆顶实景虽通过原图和许可检查，现有 Commons 元数据的地点名称仍未匹配。Frances Perkins 和 Carlisle 的候选 JPEG 未通过照片门禁，Carlisle 官方访客资料还列出现役营区的访问限制。
 - 旧金山仍有 3 篇交通攻略译文等待官方来源和事实复核。BART 登记来源返回 HTTP 403。Clipper 登记来源返回 HTTP 403。相关动态事实已到期。
+
+## 2026-12-19 正文发布、补稿和译文
+
+- 发布 Charles Pinckney National Historic Site（`d245220`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50425226242/job/155585026145) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/b610fdfc-08e2-4ef2-a16a-1ba159e60e0e)
+- 发布 Birmingham Civil Rights National Monument（`83c20f0`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50427360406/job/155592099256) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/f86e56fc-1f91-420f-af19-11e595a2e8e1)
+- 发布 Wind Cave National Park（`89361f0`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50428247465/job/155595037670) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/8b1648b4-91d1-4808-8486-611f880bb113)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `4ec4ccf` 将 Andrew Johnson National Historic Site、Birmingham Civil Rights National Monument、Wind Cave National Park 加入待发队列。核验 7 项 NPS 来源和 3 张授权实景照片。当前 1 篇待发稿的正式地址返回 404，且所有语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50426413116/job/155588970592) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/a5e9fb8c-74c7-4aaf-a832-a44bc89bcf4a)
+- 译文 `89e39b4` 上线 33 份，覆盖 Birmingham Civil Rights National Monument、Charles Pinckney National Historic Site、Wind Cave National Park。内容校验覆盖 935 份译文，170 项测试通过。生产和预览分别核验 1156、1157 页。正式站核对 36 个攻略页面、6 个图片地址、12 个语言首页、规范链接和语言互链。站点地图共有 1155 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50428943135/job/155597288011) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/f5daf1a2-fc76-466d-94fd-2007f99f0105) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-19T01:51:58.510Z` 覆盖 254 项，245 项与基线一致，9 项不可用，0 项证据冲突。
+- 伯明翰候选本轮确认了 Kelly Ingram Park 授权实景照片与纪念地访客资料的对应关系。候选恢复后按发现顺序入队。 [封面来源](https://commons.wikimedia.org/wiki/File:Kelly_Ingram_Park,_Birmingham,_Alabama.jpg)
+- 核验了 Guadalupe Mountains 的官方来源和 El Capitan 照片，保留为后续候选。 [封面来源](https://commons.wikimedia.org/wiki/File:El_Cap_GUMO.jpg)
+- 本轮通过 GitHub 公开接口读取准确提交的最新 CI 和 Cloudflare 构建记录，并复验生产站。
+- 旧金山仍有 3 篇交通攻略译文等待来源和事实复核。本轮来源记录为 bart-sfo Official source returned HTTP 403，clipper-contactless Official source returned HTTP 403。相关动态事实已到期。
+- 首次提交交接记录前的自动审查仍看到运行中的 CI 状态，操作在执行前停止。重新读取远端译文提交及两项成功检查后，复查了正式站。
