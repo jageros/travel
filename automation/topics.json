@@ -2708,6 +2708,95 @@
         "Charles Pinckney National Historic Site"
       ],
       "priority": 0
+    },
+    {
+      "slug": "birmingham-civil-rights-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time visitor use the sites around Kelly Ingram Park and the A.G. Gaston Motel to learn about the Birmingham campaign?",
+      "brief": "Guide visitors through several places in downtown Birmingham that help explain the civil rights movement. Connect the campaign headquarters with the park, an historic church and the Birmingham Civil Rights Institute. Ask readers to confirm access separately at every stop.",
+      "sources": [
+        "birmingham-civil-rights-national-monument-overview",
+        "birmingham-civil-rights-national-monument-visit"
+      ],
+      "facts": [
+        "birmingham-civil-rights-national-monument-overview-fact-1",
+        "birmingham-civil-rights-national-monument-visit-fact-1",
+        "birmingham-civil-rights-national-monument-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Alabama",
+      "location": "Birmingham",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "birmingham-civil-rights-national-monument"
+      },
+      "queryAliases": [
+        "Birmingham Civil Rights National Monument"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "wind-cave-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should a first-time visitor make a ranger-led cave tour or a prairie outing the focus of a trip to Wind Cave National Park?",
+      "brief": "Help travelers compare a guided cave tour with a prairie walk or drive at Wind Cave. Explain where to start, how to connect the visitor center exhibits with an outing, and where to check tour, weather and wildlife safety details. Avoid fixed schedules and booking claims.",
+      "sources": [
+        "wind-cave-national-park-overview",
+        "wind-cave-national-park-visit",
+        "wind-cave-national-park-highlights"
+      ],
+      "facts": [
+        "wind-cave-national-park-overview-fact-1",
+        "wind-cave-national-park-visit-fact-1",
+        "wind-cave-national-park-highlights-fact-1",
+        "wind-cave-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "South Dakota",
+      "location": "Hot Springs",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "wind-cave-national-park"
+      },
+      "queryAliases": [
+        "Wind Cave National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "andrew-johnson-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should first-time visitors choose among the visitor center, Early Home and separate Homestead at the Andrew Johnson site in Greeneville?",
+      "brief": "Explain the differences between the original tailor shop, Early Home exhibits and later Homestead. Link the buildings to local and presidential history, including the people Johnson enslaved. Help visitors confirm which buildings and tours are available and allow travel time between stops.",
+      "sources": [
+        "andrew-johnson-national-historic-site-overview",
+        "andrew-johnson-national-historic-site-visit"
+      ],
+      "facts": [
+        "andrew-johnson-national-historic-site-overview-fact-1",
+        "andrew-johnson-national-historic-site-visit-fact-1",
+        "andrew-johnson-national-historic-site-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Tennessee",
+      "location": "Greeneville",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "andrew-johnson-national-historic-site"
+      },
+      "queryAliases": [
+        "Andrew Johnson National Historic Site"
+      ],
+      "priority": 0
     }
   ]
 }

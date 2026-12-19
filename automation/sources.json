@@ -4639,6 +4639,147 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "birmingham-civil-rights-national-monument-overview",
+      "url": "https://www.nps.gov/bicr/index.htm",
+      "title": "Birmingham Civil Rights National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "60f8b7c2fb784db41276eed66acecd281ad1a06d7510a6bc81a1eabf1c836077",
+      "facts": [
+        {
+          "id": "birmingham-civil-rights-national-monument-overview-fact-1",
+          "statement": "The National Park Service identifies the 16th Street Baptist Church among the sites affiliated with the national monument.",
+          "evidence": "Visit 16th St. Baptist Church and other sites affiliated with the national monument",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "birmingham-civil-rights-national-monument-visit",
+      "url": "https://www.nps.gov/bicr/planyourvisit/index.htm",
+      "title": "Birmingham Civil Rights National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "e1b0d18078ba9b47e013ec8a8a1d09fcc6bea7cf12ea589b913179be492602c7",
+      "facts": [
+        {
+          "id": "birmingham-civil-rights-national-monument-visit-fact-1",
+          "statement": "The A.G. Gaston Motel served as the headquarters for the Birmingham campaign.",
+          "evidence": "the A.G. Gaston Motel, which served as the headquarters for the Birmingham campaign",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        },
+        {
+          "id": "birmingham-civil-rights-national-monument-visit-fact-2",
+          "statement": "The 1954 wing of the A.G. Gaston Motel is temporarily closed for renovation.",
+          "evidence": "The 1954 wing of the A.G. Gaston Motel is temporarily closed for renovations.",
+          "checkedAt": "2026-12-19",
+          "dynamic": true,
+          "expiresAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "wind-cave-national-park-overview",
+      "url": "https://www.nps.gov/wica/index.htm",
+      "title": "Wind Cave National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "ac33f7ae4dd7ce787ff52c5e4ca4b814e9d6837c6cea42e6da883a0e919dd13e",
+      "facts": [
+        {
+          "id": "wind-cave-national-park-overview-fact-1",
+          "statement": "Wind Cave National Park offers surface hiking, wildlife watching and drives.",
+          "evidence": "hiking trails, wildlife viewing, or driving loops.",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "wind-cave-national-park-visit",
+      "url": "https://www.nps.gov/wica/planyourvisit/index.htm",
+      "title": "Wind Cave National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "4af10a3aa42aeb4bc72ba868c94d22a22cd2dba76b1aefdd2b49df9a6b25dc08",
+      "facts": [
+        {
+          "id": "wind-cave-national-park-visit-fact-1",
+          "statement": "Visitors enter Wind Cave on ranger-guided tours.",
+          "evidence": "All cave access is by ranger guided tours only",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "wind-cave-national-park-highlights",
+      "url": "https://www.nps.gov/wica/planyourvisit/placestogo.htm",
+      "title": "Wind Cave National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "34e895ea9767360068c5d74873f90cb5231d9df2f6943b58dec91a1083bc0771",
+      "facts": [
+        {
+          "id": "wind-cave-national-park-highlights-fact-1",
+          "statement": "Wind Cave tours depart from the visitor center.",
+          "evidence": "All cave tours leave from the visitor center.",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        },
+        {
+          "id": "wind-cave-national-park-highlights-fact-2",
+          "statement": "Visitor center exhibits explain where cave formations come from and how the park manages prairie.",
+          "evidence": "how the park manages the prairie. The cave exhibit room explains cave formations, the development of the cave",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "andrew-johnson-national-historic-site-overview",
+      "url": "https://www.nps.gov/anjo/index.htm",
+      "title": "Andrew Johnson National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "2414baa10a7f9899688534789f4e74e21e0160a7b9b99b9787fbd9dfdd30f44e",
+      "facts": [
+        {
+          "id": "andrew-johnson-national-historic-site-overview-fact-1",
+          "statement": "Andrew Johnson lived at the Homestead before and after his presidency.",
+          "evidence": "The Homestead is the place Andrew Johnson called home both before and after his Presidency.",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "andrew-johnson-national-historic-site-visit",
+      "url": "https://www.nps.gov/anjo/planyourvisit/index.htm",
+      "title": "Andrew Johnson National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-19",
+      "contentHash": "cdb0a7c98a629bb77a0c5ffc2acb5b59efe394944f4a0394a202bac57f762884",
+      "facts": [
+        {
+          "id": "andrew-johnson-national-historic-site-visit-fact-1",
+          "statement": "The Memorial Building adjoining the visitor center houses Andrew Johnson’s original tailor shop.",
+          "evidence": "Andrew Johnson's original 1830's Tailor Shop.",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        },
+        {
+          "id": "andrew-johnson-national-historic-site-visit-fact-2",
+          "statement": "The Johnson family moved from the Early Home to the larger Homestead several blocks away.",
+          "evidence": "the larger Homestead several blocks away.",
+          "checkedAt": "2026-12-19",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
