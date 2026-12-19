@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "birmingham-civil-rights-national-monument"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-19"
 "checkedAt": "2026-12-19"
+"publishedAt": "2026-12-19"
 ---
 
 ## Why this place is worth visiting
