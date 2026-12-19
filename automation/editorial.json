@@ -550,6 +550,12 @@
       "publishedAt": "2026-12-18T01:46:06.727Z",
       "contentSha256": "8e5f9c2fb0124809197d685025af55ca9f8b252f14a55ab693114377d4fa81db",
       "manualApproval": false
+    },
+    {
+      "slug": "charles-pinckney-national-historic-site",
+      "publishedAt": "2026-12-19T01:25:03.506Z",
+      "contentSha256": "b7ba88c8b64738077964f38267c6722f05b55b434b6496d616664c5829bb982f",
+      "manualApproval": false
     }
   ]
 }

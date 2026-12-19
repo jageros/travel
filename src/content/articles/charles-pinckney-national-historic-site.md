@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "charles-pinckney-national-historic-site"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-18"
 "checkedAt": "2026-12-18"
+"publishedAt": "2026-12-19"
 ---
 
 ## Why this place is worth visiting
