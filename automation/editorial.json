@@ -562,6 +562,12 @@
       "publishedAt": "2026-12-19T01:44:36.467Z",
       "contentSha256": "0b0325538cc25864bd4d69e60bd7ec7dac620ef5b9b77c86f98b0b454af6f9cc",
       "manualApproval": false
+    },
+    {
+      "slug": "wind-cave-national-park",
+      "publishedAt": "2026-12-19T01:53:12.835Z",
+      "contentSha256": "604dbfe601ed1832dadec2dbdcc743920afe8c8f7f6900c28f974f5b396fe16e",
+      "manualApproval": false
     }
   ]
 }
