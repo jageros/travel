@@ -568,6 +568,12 @@
       "publishedAt": "2026-12-19T01:53:12.835Z",
       "contentSha256": "604dbfe601ed1832dadec2dbdcc743920afe8c8f7f6900c28f974f5b396fe16e",
       "manualApproval": false
+    },
+    {
+      "slug": "andrew-johnson-national-historic-site",
+      "publishedAt": "2026-12-20T06:51:07.280Z",
+      "contentSha256": "768ecad489f1a0bd405af3e781b02f80f4848adbd9c4f576d6418c9b7668c655",
+      "manualApproval": false
     }
   ]
 }
