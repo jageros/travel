@@ -574,6 +574,12 @@
       "publishedAt": "2026-12-20T06:51:07.280Z",
       "contentSha256": "768ecad489f1a0bd405af3e781b02f80f4848adbd9c4f576d6418c9b7668c655",
       "manualApproval": false
+    },
+    {
+      "slug": "horseshoe-bend-national-military-park",
+      "publishedAt": "2026-12-20T07:12:18.879Z",
+      "contentSha256": "30f31505ffa0acdfdaa6be251b3f3ec32566477092e74e8be6f384995e1d6acb",
+      "manualApproval": false
     }
   ]
 }
