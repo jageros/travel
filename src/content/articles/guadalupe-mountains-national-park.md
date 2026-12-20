@@ -21,10 +21,11 @@
 "featured": false
 "hero":
   "photoId": "guadalupe-mountains-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-20"
 "checkedAt": "2026-12-20"
+"publishedAt": "2026-12-20"
 ---
 
 ## Why this place is worth visiting

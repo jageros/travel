@@ -580,6 +580,12 @@
       "publishedAt": "2026-12-20T07:12:18.879Z",
       "contentSha256": "30f31505ffa0acdfdaa6be251b3f3ec32566477092e74e8be6f384995e1d6acb",
       "manualApproval": false
+    },
+    {
+      "slug": "guadalupe-mountains-national-park",
+      "publishedAt": "2026-12-20T07:26:08.298Z",
+      "contentSha256": "6dfb4a42e793c5cd596b47d5f290047dd216dd32d82a945c71c887b3e25c771d",
+      "manualApproval": false
     }
   ]
 }
