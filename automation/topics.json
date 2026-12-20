@@ -2797,6 +2797,94 @@
         "Andrew Johnson National Historic Site"
       ],
       "priority": 0
+    },
+    {
+      "slug": "horseshoe-bend-national-military-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time visitor combine the visitor center and an outdoor stop at Horseshoe Bend National Military Park?",
+      "brief": "Help first-time visitors pair the film and museum with a short outdoor visit at Horseshoe Bend. Include Muscogee history and the Tallapoosa landscape, with practical links for hours, conditions and activities.",
+      "sources": [
+        "horseshoe-bend-national-military-park-overview",
+        "horseshoe-bend-national-military-park-visit"
+      ],
+      "facts": [
+        "horseshoe-bend-national-military-park-overview-fact-1",
+        "horseshoe-bend-national-military-park-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Alabama",
+      "location": "Daviston",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "horseshoe-bend-national-military-park"
+      },
+      "queryAliases": [
+        "Horseshoe Bend National Military Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "guadalupe-mountains-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I start at Pine Springs or choose McKittrick Canyon for a first visit to Guadalupe Mountains National Park?",
+      "brief": "Compare Pine Springs and McKittrick Canyon for a first visit. Make time, effort, and turnaround planning useful while keeping route, weather, and gate access conditional.",
+      "sources": [
+        "guadalupe-mountains-national-park-overview",
+        "guadalupe-mountains-national-park-visit",
+        "guadalupe-mountains-national-park-highlights"
+      ],
+      "facts": [
+        "guadalupe-mountains-national-park-overview-fact-1",
+        "guadalupe-mountains-national-park-visit-fact-1",
+        "guadalupe-mountains-national-park-highlights-fact-1",
+        "guadalupe-mountains-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Texas",
+      "location": "Salt Flat",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "guadalupe-mountains-national-park"
+      },
+      "queryAliases": [
+        "Guadalupe Mountains National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "bryce-canyon-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Which Bryce Amphitheater viewpoints should first-time visitors choose, and when should they add a rim walk or hike among the hoodoos?",
+      "brief": "Help first-time visitors compare Bryce Amphitheater rim viewpoints and decide between a rim walk and a hike among the hoodoos. Point to current official road, trail and shuttle information, and preserve realistic expectations for high-altitude walking and access.",
+      "sources": [
+        "bryce-canyon-national-park-overview",
+        "bryce-canyon-national-park-visit"
+      ],
+      "facts": [
+        "bryce-canyon-national-park-overview-fact-1",
+        "bryce-canyon-national-park-visit-fact-1",
+        "bryce-canyon-national-park-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Utah",
+      "location": "Bryce Canyon",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "bryce-canyon-national-park"
+      },
+      "queryAliases": [
+        "Bryce Canyon National Park"
+      ],
+      "priority": 0
     }
   ]
 }

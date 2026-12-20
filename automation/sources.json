@@ -4780,6 +4780,139 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "horseshoe-bend-national-military-park-overview",
+      "url": "https://www.nps.gov/hobe/index.htm",
+      "title": "Horseshoe Bend National Military Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "4e74eae9b73b1722ea0882b32acb693ae833153e1c40a34a6322b2204098b501",
+      "facts": [
+        {
+          "id": "horseshoe-bend-national-military-park-overview-fact-1",
+          "statement": "The National Park Service introduces people connected with Horseshoe Bend and the Creek War.",
+          "evidence": "Learn more about some of the individuals who fought at the Battle of Horseshoe Bend and influenced the Creek War",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "horseshoe-bend-national-military-park-visit",
+      "url": "https://www.nps.gov/hobe/planyourvisit/index.htm",
+      "title": "Horseshoe Bend National Military Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "e5c5be369b9d0d0ffbdfff991d19b587f8f736c7d71ad46ebc371167cd50d44b",
+      "facts": [
+        {
+          "id": "horseshoe-bend-national-military-park-visit-fact-1",
+          "statement": "The National Park Service provides directions to the park from Alabama Highway 49.",
+          "evidence": "Horseshoe Bend can be accessed from South or North Alabama Highway 49.",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "guadalupe-mountains-national-park-overview",
+      "url": "https://www.nps.gov/gumo/index.htm",
+      "title": "Guadalupe Mountains National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "9bb665652e3c712255de42ab2f9bdc5e969031119bc66d992b61e69f42c6c0ef",
+      "facts": [
+        {
+          "id": "guadalupe-mountains-national-park-overview-fact-1",
+          "statement": "The park recommends preparing for changes in weather and unexpected delays.",
+          "evidence": "can help you be prepared for minor injuries, sudden weather changes, or unexpected delays",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "guadalupe-mountains-national-park-visit",
+      "url": "https://www.nps.gov/gumo/planyourvisit/index.htm",
+      "title": "Guadalupe Mountains National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "5b983225c27eb1770607116bdfb75328c189b1c6dee79db86d3ea5b2ef806628",
+      "facts": [
+        {
+          "id": "guadalupe-mountains-national-park-visit-fact-1",
+          "statement": "Guadalupe Mountains National Park observes Mountain Time.",
+          "evidence": "Guadalupe Mountains is in the Mountain Time Zone",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "guadalupe-mountains-national-park-highlights",
+      "url": "https://www.nps.gov/gumo/planyourvisit/placestogo.htm",
+      "title": "Guadalupe Mountains National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "7eaa0cf7bb7c34a92da39ccaf4772ab205ab4b2e9e2c1f6fd248588fbad7926c",
+      "facts": [
+        {
+          "id": "guadalupe-mountains-national-park-highlights-fact-1",
+          "statement": "Pine Springs is a trailhead area for several of the park’s popular routes.",
+          "evidence": "the trailhead for some of the most popular trails",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        },
+        {
+          "id": "guadalupe-mountains-national-park-highlights-fact-2",
+          "statement": "The National Park Service advises travelers to plan fuel stops outside the park.",
+          "evidence": "There is no gasoline available in the park",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "bryce-canyon-national-park-overview",
+      "url": "https://www.nps.gov/brca/index.htm",
+      "title": "Bryce Canyon National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "429c0de61369d7282a640135182a1df674aa3540653227185999fc84216770c5",
+      "facts": [
+        {
+          "id": "bryce-canyon-national-park-overview-fact-1",
+          "statement": "The National Park Service highlights Bryce Canyon’s dark night skies.",
+          "evidence": "Bryce Canyon has some of the darkest skies in the country.",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "bryce-canyon-national-park-visit",
+      "url": "https://www.nps.gov/brca/planyourvisit/index.htm",
+      "title": "Bryce Canyon National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-20",
+      "contentHash": "b78a459fb233fb79cdf599aebb2f63199c654733d0a0bb05bb117dde325d32fa",
+      "facts": [
+        {
+          "id": "bryce-canyon-national-park-visit-fact-1",
+          "statement": "The Bryce Amphitheater contains eroded rock spires called hoodoos.",
+          "evidence": "the Bryce Amphitheater, which is filled with irregularly eroded spires of rocks called hoodoos.",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        },
+        {
+          "id": "bryce-canyon-national-park-visit-fact-2",
+          "statement": "Hiking trails connect viewpoints along the rim of the Bryce Amphitheater.",
+          "evidence": "connect between viewpoints along the rim of the Bryce Amphitheater",
+          "checkedAt": "2026-12-20",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
