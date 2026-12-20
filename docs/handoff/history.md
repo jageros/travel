@@ -394,3 +394,18 @@
 - 本轮通过 GitHub 公开接口读取准确提交的最新 CI 和 Cloudflare 构建记录，并复验生产站。
 - 旧金山仍有 3 篇交通攻略译文等待来源和事实复核。本轮来源记录为 bart-sfo Official source returned HTTP 403，clipper-contactless Official source returned HTTP 403。相关动态事实已到期。
 - 首次提交交接记录前的自动审查仍看到运行中的 CI 状态，操作在执行前停止。重新读取远端译文提交及两项成功检查后，复查了正式站。
+
+## 2026-12-20 正文发布、补稿和译文
+
+- 发布 Andrew Johnson National Historic Site（`7bb55ad`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50593403622/job/156112042544) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/67b6f2a0-ce99-4a0d-b847-c0759152426c)
+- 发布 Horseshoe Bend National Military Park（`f944139`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50595259461/job/156117772921) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/e9f3e643-58fe-4b33-abbf-fa08e89df0e3)
+- 发布 Guadalupe Mountains National Park（`a809159`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50596505198/job/156121660377) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/85f32ce3-b668-4637-a6b6-ae376689a98b)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `ba37391` 将 Bryce Canyon National Park、Guadalupe Mountains National Park、Horseshoe Bend National Military Park 加入待发队列。核验 7 项 NPS 来源和 3 张授权实景照片。当前 1 篇待发稿的正式地址返回 404，且所有语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50594074206/job/156114102578) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/27be36e4-8adb-47ba-8a34-c2200c526a39)
+- 译文 `83fc813` 上线 33 份，覆盖 Andrew Johnson National Historic Site、Guadalupe Mountains National Park、Horseshoe Bend National Military Park。内容校验覆盖 968 份译文，170 项测试通过。生产和预览分别核验 1192、1193 页。正式站核对 36 个攻略页面、6 个图片地址、12 个语言首页、规范链接和语言互链。站点地图共有 1191 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50597075360/job/156123427360) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ce4186a9-1007-4ee8-abcd-244660ea894c) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-20T07:23:28.215Z` 覆盖 261 项，251 项与基线一致，10 项不可用，0 项证据冲突。
+- 上一轮提交的 GitHub 公开检查接口初次出现 TLS 握手中断，复测同一地址后取得两项成功记录，正式站复验通过。
+- 马蹄湾在本轮候选排序中靠前。核验 NPS 访客资料和游客中心实景照片后入队。Appomattox 已通过隔离入队校验，留作后续候选。 [马蹄湾封面](https://commons.wikimedia.org/wiki/File:Visitors_center,_Horseshoe_Bend_NMP.jpg)
+- 德纳里候选本轮复查了四张照片，均未通过可复用 JPEG 校验。
+- 旧金山仍有 3 篇交通攻略译文等待来源和事实复核。本轮来源记录为 bart-sfo Official source returned HTTP 403，clipper-contactless Official source returned HTTP 403。相关动态事实已到期。
+- Balboa Park 官方概况在全量抓取中短暂连接失败。北京时间 15:44 对同一地址复查，页面与基线一致，证据齐全。
