@@ -1,6 +1,20 @@
 # Cedar Trips 当前交接
 
-整理日期：**2026-12-20，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+整理日期：**2026-12-21，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
+
+### 2026-12-21 定时任务结果
+
+- 发布 Bryce Canyon National Park（`ed881fd`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50725818497/job/156528282913) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/0a53b869-0374-4518-8f6e-5bebc1e07fd0)
+- 发布 Appomattox Court House National Historical Park（`a3f2980`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50727830623/job/156534620498) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/5ecfd2d9-16d7-46cf-8f51-c95bc7f4677f)
+- 发布 North Cascades National Park（`787e835`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50728985867/job/156538258257) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/461f5e22-29b5-4cee-806a-fc67e70126cf)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `c86d0f9` 将 Appomattox Court House National Historical Park、North Cascades National Park、Ice Age National Scenic Trail 加入待发队列。核验 7 项 NPS 来源和 3 张授权实景照片。Ice Age National Scenic Trail仍待发，正式地址返回 404，语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50726603773/job/156530778067) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ff58a689-2b65-4333-abe2-dd70b7b3b3c5)
+- 译文 `3b03678` 上线 33 份。内容校验覆盖 1001 份译文，170 项测试通过。正式站核验 36 个攻略页面、6 个配图地址、12 个语言首页、规范链接和语言互链。站点地图共有 1227 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50729695328/job/156540499974) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/dff47413-9b71-4705-b7d8-f1242baacd03) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-21T04:30:40.080Z` 覆盖 268 项，258 项与基线一致，10 项不可用，0 项证据冲突。
+- 阿波马托克斯原行动指引连续超时，已改用 NPS 官方无障碍指南。Bluestone 候选图未能确认所摄地属于国家风景河范围，按顺位选用冰河世纪国家风景步道。 [NPS 无障碍指南](https://www.nps.gov/apco/planyourvisit/accessibility.htm)
+- 德纳里复查的照片仍未通过景点身份或可复用 JPEG 校验。
+- George Rogers Clark 国家历史公园的官方访客页在全量抓取中超时，北京时间 12:33 和 12:35 复查同一入口均超时，来源继续待核。 [NPS 访客入口](https://www.nps.gov/gero/planyourvisit/index.htm)
+- 旧金山 3 篇交通攻略译文继续等待官方来源和事实复核。BART 和 Clipper 登记来源仍返回 403，相关动态事实已到期。
 
 ### 2026-12-20 定时任务结果
 
