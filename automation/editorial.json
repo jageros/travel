@@ -592,6 +592,12 @@
       "publishedAt": "2026-12-21T04:06:03.886Z",
       "contentSha256": "efec6ec43eb776a92b3531fff2a170103408c25640fc461168b37c28c7a7ca0e",
       "manualApproval": false
+    },
+    {
+      "slug": "appomattox-court-house-national-historical-park",
+      "publishedAt": "2026-12-21T04:22:40.233Z",
+      "contentSha256": "66a4257106ba8bef3a6de97728371195c351a21237555aadf4c609b4a6d3c036",
+      "manualApproval": false
     }
   ]
 }

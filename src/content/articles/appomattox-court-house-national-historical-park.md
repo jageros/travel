@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "appomattox-court-house-national-historical-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-21"
 "checkedAt": "2026-12-21"
+"publishedAt": "2026-12-21"
 ---
 
 ## Why this place is worth visiting
