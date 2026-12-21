@@ -598,6 +598,12 @@
       "publishedAt": "2026-12-21T04:22:40.233Z",
       "contentSha256": "66a4257106ba8bef3a6de97728371195c351a21237555aadf4c609b4a6d3c036",
       "manualApproval": false
+    },
+    {
+      "slug": "north-cascades-national-park",
+      "publishedAt": "2026-12-21T04:32:20.825Z",
+      "contentSha256": "7e9a45cefba6909504a74040abbf30682b9c9437f50130407a839d4796c79028",
+      "manualApproval": false
     }
   ]
 }
