@@ -2885,6 +2885,96 @@
         "Bryce Canyon National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "appomattox-court-house-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first-time visitor connect the visitor center, McLean House, and Clover Hill Tavern on a village walk at Appomattox Court House?",
+      "brief": "Explain why the reconstructed courthouse and McLean House are separate stops. Plan a first visit around the village and the history of the surrender and paroles. Include official guidance for mobility, building access, and programs without fixed times.",
+      "sources": [
+        "appomattox-court-house-national-historical-park-overview",
+        "appomattox-court-house-national-historical-park-visit"
+      ],
+      "facts": [
+        "appomattox-court-house-national-historical-park-overview-fact-1",
+        "appomattox-court-house-national-historical-park-overview-fact-2",
+        "appomattox-court-house-national-historical-park-visit-fact-1",
+        "appomattox-court-house-national-historical-park-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Virginia",
+      "location": "Appomattox",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "appomattox-court-house-national-historical-park"
+      },
+      "queryAliases": [
+        "Appomattox Court House National Historical Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "north-cascades-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should I plan a North Cascades Highway viewpoint visit or a separate Cascade Pass hike on a first trip to the North Cascades?",
+      "brief": "Contrast one confirmed-access North Cascades Highway viewpoint with a separate Cascade Pass day hike. Distinguish the park complex from the national park, and have readers check the highway, Cascade River Road, and the trail independently.",
+      "sources": [
+        "north-cascades-national-park-overview",
+        "north-cascades-national-park-visit",
+        "north-cascades-national-park-highlights"
+      ],
+      "facts": [
+        "north-cascades-national-park-overview-fact-1",
+        "north-cascades-national-park-visit-fact-1",
+        "north-cascades-national-park-highlights-fact-1",
+        "north-cascades-national-park-highlights-fact-2"
+      ],
+      "related": [],
+      "region": "Washington",
+      "location": "Marblemount",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "north-cascades-national-park"
+      },
+      "queryAliases": [
+        "North Cascades National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "ice-age-national-scenic-trail",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time Wisconsin visitor choose a short Ice Age Trail segment near Potawatomi State Park or Cross Plains and confirm its trailhead?",
+      "brief": "Help first-time visitors choose one short section of the Wisconsin trail. Compare the eastern terminus at Potawatomi State Park with the Glacial Passage Area near Cross Plains. Explain local route maps and trail markings, and direct readers to official segment alerts and safety advice.",
+      "sources": [
+        "ice-age-national-scenic-trail-overview",
+        "ice-age-national-scenic-trail-visit"
+      ],
+      "facts": [
+        "ice-age-national-scenic-trail-overview-fact-1",
+        "ice-age-national-scenic-trail-visit-fact-1",
+        "ice-age-national-scenic-trail-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Wisconsin",
+      "location": "Madison",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "ice-age-national-scenic-trail"
+      },
+      "queryAliases": [
+        "Ice Age National Scenic Trail"
+      ],
+      "priority": 0
     }
   ]
 }
