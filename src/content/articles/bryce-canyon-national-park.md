@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "bryce-canyon-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-20"
 "checkedAt": "2026-12-20"
+"publishedAt": "2026-12-21"
 ---
 
 ## Why this place is worth visiting
