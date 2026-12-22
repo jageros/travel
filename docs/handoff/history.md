@@ -423,3 +423,19 @@
 - 德纳里复查的照片仍未通过景点身份或可复用 JPEG 校验。
 - George Rogers Clark 国家历史公园的官方访客页在全量抓取中超时，北京时间 12:33 和 12:35 复查同一入口均超时，来源继续待核。 [NPS 访客入口](https://www.nps.gov/gero/planyourvisit/index.htm)
 - 旧金山 3 篇交通攻略译文继续等待官方来源和事实复核。BART 和 Clipper 登记来源仍返回 403，相关动态事实已到期。
+
+## 2026-12-22 正文发布、补稿和译文
+
+- 发布 Ice Age National Scenic Trail（`4f145f4`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50944418574/job/157268232170) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/528101fe-a9ab-4403-ba11-7d60d37b8f54)
+- 发布 Grand Teton National Park（`8b60822`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50946996340/job/157276813045) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ef75b0c1-ca7e-418d-8168-a3bf3bf8f428)
+- 发布 Little River Canyon National Preserve: Waterfalls and rim overlooks（`f2851a8`）。逐篇核验正式页、配图、规范链接、首页和站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50948442608/job/157281609090) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/833e4486-6f51-405f-948c-1e51ddb57a85)
+- 英文发布使用北京时间当天 3 个名额。
+- 补稿 `f382dda` 将 Grand Teton National Park、Little River Canyon National Preserve: Waterfalls and rim overlooks、Petrified Forest National Park 加入待发队列。核验 8 项 NPS 来源和 3 张授权实景照片。Petrified Forest National Park 仍待发，正式地址返回 404，语言版本均未进入站点地图。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50945410380/job/157271507797) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ced1e742-de2f-4997-8c40-a75713d4e11e)
+- 译文 `b3e2810` 上线 33 份。内容校验覆盖 1034 份译文，170 项测试通过。正式站核验 36 个攻略页面、6 个配图地址、12 个语言首页、规范链接和语言互链。站点地图共有 1263 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50949195546/job/157284090805) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/1e685974-515c-4e97-9d25-af37c33146c9) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- 全量来源报告 `2026-12-22T01:54:55.796Z` 覆盖 276 项，270 项与基线一致，6 项不可用，0 项证据冲突。
+- 德纳里候选的 实景候选未通过 Commons 可复用 JPEG 元数据门禁。Bluestone 的 Pipestem 实景标为美国本地版 CC BY-SA 3.0，未通过现有许可登记和景点身份匹配。同景点 Commons 分类的 39 个条目也没有满足既定许可和尺寸的照片。 [德纳里候选](https://commons.wikimedia.org/wiki/File:Wonder_Lake_(5302649060).jpg) · [Bluestone 候选](https://commons.wikimedia.org/wiki/File:Bluestone_River_Pipestem.jpg)
+- 修复乔治·罗杰斯·克拉克国家历史公园的入馆引用（`2ba1d99`）。原 NPS 访客入口返回 200，但两次直连均缺少登记证据。重新核实游客中心页和纪念堂页，将英文正文及 11 种译文指向仍明确给出入馆核对要求的官方游客中心页。12 个生产语言页面和 sitemap 已核对。首发账本原样保留，正文指纹由 `afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b` 更新为 `a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750`。 [GitHub CI](https://github.com/jageros/travel/actions/runs/50950260945/job/157287610129) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/c5ece7a8-3807-453f-9b25-68d3f27c4437) · [NPS 游客中心](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm)
+- 纪念堂修复的正式站验收两次遇到客户端 HTTP/2 framing 错误。GitHub 和 Cloudflare 检查均成功，使用同一正式 URL 复测后，12 个正文页、新引用、配图、首页和 sitemap 检查通过。
+- Adams 国家历史公园官方活动页在全量抓取中超时，随后从同一官方地址复抓成功，两项登记证据均匹配。 [NPS 活动页](https://www.nps.gov/adam/planyourvisit/things2do.htm)
+- 3 项 Clipper 官方来源已恢复，并与现有基线匹配。
+- 旧金山 3 篇交通攻略译文仍受 BART 官方来源和过期事实阻塞。稿件依赖的受阻来源为 `bart-sfo`。
