@@ -109,7 +109,7 @@
     "errors": [
       "bart-sfo: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "source-monitor",
@@ -117,7 +117,7 @@
     "errors": [
       "bart-advisories: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "source-monitor",
@@ -125,7 +125,7 @@
     "errors": [
       "bart-paying-fare: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "source-monitor",
@@ -133,7 +133,7 @@
     "errors": [
       "bart-tap-and-ride: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "source-monitor",
@@ -141,7 +141,7 @@
     "errors": [
       "bart-schedules: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "source-monitor",
@@ -149,7 +149,7 @@
     "errors": [
       "bart-official-app: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
+    "detectedAt": "2026-12-22T01:22:34.455Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -188,7 +188,7 @@
       "Fact requires current verification: sausalito-bus-return-manual",
       "Fact requires current verification: sausalito-ferry-daytype-manual"
     ],
-    "detectedAt": "2026-12-21T04:30:39.848Z"
+    "detectedAt": "2026-12-22T01:22:34.267Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -274,30 +274,6 @@
     "detectedAt": "2026-11-26T01:25:47.721Z"
   },
   {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "clipper-contactless: unavailable (Official source returned HTTP 403)"
-    ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "clipper-youth-senior: unavailable (Official source returned HTTP 403)"
-    ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "clipper-ways-to-pay: unavailable (Official source returned HTTP 403)"
-    ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
-  },
-  {
     "slug": "sf-transit-with-children-fare-planning",
     "stage": "draft-preflight",
     "errors": [
@@ -340,22 +316,6 @@
       "bart-advisories: unavailable (The operation was aborted due to timeout)"
     ],
     "detectedAt": "2026-12-05T01:26:01.707Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "clipper-contactless: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-09T01:31:40.374Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "clipper-ways-to-pay: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-08T01:22:34.894Z"
   },
   {
     "slug": "sausalito-without-car-return-ferry-or-bus",
@@ -443,7 +403,7 @@
       "Fact requires current verification: bart-planner-planned-delays",
       "Fact requires current verification: bart-app-last-train-lookup"
     ],
-    "detectedAt": "2026-12-21T04:30:39.848Z"
+    "detectedAt": "2026-12-22T01:22:34.267Z"
   },
   {
     "slug": "sf-contactless-transit-payment-declined",
@@ -475,7 +435,7 @@
       "Fact requires current verification: bart-elevator-alternative-lookup",
       "Fact requires current verification: bart-planner-planned-delays"
     ],
-    "detectedAt": "2026-12-21T04:30:39.848Z"
+    "detectedAt": "2026-12-22T01:22:34.267Z"
   },
   {
     "slug": "source-monitor",
@@ -492,5 +452,44 @@
       "george-rogers-clark-national-historical-park-visit: unavailable (Official source returned HTTP 500)"
     ],
     "detectedAt": "2026-12-21T04:29:19.979Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "source-check",
+    "errors": [
+      "george-rogers-clark-national-historical-park-visit: changed"
+    ],
+    "detectedAt": "2026-12-22T01:22:34.455Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "fact-evidence",
+    "errors": [
+      "george-rogers-clark-national-historical-park-visit-fact-1: registered evidence was not found in the current source"
+    ],
+    "detectedAt": "2026-12-22T01:22:34.455Z"
+  },
+  {
+    "slug": "sf-transit-with-children-fare-planning",
+    "stage": "draft-preflight",
+    "errors": [
+      "Official source needs review: bart-paying-fare",
+      "Source verification is stale: bart-paying-fare",
+      "Fact requires current verification: bart-youth-fare-eligibility"
+    ],
+    "detectedAt": "2026-12-22T01:22:34.267Z"
+  },
+  {
+    "slug": "sf-contactless-transit-payment-declined",
+    "stage": "draft-preflight",
+    "errors": [
+      "Official source needs review: bart-tap-and-ride",
+      "Source verification is stale: bart-tap-and-ride",
+      "Official source needs review: bart-paying-fare",
+      "Source verification is stale: bart-paying-fare",
+      "Fact requires current verification: bart-contactless-agent-help",
+      "Fact requires current verification: bart-clipper-payment-alternative"
+    ],
+    "detectedAt": "2026-12-22T01:22:34.267Z"
   }
 ]

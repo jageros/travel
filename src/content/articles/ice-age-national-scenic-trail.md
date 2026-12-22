@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "ice-age-national-scenic-trail"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-21"
 "checkedAt": "2026-12-21"
+"publishedAt": "2026-12-22"
 ---
 
 ## Why this place is worth visiting
