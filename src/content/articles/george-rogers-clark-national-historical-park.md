@@ -33,7 +33,7 @@ George Rogers Clark National Historical Park in Vincennes tells a Revolutionary 
 
 ## What to see
 
-Start with the [visitor center and memorial guide](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Choose the park film if you want the sequence of events before heading outside, or look through the museum at your own pace. The [official visitor planner](https://www.nps.gov/gero/planyourvisit/index.htm) explains how to ask rangers about entering the memorial. Check with them early if the interior is the main reason for your stop.
+Start with the [visitor center and memorial guide](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Choose the park film if you want the sequence of events before heading outside, or look through the museum at your own pace. The [official visitor center page](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm) explains how to ask rangers about entering the memorial. Check with them early if the interior is the main reason for your stop.
 
 Allow time to see the outside of the memorial as well. Walk the grounds to get a view of the full building, then look more closely at the columns and the stonework. If you can enter, spend a few minutes comparing the scale of the interior with how the structure looks from outside. Throughout the visit, keep the 1779 capture of Fort Sackville in mind as the event the site interprets. The memorial is part of the later history of how the event was remembered.
 

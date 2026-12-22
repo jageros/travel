@@ -3,10 +3,10 @@
 "description": "Commencez au centre d’accueil de Vincennes et gardez du temps pour le mémorial à colonnes, ses abords ou l’histoire du fort Sackville."
 "locale": "fr"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## Pourquoi le site mérite une visite
@@ -15,7 +15,7 @@
 
 ## Que voir
 
-Commencez par le [guide du centre d’accueil et du mémorial](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Choisissez le film du parc pour connaître le déroulement des événements avant de sortir, ou découvrez le musée à votre rythme. Le [guide officiel de préparation de la visite](https://www.nps.gov/gero/planyourvisit/index.htm) explique comment demander aux gardes du parc des renseignements sur l’entrée dans le mémorial. Renseignez-vous dès le début si l’intérieur est la raison principale de votre halte.
+Commencez par le [guide du centre d’accueil et du mémorial](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Choisissez le film du parc pour connaître le déroulement des événements avant de sortir, ou découvrez le musée à votre rythme. Le [page officielle du centre d’accueil](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm) explique comment demander aux gardes du parc des renseignements sur l’entrée dans le mémorial. Renseignez-vous dès le début si l’intérieur est la raison principale de votre halte.
 
 Gardez aussi du temps pour observer le mémorial de l’extérieur. Promenez-vous autour du monument pour voir l’ensemble du bâtiment, puis observez de plus près les colonnes et la maçonnerie de pierre. Si vous pouvez entrer, comparez pendant quelques minutes les dimensions de l’intérieur à l’impression donnée par l’extérieur. Tout au long de la visite, gardez à l’esprit que la prise du fort Sackville en 1779 est l’événement expliqué sur le site. Le mémorial témoigne d’une époque ultérieure, celle où l’on a choisi comment en garder le souvenir.
 

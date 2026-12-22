@@ -109,7 +109,7 @@
     "errors": [
       "bart-sfo: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.043Z"
   },
   {
     "slug": "source-monitor",
@@ -117,7 +117,7 @@
     "errors": [
       "bart-advisories: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.044Z"
   },
   {
     "slug": "source-monitor",
@@ -125,7 +125,7 @@
     "errors": [
       "bart-paying-fare: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.044Z"
   },
   {
     "slug": "source-monitor",
@@ -133,7 +133,7 @@
     "errors": [
       "bart-tap-and-ride: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.045Z"
   },
   {
     "slug": "source-monitor",
@@ -141,7 +141,7 @@
     "errors": [
       "bart-schedules: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.046Z"
   },
   {
     "slug": "source-monitor",
@@ -149,7 +149,7 @@
     "errors": [
       "bart-official-app: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
+    "detectedAt": "2026-12-22T01:56:07.046Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -438,38 +438,6 @@
     "detectedAt": "2026-12-22T01:48:01.188Z"
   },
   {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "george-rogers-clark-national-historical-park-visit: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-21T04:30:40.080Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "george-rogers-clark-national-historical-park-visit: unavailable (Official source returned HTTP 500)"
-    ],
-    "detectedAt": "2026-12-21T04:29:19.979Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "george-rogers-clark-national-historical-park-visit: changed"
-    ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "fact-evidence",
-    "errors": [
-      "george-rogers-clark-national-historical-park-visit-fact-1: registered evidence was not found in the current source"
-    ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
-  },
-  {
     "slug": "sf-transit-with-children-fare-planning",
     "stage": "draft-preflight",
     "errors": [
@@ -508,13 +476,5 @@
       "Fact requires current verification: bart-app-last-train-lookup"
     ],
     "detectedAt": "2026-12-22T01:38:07.919Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "adams-national-historical-park-highlights: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-22T01:48:01.381Z"
   }
 ]

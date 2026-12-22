@@ -3,10 +3,10 @@
 "description": "从文森斯的游客中心开始，为柱廊纪念堂、周边户外区域或萨克维尔堡的历史留出时间。"
 "locale": "zh-Hans"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## 为什么值得去
@@ -15,7 +15,7 @@
 
 ## 看什么
 
-先阅读[游客中心与纪念堂指南](https://www.nps.gov/gero/planyourvisit/placestogo.htm)。如果想在去户外之前弄清事件的先后经过，可以看公园影片，也可以按自己的节奏参观博物馆。[官方游览规划页](https://www.nps.gov/gero/planyourvisit/index.htm)说明了如何向公园管理员询问进入纪念堂的事宜。如果主要是为了参观室内，建议一开始就询问。
+先阅读[游客中心与纪念堂指南](https://www.nps.gov/gero/planyourvisit/placestogo.htm)。如果想在去户外之前弄清事件的先后经过，可以看公园影片，也可以按自己的节奏参观博物馆。[官方游客中心页面](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm)说明了如何向公园管理员询问进入纪念堂的事宜。如果主要是为了参观室内，建议一开始就询问。
 
 也留些时间看纪念堂外观。在周围走一走，先看整座建筑，再走近观察柱子和石作细节。如果能进入，花几分钟比较内部空间的尺度与建筑从外面看起来的样子。游览时可以一直记着，这里解说的核心事件是1779年攻占萨克维尔堡。纪念堂本身则属于人们后来如何纪念这一事件的历史。
 

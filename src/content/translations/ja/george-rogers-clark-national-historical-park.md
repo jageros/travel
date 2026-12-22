@@ -3,10 +3,10 @@
 "description": "ヴィンセンズのビジターセンターから始め、列柱のある記念館や周辺の敷地、サックヴィル砦の歴史に時間を取りましょう。"
 "locale": "ja"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## 訪れる価値がある理由
@@ -15,7 +15,7 @@
 
 ## 見どころ
 
-まず[ビジターセンターと記念館の案内](https://www.nps.gov/gero/planyourvisit/placestogo.htm)を確認しましょう。外に出る前に出来事の流れを知りたいなら、公園の映像を見ましょう。博物館を自分のペースで見て回ることもできます。[公式の訪問案内](https://www.nps.gov/gero/planyourvisit/index.htm)には、記念館に入る方法をレンジャーに尋ねる手順が紹介されています。館内が訪問の主な目的なら、早めにレンジャーに確認してください。
+まず[ビジターセンターと記念館の案内](https://www.nps.gov/gero/planyourvisit/placestogo.htm)を確認しましょう。外に出る前に出来事の流れを知りたいなら、公園の映像を見ましょう。博物館を自分のペースで見て回ることもできます。[ビジターセンターの公式ページ](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm)には、記念館に入る方法をレンジャーに尋ねる手順が紹介されています。館内が訪問の主な目的なら、早めにレンジャーに確認してください。
 
 記念館の外観を見る時間も取りましょう。敷地を歩いて建物全体を望み、続いて柱や石造りの細部を間近で見てください。入館できる場合は、外から見た印象と内部の広さや高さを比べる時間を取りましょう。見学中は、この場所が伝えるのは1779年のサックヴィル砦の攻略だと意識してみてください。記念館は、その出来事が後にどのように記憶されたかを示すものです。
 

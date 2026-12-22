@@ -3,10 +3,10 @@
 "description": "Comece pelo centro de visitantes em Vincennes e reserve tempo para o memorial com colunas, seus arredores ou a história de Fort Sackville."
 "locale": "pt-BR"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## Por que vale a pena visitar
@@ -15,7 +15,7 @@ O Parque Histórico Nacional George Rogers Clark, em Vincennes, conta um episód
 
 ## O que ver
 
-Comece pelo [guia do centro de visitantes e do memorial](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Escolha o filme do parque se quiser conhecer a sequência dos acontecimentos antes de sair para a área externa, ou percorra o museu no seu ritmo. O [guia oficial para planejar a visita](https://www.nps.gov/gero/planyourvisit/index.htm) explica como perguntar aos guarda-parques sobre a entrada no memorial. Fale com eles logo no início se ver o interior for o principal motivo da parada.
+Comece pelo [guia do centro de visitantes e do memorial](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Escolha o filme do parque se quiser conhecer a sequência dos acontecimentos antes de sair para a área externa, ou percorra o museu no seu ritmo. O [página oficial do centro de visitantes](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm) explica como perguntar aos guarda-parques sobre a entrada no memorial. Fale com eles logo no início se ver o interior for o principal motivo da parada.
 
 Reserve tempo também para ver o memorial por fora. Caminhe pela área externa para enxergar o edifício inteiro e depois observe as colunas e o trabalho em pedra de perto. Se puder entrar, passe alguns minutos comparando as dimensões do interior com a aparência da construção por fora. Durante a visita, lembre-se de que o acontecimento apresentado no local é a tomada de Fort Sackville em 1779. O memorial faz parte da história posterior de como se preservou a memória desse acontecimento.
 

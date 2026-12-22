@@ -1095,7 +1095,7 @@
       "title": "Acadia National Park visitor information",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-22",
-      "contentHash": "6427ecffa0ae7fbc76d5d7ef8a255a0ece19cfbd700c42b52cdc690c914e067e",
+      "contentHash": "f6c873f42cf0130a0951048746fa93b537ecd7204235897da9de8a1655364f0f",
       "facts": [
         {
           "id": "acadia-national-park-visit-fact-1",
@@ -1378,7 +1378,7 @@
       "title": "Lincoln Home National Historic Site overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-22",
-      "contentHash": "e88062f88f923f1b1fc8810bfdba75aefa3e63f1e17a462498260449ad7f58ff",
+      "contentHash": "513d3dc8c6420068f276dc158e8e355c01b7ddcb765a4e0297164ed43a0e9241",
       "facts": [
         {
           "id": "lincoln-home-national-historic-site-overview-fact-1",
@@ -1520,7 +1520,7 @@
       "title": "City Of Rocks National Reserve overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-22",
-      "contentHash": "570073ae61f5ba9907890be9c474a3f6a12c5a7936129cace229d9d2e7c4318c",
+      "contentHash": "01233b36fe59941149d428dd41b8a0e055b5f94f70ab618d9c871df72aa6e023",
       "facts": [
         {
           "id": "city-of-rocks-national-reserve-overview-fact-1",
@@ -3622,17 +3622,17 @@
     },
     {
       "id": "george-rogers-clark-national-historical-park-visit",
-      "url": "https://www.nps.gov/gero/planyourvisit/index.htm",
-      "title": "George Rogers Clark National Historical Park visitor information",
+      "url": "https://www.nps.gov/gero/planyourvisit/visitorcenters.htm",
+      "title": "George Rogers Clark National Historical Park visitor center",
       "publisher": "National Park Service",
-      "checkedAt": "2026-12-21",
-      "contentHash": "e481a5ed5c7a21cf2e6db770f23a508bf12a9a35a3fc803ea97c24d6204e0fbf",
+      "checkedAt": "2026-12-22",
+      "contentHash": "f26f0313e63c930230ebdc33e377aabdf297def8acbd69a146dbdbc040506b6a",
       "facts": [
         {
           "id": "george-rogers-clark-national-historical-park-visit-fact-1",
-          "statement": "The visitor planner directs visitors to check with rangers regarding memorial entry.",
-          "evidence": "To go inside the memorial building, please check with rangers at the Visitor Center first",
-          "checkedAt": "2026-12-21",
+          "statement": "The park asks visitors to check in with a ranger at the visitor center before going to the Clark Memorial.",
+          "evidence": "Before going to the Clark Memorial, check-in with a ranger at the visitor center.",
+          "checkedAt": "2026-12-22",
           "dynamic": false
         }
       ]

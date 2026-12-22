@@ -3,10 +3,10 @@
 "description": "Inizia dal centro visitatori di Vincennes e riserva del tempo al memoriale con le colonne, agli spazi all’aperto o alla storia di Fort Sackville."
 "locale": "it"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## Perché vale la pena visitarlo
@@ -15,7 +15,7 @@ Il Parco storico nazionale George Rogers Clark, a Vincennes, racconta un episodi
 
 ## Che cosa vedere
 
-Inizia dalla [guida al centro visitatori e al memoriale](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Scegli il film del parco se vuoi conoscere la successione degli eventi prima di uscire, oppure visita il museo con i tuoi tempi. La [guida ufficiale per organizzare la visita](https://www.nps.gov/gero/planyourvisit/index.htm) spiega come chiedere ai ranger informazioni sull’ingresso al memoriale. Chiedi all’inizio della visita se il motivo principale della tappa è vederne l’interno.
+Inizia dalla [guida al centro visitatori e al memoriale](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Scegli il film del parco se vuoi conoscere la successione degli eventi prima di uscire, oppure visita il museo con i tuoi tempi. La [pagina ufficiale del centro visitatori](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm) spiega come chiedere ai ranger informazioni sull’ingresso al memoriale. Chiedi all’inizio della visita se il motivo principale della tappa è vederne l’interno.
 
 Lascia del tempo anche per vedere il memoriale da fuori. Cammina negli spazi intorno al monumento per vedere l’edificio intero, poi osserva più da vicino le colonne e la lavorazione della pietra. Se puoi entrare, dedica qualche minuto a confrontare le dimensioni dell’interno con l’aspetto della struttura vista da fuori. Durante la visita, tieni presente che l’evento raccontato sul posto è la presa di Fort Sackville nel 1779. Il memoriale fa parte della storia successiva di come si è tramandato il ricordo di quell’evento.
 

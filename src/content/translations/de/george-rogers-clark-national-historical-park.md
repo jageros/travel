@@ -3,10 +3,10 @@
 "description": "Beginnen Sie im Besucherzentrum in Vincennes und nehmen Sie sich Zeit für das Denkmal mit seinen Säulen, das Außengelände oder die Geschichte von Fort Sackville."
 "locale": "de"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## Warum sich ein Besuch lohnt
@@ -15,7 +15,7 @@ Der George Rogers Clark National Historical Park in Vincennes erzählt eine Gesc
 
 ## Was es zu sehen gibt
 
-Beginnen Sie mit dem [Führer zum Besucherzentrum und zum Denkmal](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Sehen Sie sich den Parkfilm an, wenn Sie vor dem Gang nach draußen etwas über den Ablauf der Ereignisse erfahren möchten, oder erkunden Sie das Museum in Ihrem eigenen Tempo. Die [offizielle Besuchsplanung](https://www.nps.gov/gero/planyourvisit/index.htm) erklärt, wie Sie sich bei den Parkrangern nach dem Zutritt zum Denkmal erkundigen können. Fragen Sie frühzeitig nach, wenn der Innenraum der wichtigste Grund für Ihren Besuch ist.
+Beginnen Sie mit dem [Führer zum Besucherzentrum und zum Denkmal](https://www.nps.gov/gero/planyourvisit/placestogo.htm). Sehen Sie sich den Parkfilm an, wenn Sie vor dem Gang nach draußen etwas über den Ablauf der Ereignisse erfahren möchten, oder erkunden Sie das Museum in Ihrem eigenen Tempo. Die [offizielle Seite des Besucherzentrums](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm) erklärt, wie Sie sich bei den Parkrangern nach dem Zutritt zum Denkmal erkundigen können. Fragen Sie frühzeitig nach, wenn der Innenraum der wichtigste Grund für Ihren Besuch ist.
 
 Nehmen Sie sich auch Zeit für das Denkmal von außen. Gehen Sie über das Gelände, um das ganze Gebäude zu sehen, und schauen Sie sich dann die Säulen und die Steinarbeiten genauer an. Wenn Sie hineingehen können, vergleichen Sie kurz die Dimensionen des Innenraums mit der Wirkung des Bauwerks von außen. Behalten Sie bei Ihrem Besuch die Einnahme von Fort Sackville im Jahr 1779 im Blick. Sie ist das Ereignis, das der Park vermittelt. Das Denkmal gehört zur späteren Geschichte der Erinnerung daran.
 

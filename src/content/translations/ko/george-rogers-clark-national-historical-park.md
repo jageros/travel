@@ -3,10 +3,10 @@
 "description": "빈센스의 방문자 센터에서 시작해 기둥이 늘어선 기념관과 야외 공간, 새크빌 요새 이야기 가운데 관심 있는 곳에 시간을 내 보세요."
 "locale": "ko"
 "sourceSlug": "george-rogers-clark-national-historical-park"
-"sourceDigest": "afd54183a4c315a7bcf19559eddb1bb116ebc183a7871f5fa0908f941b571c1b"
+"sourceDigest": "a1c06639d6863e92922942636584746e9eee30d1607e004d315beb1831cc4750"
 "supplementalDigest": "f66eceb9dac49ebb534376c7285db8ae880e1c5da5bb2b1c40a5a17d36b0b899"
 "status": "published"
-"updatedAt": "2026-12-12"
+"updatedAt": "2026-12-22"
 ---
 
 ## 방문할 만한 이유
@@ -15,7 +15,7 @@
 
 ## 무엇을 볼까
 
-먼저 [방문자 센터와 기념관 안내](https://www.nps.gov/gero/planyourvisit/placestogo.htm)를 살펴보세요. 밖에 나가기 전에 사건의 흐름을 알고 싶다면 공원 영상부터 보거나, 자신의 속도에 맞춰 박물관을 둘러보세요. [공식 방문 계획 안내](https://www.nps.gov/gero/planyourvisit/index.htm)는 공원 관리원에게 기념관 입장 방법을 묻는 절차를 알려 줍니다. 내부 관람이 주된 목적이라면 초반에 문의하세요.
+먼저 [방문자 센터와 기념관 안내](https://www.nps.gov/gero/planyourvisit/placestogo.htm)를 살펴보세요. 밖에 나가기 전에 사건의 흐름을 알고 싶다면 공원 영상부터 보거나, 자신의 속도에 맞춰 박물관을 둘러보세요. [방문자 센터 공식 페이지](https://www.nps.gov/gero/planyourvisit/visitorcenters.htm)는 공원 관리원에게 기념관 입장 방법을 묻는 절차를 알려 줍니다. 내부 관람이 주된 목적이라면 초반에 문의하세요.
 
 기념관의 외관을 볼 시간도 마련하세요. 주변을 걸어 건물 전체를 바라본 다음 기둥과 석조 세부를 가까이에서 살펴보세요. 안에 들어갈 수 있다면 외부에서 보이는 인상과 내부 공간의 규모를 잠시 비교해 보세요. 관람하는 동안 이곳에서 소개하는 사건이 1779년의 새크빌 요새 점령이라는 점을 기억해 두세요. 기념관은 후대가 그 사건을 어떻게 기억했는지 보여 주는 역사의 일부입니다.
 
