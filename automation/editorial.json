@@ -610,6 +610,12 @@
       "publishedAt": "2026-12-22T01:23:34.641Z",
       "contentSha256": "4281c9cad5f1133ad7ef4a65159f0c19f854e3d4f7141bbe7b7ef3cf1c134ef4",
       "manualApproval": false
+    },
+    {
+      "slug": "grand-teton-national-park",
+      "publishedAt": "2026-12-22T01:40:05.394Z",
+      "contentSha256": "302b5961b27998f20ce23f7fcf4df011b7bf706f02375f3dc5feaf5c07f315c2",
+      "manualApproval": false
     }
   ]
 }
