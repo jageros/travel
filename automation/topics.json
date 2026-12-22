@@ -2975,6 +2975,94 @@
         "Ice Age National Scenic Trail"
       ],
       "priority": 0
+    },
+    {
+      "slug": "grand-teton-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Which first stop in Grand Teton National Park suits a lakeshore walk at Jenny Lake or a view of the range from the Snake River at Schwabacher Landing?",
+      "brief": "Help a first-time visitor choose a short Jenny Lake outing or a river-view stop at Schwabacher Landing. Describe Discovery Trail and the reflection setting, offer Oxbow Bend as a separate roadside option, and direct readers to official road and bear safety details. Avoid fixed schedules or access assurances.",
+      "sources": [
+        "grand-teton-national-park-overview",
+        "grand-teton-national-park-visit"
+      ],
+      "facts": [
+        "grand-teton-national-park-overview-fact-1",
+        "grand-teton-national-park-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Wyoming",
+      "location": "Moose",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "grand-teton-national-park"
+      },
+      "queryAliases": [
+        "Grand Teton National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "little-river-canyon-national-preserve",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Plan a visit to Little River Canyon National Preserve around Little River Falls and the rim overlooks",
+      "brief": "Help first-time visitors pair the signed Little River Falls viewpoint with one or two canyon rim overlooks in northeast Alabama. Explain the distinction between the waterfall stop, the scenic road, and a hike into the canyon, and direct visitors to official conditions and safety resources.",
+      "sources": [
+        "little-river-canyon-national-preserve-overview",
+        "little-river-canyon-national-preserve-visit",
+        "little-river-canyon-national-preserve-highlights"
+      ],
+      "facts": [
+        "little-river-canyon-national-preserve-overview-fact-1",
+        "little-river-canyon-national-preserve-visit-fact-1",
+        "little-river-canyon-national-preserve-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Alabama",
+      "location": "Fort Payne",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "little-river-canyon-national-preserve"
+      },
+      "queryAliases": [
+        "Little River Canyon National Preserve"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "petrified-forest-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should first-time visitors choose a petrified wood stop and a contrasting Painted Desert viewpoint, given trail grades and the park drive?",
+      "brief": "Help first-time visitors choose between Giant Logs and Crystal Forest for petrified wood, with a contrasting Painted Desert overlook. Direct readers to official access, trail, weather and closing information without freezing hours, road status or schedules in the article.",
+      "sources": [
+        "petrified-forest-national-park-overview",
+        "petrified-forest-national-park-visit",
+        "petrified-forest-national-park-highlights"
+      ],
+      "facts": [
+        "petrified-forest-national-park-overview-fact-1",
+        "petrified-forest-national-park-visit-fact-1",
+        "petrified-forest-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Arizona",
+      "location": "Petrified Forest National Park",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "petrified-forest-national-park"
+      },
+      "queryAliases": [
+        "Petrified Forest National Park"
+      ],
+      "priority": 0
     }
   ]
 }

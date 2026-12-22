@@ -5060,6 +5060,142 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "grand-teton-national-park-overview",
+      "url": "https://www.nps.gov/grte/index.htm",
+      "title": "Grand Teton National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "5ce59776dd7d2916c5a60dea4c1ffe671f778d3c142abc453e693606b50c0560",
+      "facts": [
+        {
+          "id": "grand-teton-national-park-overview-fact-1",
+          "statement": "NPS provides updates on Grand Teton road status and seasonal road closures.",
+          "evidence": "Check the status and seasonal closing dates of park roads.",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "grand-teton-national-park-visit",
+      "url": "https://www.nps.gov/grte/planyourvisit/index.htm",
+      "title": "Grand Teton National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "c03872e6ccc21ee65f59d020646c6f1dbd7d3c8030ac719c7cf2a383758ab0e9",
+      "facts": [
+        {
+          "id": "grand-teton-national-park-visit-fact-1",
+          "statement": "The Grand Teton visitor planner links to guidance for traveling in bear country.",
+          "evidence": "Bear and Wildlife Safety Learn how to stay safe in bear country.",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "little-river-canyon-national-preserve-overview",
+      "url": "https://www.nps.gov/liri/index.htm",
+      "title": "Little River Canyon National Preserve overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "1b51c4d2c2fb7e5ef4aa4e53bc22ea79082730218b59cda230696eda74760c90",
+      "facts": [
+        {
+          "id": "little-river-canyon-national-preserve-overview-fact-1",
+          "statement": "Little River Canyon National Preserve features waterfalls, overlooks, wooded trails, and picnic areas.",
+          "evidence": "Beautiful waterfalls, breath-taking overlooks, wooded trails, and peaceful picnic areas",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "little-river-canyon-national-preserve-visit",
+      "url": "https://www.nps.gov/liri/planyourvisit/index.htm",
+      "title": "Little River Canyon National Preserve visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "e743954578242ae144b73e0069a610291b95b4fc7aea6b37641ef3f3c385a99d",
+      "facts": [
+        {
+          "id": "little-river-canyon-national-preserve-visit-fact-1",
+          "statement": "Visitors can stop at the overlooks on the scenic drive along County Road 176.",
+          "evidence": "visiting overlooks on the scenic drive (County Rd. 176)",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "little-river-canyon-national-preserve-highlights",
+      "url": "https://www.nps.gov/liri/planyourvisit/placestogo.htm",
+      "title": "Little River Canyon National Preserve highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "e68713aab79f69c482718352a85979ca11d7db6779c9d053fa93df37a7642e9a",
+      "facts": [
+        {
+          "id": "little-river-canyon-national-preserve-highlights-fact-1",
+          "statement": "The parkway gives visitors a view of Little River Canyon from the west rim.",
+          "evidence": "the Little River Canyon Rim Parkway grants visitors the opportunity to take in the beauty of the canyon from the west rim",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "petrified-forest-national-park-overview",
+      "url": "https://www.nps.gov/pefo/index.htm",
+      "title": "Petrified Forest National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "1bfc6ce60c400fdfc25910a2c26fcab56edff951efefdd7e54168f920dc99eb8",
+      "facts": [
+        {
+          "id": "petrified-forest-national-park-overview-fact-1",
+          "statement": "The National Park Service offers Petrified Forest itineraries for visits of different lengths.",
+          "evidence": "Check out our sample itineraries for trips of all lengths.",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "petrified-forest-national-park-visit",
+      "url": "https://www.nps.gov/pefo/planyourvisit/index.htm",
+      "title": "Petrified Forest National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "33b4b0bf3fbd1815d27d60b4988692b0553fcad05d735c8edfb0998fbbf2f4f6",
+      "facts": [
+        {
+          "id": "petrified-forest-national-park-visit-fact-1",
+          "statement": "The park’s visitor guidance describes maintained trails as an option for exploring Petrified Forest.",
+          "evidence": "walking one of the short maintained trails",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "petrified-forest-national-park-highlights",
+      "url": "https://www.nps.gov/pefo/planyourvisit/placestogo.htm",
+      "title": "Petrified Forest National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-22",
+      "contentHash": "432698a69d239f4834d3862e3daba0cb9201f215e30d9387a36484aeced429c7",
+      "facts": [
+        {
+          "id": "petrified-forest-national-park-highlights-fact-1",
+          "statement": "Kachina Point is behind the Painted Desert Inn and looks out over the red part of the Painted Desert.",
+          "evidence": "Kachina Point behind the historic inn is a great overlook for the red part of the Painted Desert.",
+          "checkedAt": "2026-12-22",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
