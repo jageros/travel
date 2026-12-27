@@ -3063,6 +3063,95 @@
         "Petrified Forest National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "buffalo-national-river",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first-time visitor choose between a Steel Creek riverside stop and a Lost Valley Natural Bridge walk in Buffalo National River’s Upper District?",
+      "brief": "Compare the Steel Creek river and bluff view with a Lost Valley hike toward the Natural Bridge. Keep the article useful without paddling, reference official access, and link official river conditions and planning for a separate paddle decision. Avoid precise water conditions, fixed fees and timetables.",
+      "sources": [
+        "buffalo-national-river-overview",
+        "buffalo-national-river-visit",
+        "buffalo-national-river-highlights"
+      ],
+      "facts": [
+        "buffalo-national-river-overview-fact-1",
+        "buffalo-national-river-visit-fact-1",
+        "buffalo-national-river-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Arkansas",
+      "location": "Harrison and St. Joe",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "buffalo-national-river"
+      },
+      "queryAliases": [
+        "Buffalo National River"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "mesa-verde-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Visit Mesa Verde National Park for Cliff Palace views and decide whether to take a ranger-led cliff dwelling tour",
+      "brief": "Give first-time Mesa Verde visitors a practical choice between a self-guided drive on the Mesa Top Loop for views of Ancestral Pueblo cliff dwellings and a separately planned ranger-led tour. Use Cliff Palace as the focal point and direct readers to official road, accessibility, and tour conditions.",
+      "sources": [
+        "mesa-verde-national-park-overview",
+        "mesa-verde-national-park-visit",
+        "mesa-verde-national-park-highlights"
+      ],
+      "facts": [
+        "mesa-verde-national-park-overview-fact-1",
+        "mesa-verde-national-park-visit-fact-1",
+        "mesa-verde-national-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Colorado",
+      "location": "Cortez and Mancos",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "mesa-verde-national-park"
+      },
+      "queryAliases": [
+        "Mesa Verde National Park"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "dry-tortugas-national-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should a first-time visitor arrange transport to Garden Key and divide time between Fort Jefferson and a shore or swimming stop?",
+      "brief": "Help first-time Dry Tortugas visitors plan a realistic Garden Key visit around Fort Jefferson. Compare arrival options and separate boarding access from accessibility at the fort. Point to current weather, closures and safety advice, and avoid fixed fares, hours, or itinerary guarantees.",
+      "sources": [
+        "dry-tortugas-national-park-overview",
+        "dry-tortugas-national-park-visit"
+      ],
+      "facts": [
+        "dry-tortugas-national-park-overview-fact-1",
+        "dry-tortugas-national-park-visit-fact-1",
+        "dry-tortugas-national-park-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Florida",
+      "location": "Key West",
+      "category": "national-parks",
+      "featured": false,
+      "hero": {
+        "photoId": "dry-tortugas-national-park"
+      },
+      "queryAliases": [
+        "Dry Tortugas National Park"
+      ],
+      "priority": 0
     }
   ]
 }

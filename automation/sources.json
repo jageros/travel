@@ -5196,6 +5196,149 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "buffalo-national-river-overview",
+      "url": "https://www.nps.gov/buff/index.htm",
+      "title": "Buffalo National River overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "964dfe0106e14253fb1d7c74d9b27799aa95a170e8258cb72df6fd3977d25d52",
+      "facts": [
+        {
+          "id": "buffalo-national-river-overview-fact-1",
+          "statement": "NPS points visitors to real-time flow information before using the river.",
+          "evidence": "Check out real-time river flow conditions before you get on the river.",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "buffalo-national-river-visit",
+      "url": "https://www.nps.gov/buff/planyourvisit/index.htm",
+      "title": "Buffalo National River visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "5b61814ad390d12345b0da70ed7560225da196262335f3b6f23ad46b5d98939e",
+      "facts": [
+        {
+          "id": "buffalo-national-river-visit-fact-1",
+          "statement": "The park identifies a seasonal visitor contact station at Steel Creek Campground.",
+          "evidence": "There is also a seasonal visitor contact station located at Steel Creek Campground",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "buffalo-national-river-highlights",
+      "url": "https://www.nps.gov/buff/planyourvisit/things2do.htm",
+      "title": "Buffalo National River highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "1174c01e6383a1ee5dc5742b3d58c217c248719fbfad9e8eac5f5ec8a2e76acb",
+      "facts": [
+        {
+          "id": "buffalo-national-river-highlights-fact-1",
+          "statement": "The park identifies hiking, camping, and picnicking as alternatives to paddling the river.",
+          "evidence": "While others may choose hiking , camping , picnicking",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mesa-verde-national-park-overview",
+      "url": "https://www.nps.gov/meve/index.htm",
+      "title": "Mesa Verde National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "1e12e4a94b9b56dc024e2ca43a4789db0c00e2f9f501b0ddf92cb1915b9b542f",
+      "facts": [
+        {
+          "id": "mesa-verde-national-park-overview-fact-1",
+          "statement": "The park publishes seasonal operating information because activities and hours change over the year.",
+          "evidence": "Operating hours and activities change seasonally.",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mesa-verde-national-park-visit",
+      "url": "https://www.nps.gov/meve/planyourvisit/index.htm",
+      "title": "Mesa Verde National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "b3ca8ac475b54bae1eaf49a4cf75bc1cd8717fb0ad56d1cddcc01357c16be602",
+      "facts": [
+        {
+          "id": "mesa-verde-national-park-visit-fact-1",
+          "statement": "The park's visitor information points readers to accessibility details for planning.",
+          "evidence": "The Accessibility page provides details and links to assist with planning.",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "mesa-verde-national-park-highlights",
+      "url": "https://www.nps.gov/meve/planyourvisit/placestogo.htm",
+      "title": "Mesa Verde National Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "01fbdc3e8d6b2b909215ad8b6677611dd0be905b10df4ce15358da890ef7a2ac",
+      "facts": [
+        {
+          "id": "mesa-verde-national-park-highlights-fact-1",
+          "statement": "Sun Point View and the stop at Sun Temple offer views of Cliff Palace along the Mesa Top Loop Road.",
+          "evidence": "seen from the Sun Point View and Sun Temple (see below) stops along the Mesa Top Loop Road",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "dry-tortugas-national-park-overview",
+      "url": "https://www.nps.gov/drto/index.htm",
+      "title": "Dry Tortugas National Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "58bcf5d844070be1dcf2336264258bd6de478e44d4f0b0ccc25930c563776eeb",
+      "facts": [
+        {
+          "id": "dry-tortugas-national-park-overview-fact-1",
+          "statement": "Fort Jefferson is on Garden Key in Dry Tortugas National Park.",
+          "evidence": "Located on Garden Key, historic Fort Jefferson",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "dry-tortugas-national-park-visit",
+      "url": "https://www.nps.gov/drto/planyourvisit/index.htm",
+      "title": "Dry Tortugas National Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-27",
+      "contentHash": "0f2456a7c48cc2394d683075d7e8a2aa806ccae8800a98553a7d7e70b1c9effe",
+      "facts": [
+        {
+          "id": "dry-tortugas-national-park-visit-fact-1",
+          "statement": "The National Park Service says Dry Tortugas has no road access and can be visited only by boat or seaplane.",
+          "evidence": "With no car access, Dry Tortugas is only accessible by boat or seaplane.",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        },
+        {
+          "id": "dry-tortugas-national-park-visit-fact-2",
+          "statement": "The National Park Service advises visitors to prepare for rough seas and basic conditions on the remote islands.",
+          "evidence": "not only for rough seas, but for primitive conditions.",
+          "checkedAt": "2026-12-27",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }
