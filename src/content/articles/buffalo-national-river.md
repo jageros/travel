@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "buffalo-national-river"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-27"
 "checkedAt": "2026-12-27"
+"publishedAt": "2026-12-27"
 ---
 
 ## Why this place is worth visiting

@@ -628,6 +628,12 @@
       "publishedAt": "2026-12-27T12:57:16.836Z",
       "contentSha256": "73ff0b0091f1979422e577b5e4f7040ce3efe1eee9dac97c9328beed19270c35",
       "manualApproval": false
+    },
+    {
+      "slug": "buffalo-national-river",
+      "publishedAt": "2026-12-27T13:25:47.539Z",
+      "contentSha256": "e4dc4bef5bb6c02b61377d7ed64c3a2e6705b51e6705277668a1659b1cb8a7e3",
+      "manualApproval": false
     }
   ]
 }
