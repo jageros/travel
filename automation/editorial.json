@@ -622,6 +622,12 @@
       "publishedAt": "2026-12-22T01:49:38.104Z",
       "contentSha256": "1b085005d0140a95db1467f82eec062e70138fd92b191ede7a266d065156ebea",
       "manualApproval": false
+    },
+    {
+      "slug": "petrified-forest-national-park",
+      "publishedAt": "2026-12-27T12:57:16.836Z",
+      "contentSha256": "73ff0b0091f1979422e577b5e4f7040ce3efe1eee9dac97c9328beed19270c35",
+      "manualApproval": false
     }
   ]
 }

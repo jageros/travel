@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "petrified-forest-national-park"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-22"
 "checkedAt": "2026-12-22"
+"publishedAt": "2026-12-27"
 ---
 
 ## Why this place is worth visiting
