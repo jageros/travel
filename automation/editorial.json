@@ -634,6 +634,12 @@
       "publishedAt": "2026-12-27T13:25:47.539Z",
       "contentSha256": "e4dc4bef5bb6c02b61377d7ed64c3a2e6705b51e6705277668a1659b1cb8a7e3",
       "manualApproval": false
+    },
+    {
+      "slug": "mesa-verde-national-park",
+      "publishedAt": "2026-12-27T14:20:36.509Z",
+      "contentSha256": "c9ff94dab40eeb1ca262cbf16155d8d3e51ac44bf1600472d314aa538a03e15e",
+      "manualApproval": false
     }
   ]
 }
