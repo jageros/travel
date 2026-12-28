@@ -646,6 +646,12 @@
       "publishedAt": "2026-12-28T03:47:17.673Z",
       "contentSha256": "ef0ca39fb3fc62e16996fc13b95be70e8ab1b64419f21519c6271f2bfea006ff",
       "manualApproval": false
+    },
+    {
+      "slug": "cumberland-island-national-seashore",
+      "publishedAt": "2026-12-28T11:58:49.476Z",
+      "contentSha256": "f5d26de5df2e5cdd8ae8ac5537f782e34fca1a47dc539fe4f6043204d507e052",
+      "manualApproval": false
     }
   ]
 }

@@ -2513,7 +2513,7 @@
       "title": "Chickasaw National Recreation Area overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-28",
-      "contentHash": "d08d3840df2537e2ddfbc3535e447be966e760ee24636a729e104f3294704667",
+      "contentHash": "300e149902a0fdcc2554eeec57006a6084827b11f66fbd74bcfa1b93ffb34d11",
       "facts": [
         {
           "id": "chickasaw-national-recreation-area-overview-fact-1",
@@ -3319,14 +3319,14 @@
       "url": "https://www.nps.gov/chir/index.htm",
       "title": "Chiricahua National Park overview",
       "publisher": "National Park Service",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "contentHash": "fa391cfd9bbc3a66904f4841726741315e05d32e84189e9bef27ab64405a17d4",
       "facts": [
         {
           "id": "chiricahua-national-park-overview-fact-1",
           "statement": "The park’s scenic drive takes visitors toward Massai Point, Echo Canyon and Sugarloaf.",
           "evidence": "See thousands of balanced rocks as you drive the 8 miles up to Massai Point, Echo Canyon, and Sugarloaf.",
-          "checkedAt": "2026-12-27",
+          "checkedAt": "2026-12-28",
           "dynamic": false
         }
       ]
@@ -3676,14 +3676,14 @@
       "url": "https://www.nps.gov/heho/planyourvisit/index.htm",
       "title": "Herbert Hoover National Historic Site visitor information",
       "publisher": "National Park Service",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "contentHash": "c336e70df8c72a3ad76d4efacd5ad824a9af06724edc0b7f968ec6ef1ef6fc62",
       "facts": [
         {
           "id": "herbert-hoover-national-historic-site-visit-fact-1",
           "statement": "The Presidential Library and Museum is on park grounds and operated by the National Archives and Records Administration.",
           "evidence": "The Herbert Hoover Presidential Library and Museum is on park grounds. It is one of 16 presidential libraries operated by the National Archives and Records Administration",
-          "checkedAt": "2026-12-27",
+          "checkedAt": "2026-12-28",
           "dynamic": false
         }
       ]
@@ -4328,7 +4328,7 @@
       "title": "Cape Lookout National Seashore visitor information",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-28",
-      "contentHash": "1a89016d909f4bb2d651e2afe1430977447a3510818f47a64e18345e719e3267",
+      "contentHash": "4ead911176bf21e1f53e09f7950310b9358a98cbc74fdafda1706cbd088c7b68",
       "facts": [
         {
           "id": "cape-lookout-national-seashore-visit-fact-1",
@@ -4821,7 +4821,7 @@
       "title": "Guadalupe Mountains National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-28",
-      "contentHash": "9bb665652e3c712255de42ab2f9bdc5e969031119bc66d992b61e69f42c6c0ef",
+      "contentHash": "190118bd2243fc2e83007b219aac90fbf29f58d5bbc33a570a76e3c1d55c6e52",
       "facts": [
         {
           "id": "guadalupe-mountains-national-park-overview-fact-1",
@@ -5397,7 +5397,7 @@
       "title": "Hagerman Fossil Beds National Monument overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-28",
-      "contentHash": "f039deb8db29631b9ac683bfa19272c5d899a1f35561692bdb5c64493b62f5f6",
+      "contentHash": "b6ff63e82fe43a0ceb203f93a0c0ea71eecfac2f35baed7bb7585c4567be7c2d",
       "facts": [
         {
           "id": "hagerman-fossil-beds-national-monument-overview-fact-1",

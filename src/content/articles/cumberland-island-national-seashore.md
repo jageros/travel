@@ -20,10 +20,11 @@
 "featured": false
 "hero":
   "photoId": "cumberland-island-national-seashore"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-28"
 "checkedAt": "2026-12-28"
+"publishedAt": "2026-12-28"
 ---
 
 ## Why this place is worth visiting

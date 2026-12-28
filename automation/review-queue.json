@@ -109,7 +109,7 @@
     "errors": [
       "bart-sfo: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -117,7 +117,7 @@
     "errors": [
       "bart-advisories: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -125,7 +125,7 @@
     "errors": [
       "bart-paying-fare: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -133,7 +133,7 @@
     "errors": [
       "bart-tap-and-ride: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -141,7 +141,7 @@
     "errors": [
       "bart-schedules: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -149,7 +149,7 @@
     "errors": [
       "bart-official-app: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -188,7 +188,7 @@
       "Fact requires current verification: sausalito-bus-return-manual",
       "Fact requires current verification: sausalito-ferry-daytype-manual"
     ],
-    "detectedAt": "2026-12-28T03:40:24.149Z"
+    "detectedAt": "2026-12-28T11:55:48.359Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -403,7 +403,7 @@
       "Fact requires current verification: bart-planner-planned-delays",
       "Fact requires current verification: bart-app-last-train-lookup"
     ],
-    "detectedAt": "2026-12-28T03:40:24.149Z"
+    "detectedAt": "2026-12-28T11:55:48.359Z"
   },
   {
     "slug": "sf-contactless-transit-payment-declined",
@@ -435,7 +435,7 @@
       "Fact requires current verification: bart-elevator-alternative-lookup",
       "Fact requires current verification: bart-planner-planned-delays"
     ],
-    "detectedAt": "2026-12-28T03:40:24.149Z"
+    "detectedAt": "2026-12-28T11:55:48.359Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -483,7 +483,7 @@
     "errors": [
       "clipper-contactless: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -491,7 +491,7 @@
     "errors": [
       "clipper-youth-senior: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "source-monitor",
@@ -499,7 +499,7 @@
     "errors": [
       "clipper-ways-to-pay: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
+    "detectedAt": "2026-12-28T11:55:48.653Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -510,7 +510,7 @@
       "Official source needs review: clipper-youth-senior",
       "Fact requires current verification: bart-youth-fare-eligibility"
     ],
-    "detectedAt": "2026-12-28T03:40:24.149Z"
+    "detectedAt": "2026-12-28T11:55:48.359Z"
   },
   {
     "slug": "sf-contactless-transit-payment-declined",
@@ -525,7 +525,7 @@
       "Fact requires current verification: bart-contactless-agent-help",
       "Fact requires current verification: bart-clipper-payment-alternative"
     ],
-    "detectedAt": "2026-12-28T03:40:24.149Z"
+    "detectedAt": "2026-12-28T11:55:48.359Z"
   },
   {
     "slug": "source-monitor",
@@ -542,117 +542,5 @@
       "clipper-youth-senior: unavailable (fetch failed)"
     ],
     "detectedAt": "2026-12-27T12:52:04.737Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "chiricahua-national-park-overview: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "herbert-hoover-national-historic-site-visit: unavailable (Official source returned HTTP 500)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "indiana-dunes-national-park-highlights: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "lincoln-home-national-historic-site-overview: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "adams-national-historical-park-overview: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "adams-national-historical-park-visit: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "antietam-national-battlefield-highlights: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "carlsbad-caverns-national-park-visit: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "roger-williams-national-memorial-visit: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "roger-williams-national-memorial-highlights: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "biscayne-national-park-visit: changed"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "herbert-hoover-national-historic-site-highlights: unavailable (fetch failed)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "buffalo-national-river-visit: unavailable (The operation was aborted due to timeout)"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "fact-evidence",
-    "errors": [
-      "biscayne-national-park-visit-fact-1: registered evidence was not found in the current source"
-    ],
-    "detectedAt": "2026-12-28T03:40:24.371Z"
   }
 ]
