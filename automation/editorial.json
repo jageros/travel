@@ -640,6 +640,12 @@
       "publishedAt": "2026-12-27T14:20:36.509Z",
       "contentSha256": "c9ff94dab40eeb1ca262cbf16155d8d3e51ac44bf1600472d314aa538a03e15e",
       "manualApproval": false
+    },
+    {
+      "slug": "dry-tortugas-national-park",
+      "publishedAt": "2026-12-28T03:47:17.673Z",
+      "contentSha256": "ef0ca39fb3fc62e16996fc13b95be70e8ab1b64419f21519c6271f2bfea006ff",
+      "manualApproval": false
     }
   ]
 }
