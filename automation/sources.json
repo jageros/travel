@@ -5339,6 +5339,149 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "cumberland-island-national-seashore-overview",
+      "url": "https://www.nps.gov/cuis/index.htm",
+      "title": "Cumberland Island National Seashore overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "d8a12e9e7a146a9bdcc913e591cf66bff5a06ae163dcae5f1c0e30764e3e911e",
+      "facts": [
+        {
+          "id": "cumberland-island-national-seashore-overview-fact-1",
+          "statement": "NPS links to ferry scheduling information from the park overview.",
+          "evidence": "Get a lift to the island Ferry Times and Schedules",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cumberland-island-national-seashore-visit",
+      "url": "https://www.nps.gov/cuis/planyourvisit/index.htm",
+      "title": "Cumberland Island National Seashore visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "026b12b6be3331427d0de3dfbcf49895869e9b1b7edb68d52ffbcc17ecb3327d",
+      "facts": [
+        {
+          "id": "cumberland-island-national-seashore-visit-fact-1",
+          "statement": "The park’s visitor planner tells guests to bring their own food and drinks.",
+          "evidence": "Bring food, drinks, sunscreen, insect repellant, and wear comfortable walking shoes",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "cumberland-island-national-seashore-highlights",
+      "url": "https://www.nps.gov/cuis/planyourvisit/placestogo.htm",
+      "title": "Cumberland Island National Seashore highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "04bd7650f54bab21ed7bd0223eba9dfc891827aa68dfecd48968b5cf679282f3",
+      "facts": [
+        {
+          "id": "cumberland-island-national-seashore-highlights-fact-1",
+          "statement": "The Dungeness historic area includes the mansion ruins and former support buildings.",
+          "evidence": "visit the ruins of the Dungeness Mansion and walk among the buildings that supported its operation.",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "hagerman-fossil-beds-national-monument-overview",
+      "url": "https://www.nps.gov/hafo/index.htm",
+      "title": "Hagerman Fossil Beds National Monument overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "f039deb8db29631b9ac683bfa19272c5d899a1f35561692bdb5c64493b62f5f6",
+      "facts": [
+        {
+          "id": "hagerman-fossil-beds-national-monument-overview-fact-1",
+          "statement": "The National Park Service highlights fossil exhibits and scenic overlooks as activities at Hagerman Fossil Beds.",
+          "evidence": "Experience fossil exhibits, scenic overlooks, and more.",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "hagerman-fossil-beds-national-monument-visit",
+      "url": "https://www.nps.gov/hafo/planyourvisit/index.htm",
+      "title": "Hagerman Fossil Beds National Monument visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "0006629f6ca9e9c5d3d3fad941db7859bf915891221f077e894493d2b01fd466",
+      "facts": [
+        {
+          "id": "hagerman-fossil-beds-national-monument-visit-fact-1",
+          "statement": "The park displays fossils at the visitor center.",
+          "evidence": "Visitors can find fossils on display at the visitor center in the town of Hagerman.",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        },
+        {
+          "id": "hagerman-fossil-beds-national-monument-visit-fact-2",
+          "statement": "Visitors cannot enter the fossil excavation sites.",
+          "evidence": "there are no fossil excavation sites open to visitors.",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "pullman-national-historical-park-overview",
+      "url": "https://www.nps.gov/pull/index.htm",
+      "title": "Pullman National Historical Park overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "509ae6f33bb460a1e18b7756bcc5ca42587252eddf64d1bda373e87ee30d7b4d",
+      "facts": [
+        {
+          "id": "pullman-national-historical-park-overview-fact-1",
+          "statement": "The park was redesignated from Pullman National Monument to National Historical Park.",
+          "evidence": "redesignates Pullman National Monument to National Historical Park",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "pullman-national-historical-park-visit",
+      "url": "https://www.nps.gov/pull/planyourvisit/index.htm",
+      "title": "Pullman National Historical Park visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "955da54fafd9ce04589353edc10da139242a9a3fdd07b68b867f247565b6b159",
+      "facts": [
+        {
+          "id": "pullman-national-historical-park-visit-fact-1",
+          "statement": "The official visitor guide recommends beginning at the National Park Service Pullman Visitor Center.",
+          "evidence": "Start your visit at the National Park Service Pullman Visitor Center",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "pullman-national-historical-park-highlights",
+      "url": "https://www.nps.gov/pull/planyourvisit/placestogo.htm",
+      "title": "Pullman National Historical Park highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-28",
+      "contentHash": "66eb8b05843972a571d470748e9e82b329d9af723f2d609b3ab8fece8c8aac87",
+      "facts": [
+        {
+          "id": "pullman-national-historical-park-highlights-fact-1",
+          "statement": "The Pullman Visitor Center is located in the Administration-Clock Tower Building.",
+          "evidence": "the Administration-Clock Tower Building which hosts the Pullman Visitor Center",
+          "checkedAt": "2026-12-28",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

@@ -3152,6 +3152,95 @@
         "Dry Tortugas National Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "cumberland-island-national-seashore",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Should a day visitor to Cumberland Island spend their time on the Dungeness historic district or a Sea Camp walk to the beach?",
+      "brief": "Help a first-time day visitor choose ruins or coast on the south end. Explain the Dungeness landscape’s earlier plantation history and later Carnegie estate, keep wildlife guidance, and check the dock, return boat and trail before adding stops. Avoid fixed ferry hours, prices and promises of access.",
+      "sources": [
+        "cumberland-island-national-seashore-overview",
+        "cumberland-island-national-seashore-visit",
+        "cumberland-island-national-seashore-highlights"
+      ],
+      "facts": [
+        "cumberland-island-national-seashore-overview-fact-1",
+        "cumberland-island-national-seashore-visit-fact-1",
+        "cumberland-island-national-seashore-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Georgia",
+      "location": "Saint Marys",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "cumberland-island-national-seashore"
+      },
+      "queryAliases": [
+        "Cumberland Island National Seashore"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "hagerman-fossil-beds-national-monument",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How can a first-time visitor choose between the Thousand Springs fossil exhibits and the Snake River and Oregon Trail overlooks at Hagerman?",
+      "brief": "Help visitors locate the separate fossil exhibits and outdoor overlooks, understand why fossil excavation areas are closed, choose a short visit or Emigrant Trail walk, and check current hours, road and trail information.",
+      "sources": [
+        "hagerman-fossil-beds-national-monument-overview",
+        "hagerman-fossil-beds-national-monument-visit"
+      ],
+      "facts": [
+        "hagerman-fossil-beds-national-monument-overview-fact-1",
+        "hagerman-fossil-beds-national-monument-visit-fact-1",
+        "hagerman-fossil-beds-national-monument-visit-fact-2"
+      ],
+      "related": [],
+      "region": "Idaho",
+      "location": "Hagerman",
+      "category": "landmarks",
+      "featured": false,
+      "hero": {
+        "photoId": "hagerman-fossil-beds-national-monument"
+      },
+      "queryAliases": [
+        "Hagerman Fossil Beds National Monument"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "pullman-national-historical-park",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Explore Pullman National Historical Park with a visitor center stop and a short Chicago neighborhood walk",
+      "brief": "Give a first-time Chicago visitor a practical self-guided visit based on the Administration-Clock Tower Building, former factory grounds, and public sidewalks past historic row houses. Explain the connection to labor history and what to confirm before relying on a building visit or tour.",
+      "sources": [
+        "pullman-national-historical-park-overview",
+        "pullman-national-historical-park-visit",
+        "pullman-national-historical-park-highlights"
+      ],
+      "facts": [
+        "pullman-national-historical-park-overview-fact-1",
+        "pullman-national-historical-park-visit-fact-1",
+        "pullman-national-historical-park-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Illinois",
+      "location": "Chicago",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "pullman-national-historical-park"
+      },
+      "queryAliases": [
+        "Pullman National Historical Park"
+      ],
+      "priority": 0
     }
   ]
 }
