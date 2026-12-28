@@ -652,6 +652,12 @@
       "publishedAt": "2026-12-28T11:58:49.476Z",
       "contentSha256": "f5d26de5df2e5cdd8ae8ac5537f782e34fca1a47dc539fe4f6043204d507e052",
       "manualApproval": false
+    },
+    {
+      "slug": "hagerman-fossil-beds-national-monument",
+      "publishedAt": "2026-12-28T12:30:30.746Z",
+      "contentSha256": "31451e64e9603d2c243d4c53f07061058986cb4a0b6ca5d493fd835b13274725",
+      "manualApproval": false
     }
   ]
 }

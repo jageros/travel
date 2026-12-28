@@ -19,10 +19,11 @@
 "featured": false
 "hero":
   "photoId": "hagerman-fossil-beds-national-monument"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-28"
 "checkedAt": "2026-12-28"
+"publishedAt": "2026-12-28"
 ---
 
 ## Why this place is worth visiting
