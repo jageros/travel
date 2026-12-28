@@ -439,3 +439,21 @@
 - Adams 国家历史公园官方活动页在全量抓取中超时，随后从同一官方地址复抓成功，两项登记证据均匹配。 [NPS 活动页](https://www.nps.gov/adam/planyourvisit/things2do.htm)
 - 3 项 Clipper 官方来源已恢复，并与现有基线匹配。
 - 旧金山 3 篇交通攻略译文仍受 BART 官方来源和过期事实阻塞。稿件依赖的受阻来源为 `bart-sfo`。
+
+## 2026-12-27 正文发布、补稿和译文
+
+- 发布 Petrified Forest National Park（`20b0e41`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52112105635/job/161137303032) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/9fbdd925-0c62-498a-9666-b85779f67d49)
+- 发布 Buffalo National River（`7325061`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52115571876/job/161148270401) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/267e7901-c3b1-4078-b22d-b829216ec775)
+- 发布 Mesa Verde National Park: Cliff Palace views and how to plan a tour（`b478351`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52122126196/job/161169182204) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/8e080d54-c0f5-4324-a9fc-33855ea0ca2e)
+- 英文发布占用北京时间当天 3 个名额。
+- 补稿 `4241004` 将 Buffalo National River、Mesa Verde National Park: Cliff Palace views and how to plan a tour、Dry Tortugas National Park 加入队列，并登记 3 张授权实景照片。剩余待发 Dry Tortugas National Park，已核对其各语言正式地址返回 404，且未进入 sitemap。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52113331232/job/161141141732) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/9bac94f8-f417-4d6d-a726-5b17030fbebc)
+- 2026-12-28 提交译文 `a7e7b4f` 并上线 33 份。校验覆盖 1067 份译文，170 项测试通过。生产站核验 36 个攻略页面、6 个配图地址、12 个语言首页、canonical 和语言互链。Sitemap 共有 1299 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52216434014/job/161472007063) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/ba9a2f36-3b3a-4922-b3e5-305ee15838bc) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- BART vs Muni vs Clipper: what each name means for your trip 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Official source held: sfmta-fares (unavailable)`、`Official source held: sfmta-adult-single (unavailable)`、`Official source held: clipper-contactless (unavailable)`。
+- San Francisco without a car: plan the journeys before the sights 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`、`Official source held: sfmta-fares (unavailable)`。
+- SFO to Fisherman's Wharf with luggage: compare the whole transfer 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`、`Official source held: clipper-contactless (unavailable)`。
+- 全量来源报告 `2026-12-27T14:14:19.952Z` 覆盖 284 项，269 项与基线一致，15 项不可用，0 项证据冲突。
+- 本轮以机器核实的北京时间 12 月 27 日计算配额。远端与上次已完成部署一致，账本无待恢复发布。
+- 石化森林和布法罗发布后的 GitHub 公开检查接口达到限额，分别等待北京时间 21:05:46 和 22:05:46 重置后核对已完成的 GitHub 与 Cloudflare 检查。梅萨维德的检查也因限流和连接错误跨日，依据 12 月 28 日接口恢复后的检查和生产复验记录验收。
+- 复查排序靠前的六个候选。Denali 和 Bluestone 的备选实景仍欠缺符合现有规则的许可或地点元数据，Coltsville、Frances Perkins、African Burial Ground、Carlisle 的候选仍有尺寸、景点身份或底层作品复用限制，顺延采用已核验的三处景点。 [Denali 实景候选](https://commons.wikimedia.org/wiki/File:Denali_National_Park_near_Savage_River.jpg) · [Bluestone 实景分类](https://commons.wikimedia.org/wiki/Category:Bluestone_National_Scenic_River)
+- NPS 比斯坎访客页间歇只返回页壳。14:07 UTC 起的全量复查重新取得与原基线匹配的完整证据，保留原来源链接和既有译文。 [NPS 比斯坎访客入口](https://www.nps.gov/bisc/planyourvisit/index.htm)
+- 14:21 UTC 对全量报告中出现传输错误的 6 个官方入口逐项重试，均重新取得登记证据。生产快照保留全量报告的原始结果。
