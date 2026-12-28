@@ -2,6 +2,28 @@
 
 整理日期：**2026-12-28，Asia/Shanghai**。本页记录首页改动、定时任务结果和历史快照。下次必须重新核对远端、运行记录和部署。先读根目录 [AGENTS.md](../../AGENTS.md)，再按本页接续。项目决策见 [推进历史](history.md)，执行优先级见 [后续计划](roadmap.md)。
 
+### 2026-12-28 定时任务结果
+
+- 发布 Dry Tortugas National Park（`2ad12e9`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52219625385/job/161482236809) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/6c40bf6d-3a63-4326-baff-dfa53aa859b6)
+- 发布 Cumberland Island National Seashore（`ed4df39`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52290522162/job/161712685958) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/033009aa-eb50-4fde-baa1-504b330e19b4)
+- 发布 Hagerman Fossil Beds National Monument（`221e947`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52295683745/job/161729783139) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/faf2484d-d983-4735-90ec-ab873ba0bd66)
+- 英文发布占用北京时间当天 3 个名额。
+- 补稿 `5e58c4b` 将 Cumberland Island National Seashore、Hagerman Fossil Beds National Monument、Pullman National Historical Park: A Chicago walk through labor history 加入队列，并登记 3 张授权实景照片。剩余待发 Pullman National Historical Park: A Chicago walk through labor history，已核对其各语言正式地址返回 404，且未进入 sitemap。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52239554961/job/161545670470) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/dcdcb927-fe5f-4518-8fd4-96d68e1c9fa1)
+- 2026-12-28 提交译文 `a2ea01e` 并上线 33 份。校验覆盖 1100 份译文，170 项测试通过。生产站核验 36 个攻略页面、6 个配图地址、12 个语言首页、canonical 和语言互链。Sitemap 共有 1335 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52296585305/job/161732792542) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/07dd7f6d-e60d-46b8-a3f7-0d6e0c722666) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- BART vs Muni vs Clipper: what each name means for your trip 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Official source held: clipper-contactless (unavailable)`。
+- San Francisco without a car: plan the journeys before the sights 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`。
+- SFO to Fisherman's Wharf with luggage: compare the whole transfer 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`、`Official source held: clipper-contactless (unavailable)`。
+- 全量来源报告 `2026-12-28T12:26:49.901Z` 覆盖 292 项，278 项与基线一致，13 项不可用，1 项正文发生变化，1 项证据冲突。
+- 以北京时间 12 月 28 日账本计算英文配额。远端基线与上次已验收的生产提交一致。
+- 干龟岛的 GitHub 公开检查接口达到限额，随后查询连接出现 TLS 错误。14:24 北京时间恢复查询后，核实同一提交的 GitHub CI、Cloudflare 构建 ID 与正式页面。干龟岛的正文、图片和 sitemap 在查询受阻期间已独立复验。
+- 排序靠前的六个候选最近核验仍缺符合现有规则的封面。Denali 与 Bluestone 的备选实景存在地点匹配或许可问题，Coltsville、Frances Perkins、African Burial Ground、Carlisle 存在尺寸、身份或复用依据不足。本轮采用后续三处通过官方和授权照片核验的景点。 [Denali 实景候选](https://commons.wikimedia.org/wiki/File:Denali_National_Park_near_Savage_River.jpg) · [Bluestone 实景分类](https://commons.wikimedia.org/wiki/Category:Bluestone_National_Scenic_River)
+- Hagerman 的 NPS 开放时间直达页返回 HTTP 500，正文采用已读取的 NPS 公告与状况入口。 [NPS 公告与状况](https://www.nps.gov/hafo/planyourvisit/conditions.htm)
+- 补稿的 GitHub 公开检查读取遇到限流与 TLS 连接错误。后续取得同一提交的成功 GitHub 检查与 Cloudflare 构建，再复验三篇待发稿的各语言路径。
+- 坎伯兰岛上线初期的生产复验先遇到 sitemap 缺项，随后一张封面请求返回带 CF-Cache-Status HIT 的 HTTP 404。以相同 URL 间隔重试后，sitemap、正文、两张配图和首页均通过校验。
+- 比斯坎的访客页早期再次返回缺正文的页面。随后的两次全量检查重新取得与原基线相同的正文和证据。 [NPS 比斯坎访客入口](https://www.nps.gov/bisc/planyourvisit/index.htm)
+- 最后一轮全量抓取中，El Camino Real de los Tejas 访客链接返回内嵌 CMSB 503 错误页，触发证据保护。12:32 UTC 两次复查原链接均取得匹配基线和原证据的正文。另有 4 个 NPS 登记来源从 HTTP 500 恢复，逐项复查均取得匹配基线的正文。全量报告保留当时的抓取结果。 [NPS 访客入口](https://www.nps.gov/elte/planyourvisit/index.htm)
+- 译文部署期间的公开检查接口再次限流。正式站先完成独立复验，21:21 北京时间重置后核实同一提交的 GitHub CI 和 Cloudflare 构建并再次复验。
+
 ### 2026-12-27 定时任务结果
 
 - 发布 Petrified Forest National Park（`20b0e41`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52112105635/job/161137303032) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/9fbdd925-0c62-498a-9666-b85779f67d49)
