@@ -5482,6 +5482,142 @@
           "dynamic": false
         }
       ]
+    },
+    {
+      "id": "lincoln-boyhood-national-memorial-overview",
+      "url": "https://www.nps.gov/libo/index.htm",
+      "title": "Lincoln Boyhood National Memorial overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "5fcf2ad779ce4ba2d86a8a0bec26ea58308f2deb970a526929d2f1470b91f94d",
+      "facts": [
+        {
+          "id": "lincoln-boyhood-national-memorial-overview-fact-1",
+          "statement": "The Cabin Site Memorial uses a bronze casting to represent parts of a cabin the Lincoln family began building in 1829.",
+          "evidence": "A bronze casting of sill logs and fireplace hearthstones symbolizes a cabin that the Lincolns began building in 1829.",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "lincoln-boyhood-national-memorial-visit",
+      "url": "https://www.nps.gov/libo/planyourvisit/index.htm",
+      "title": "Lincoln Boyhood National Memorial visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "ca644c3092e7723435df76a198c7d39861ec71b6130ec335d9193fe5481dd2b9",
+      "facts": [
+        {
+          "id": "lincoln-boyhood-national-memorial-visit-fact-1",
+          "statement": "The official visitor guide links to information about accessibility at Lincoln Boyhood.",
+          "evidence": "Peruse information about accessibility at Lincoln Boyhood.",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-scott-national-historic-site-overview",
+      "url": "https://www.nps.gov/fosc/index.htm",
+      "title": "Fort Scott National Historic Site overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "95eaa9bd0972a00d807dbc14b9c8a0dc8262beddaf764bcc85c532639b6dbd0e",
+      "facts": [
+        {
+          "id": "fort-scott-national-historic-site-overview-fact-1",
+          "statement": "Fort Scott was established in 1842.",
+          "evidence": "When the fort was established in 1842",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-scott-national-historic-site-visit",
+      "url": "https://www.nps.gov/fosc/planyourvisit/index.htm",
+      "title": "Fort Scott National Historic Site visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "9a7f6eb95dab993013001f525645b1da803490691639657827b83a8426c06b63",
+      "facts": [
+        {
+          "id": "fort-scott-national-historic-site-visit-fact-1",
+          "statement": "The site has both original buildings and reconstructions on their original foundations.",
+          "evidence": "eleven of which are original buildings, the others are reconstructions built on the original foundations.",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "fort-scott-national-historic-site-highlights",
+      "url": "https://www.nps.gov/fosc/planyourvisit/placestogo.htm",
+      "title": "Fort Scott National Historic Site highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "4e2be33970036f0ac8cc49a772556b9ecadfced47ba58501c1caab49beace98a",
+      "facts": [
+        {
+          "id": "fort-scott-national-historic-site-highlights-fact-1",
+          "statement": "The site includes a visitor center, exhibit space and historically furnished rooms.",
+          "evidence": "The site consists of a visitor center , three exhibit areas, and thirty-one historically furnished rooms.",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "jean-lafitte-national-historical-park-and-preserve-overview",
+      "url": "https://www.nps.gov/jela/index.htm",
+      "title": "Jean Lafitte National Historical Park and Preserve overview",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "e4fd3ff805ec3efbf3d9053444e191c5070f33d495827a1c19a68964ce3ddccc",
+      "facts": [
+        {
+          "id": "jean-lafitte-national-historical-park-and-preserve-overview-fact-1",
+          "statement": "Barataria Preserve contains swamp, marsh and bayous.",
+          "evidence": "Explore Louisiana's wild wetlands---swamp, marsh, bayous",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "jean-lafitte-national-historical-park-and-preserve-visit",
+      "url": "https://www.nps.gov/jela/planyourvisit/index.htm",
+      "title": "Jean Lafitte National Historical Park and Preserve visitor information",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "74e883b700b90e10c25e393363547a7e19b114efb60e3dd555fae45f0e4c8ad9",
+      "facts": [
+        {
+          "id": "jean-lafitte-national-historical-park-and-preserve-visit-fact-1",
+          "statement": "The park has six geographically separate sites across southern Louisiana.",
+          "evidence": "Jean Lafitte's six sites are scattered across south Louisiana.",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "id": "jean-lafitte-national-historical-park-and-preserve-highlights",
+      "url": "https://www.nps.gov/jela/planyourvisit/placestogo.htm",
+      "title": "Jean Lafitte National Historical Park and Preserve highlights",
+      "publisher": "National Park Service",
+      "checkedAt": "2026-12-30",
+      "contentHash": "bcc6c7111e41b19ef5a8fdac08d221779d7b8e8608ee0fbda5915e1b78c767dc",
+      "facts": [
+        {
+          "id": "jean-lafitte-national-historical-park-and-preserve-highlights-fact-1",
+          "statement": "The National Park Service interprets the 1815 Battle of New Orleans at Chalmette Battlefield.",
+          "evidence": "troops who fought 1815's Battle of New Orleans",
+          "checkedAt": "2026-12-30",
+          "dynamic": false
+        }
+      ]
     }
   ]
 }

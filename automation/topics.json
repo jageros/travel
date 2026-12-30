@@ -3241,6 +3241,94 @@
         "Pullman National Historical Park"
       ],
       "priority": 0
+    },
+    {
+      "slug": "lincoln-boyhood-national-memorial",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Plan a Lincoln Boyhood National Memorial visit around the Indiana farm and Trail of Twelve Stones",
+      "brief": "Guide first-time visitors through the Indiana boyhood landscape from the Memorial Visitor Center to the Living Historical Farm, Cabin Site Memorial and Pioneer Cemetery. Distinguish the bronze cabin memorial from the later farm structures, and check official hours, access and conditions before relying on an activity.",
+      "sources": [
+        "lincoln-boyhood-national-memorial-overview",
+        "lincoln-boyhood-national-memorial-visit"
+      ],
+      "facts": [
+        "lincoln-boyhood-national-memorial-overview-fact-1",
+        "lincoln-boyhood-national-memorial-visit-fact-1"
+      ],
+      "related": [],
+      "region": "Indiana",
+      "location": "Lincoln City",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "lincoln-boyhood-national-memorial"
+      },
+      "queryAliases": [
+        "Lincoln Boyhood National Memorial"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "fort-scott-national-historic-site",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "Can a first visitor to Fort Scott plan a parade ground walk or add the barracks and officers’ quarters for context about daily life?",
+      "brief": "Compare a short outdoor loop with a visit that includes historic interiors and exhibits. Explain how to read the restored fort alongside the Bleeding Kansas and Civil War stories. Point visitors to building access, conditions and official mobility guidance.",
+      "sources": [
+        "fort-scott-national-historic-site-overview",
+        "fort-scott-national-historic-site-visit",
+        "fort-scott-national-historic-site-highlights"
+      ],
+      "facts": [
+        "fort-scott-national-historic-site-overview-fact-1",
+        "fort-scott-national-historic-site-visit-fact-1",
+        "fort-scott-national-historic-site-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Kansas",
+      "location": "Fort Scott",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "fort-scott-national-historic-site"
+      },
+      "queryAliases": [
+        "Fort Scott National Historic Site"
+      ],
+      "priority": 0
+    },
+    {
+      "slug": "jean-lafitte-national-historical-park-and-preserve",
+      "type": "destination",
+      "topic": "us-destinations",
+      "status": "ready",
+      "primaryIntent": "How should first-time Jean Lafitte visitors choose between the French Quarter, Chalmette Battlefield and a confirmed open wetland route at Barataria?",
+      "brief": "Present distinct choices for a French Quarter culture stop, Chalmette history or a verified open Barataria route. Explain that sites have separate access and schedules, and direct readers to conditions and mobility information without promising trail openings.",
+      "sources": [
+        "jean-lafitte-national-historical-park-and-preserve-overview",
+        "jean-lafitte-national-historical-park-and-preserve-visit",
+        "jean-lafitte-national-historical-park-and-preserve-highlights"
+      ],
+      "facts": [
+        "jean-lafitte-national-historical-park-and-preserve-overview-fact-1",
+        "jean-lafitte-national-historical-park-and-preserve-visit-fact-1",
+        "jean-lafitte-national-historical-park-and-preserve-highlights-fact-1"
+      ],
+      "related": [],
+      "region": "Louisiana",
+      "location": "New Orleans",
+      "category": "history-culture",
+      "featured": false,
+      "hero": {
+        "photoId": "jean-lafitte-national-historical-park-and-preserve"
+      },
+      "queryAliases": [
+        "Jean Lafitte National Historical Park and Preserve"
+      ],
+      "priority": 0
     }
   ]
 }
