@@ -479,3 +479,24 @@
 - 比斯坎的访客页早期再次返回缺正文的页面。随后的两次全量检查重新取得与原基线相同的正文和证据。 [NPS 比斯坎访客入口](https://www.nps.gov/bisc/planyourvisit/index.htm)
 - 最后一轮全量抓取中，El Camino Real de los Tejas 访客链接返回内嵌 CMSB 503 错误页，触发证据保护。12:32 UTC 两次复查原链接均取得匹配基线和原证据的正文。另有 4 个 NPS 登记来源从 HTTP 500 恢复，逐项复查均取得匹配基线的正文。全量报告保留当时的抓取结果。 [NPS 访客入口](https://www.nps.gov/elte/planyourvisit/index.htm)
 - 译文部署期间的公开检查接口再次限流。正式站先完成独立复验，21:21 北京时间重置后核实同一提交的 GitHub CI 和 Cloudflare 构建并再次复验。
+
+## 2026-12-30 正文发布、补稿和译文
+
+- 发布 Pullman National Historical Park: A Chicago walk through labor history（`7e46626`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52654580504/job/162947810368) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/57311a70-171c-4ced-87b8-ee3bb8c7413f)
+- 发布 Lincoln Boyhood National Memorial: The farm and Trail of Twelve Stones（`4862314`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52661421526/job/162970431691) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/3ab0ed9a-b500-4009-a652-54a4b343389f)
+- 发布 Fort Scott National Historic Site（`0e6f7a5`）。正式正文、配图、canonical、首页和 sitemap 已逐篇验收。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52668908356/job/162995096512) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/6cf9a0b8-8a0c-407f-83b6-46cf755a5cee)
+- 英文发布占用北京时间当天 3 个名额。
+- 补稿 `726ed22` 将 Lincoln Boyhood National Memorial: The farm and Trail of Twelve Stones、Fort Scott National Historic Site、Jean Lafitte National Historical Park and Preserve 加入队列，并登记 3 张授权实景照片。剩余待发 Jean Lafitte National Historical Park and Preserve，已核对其各语言正式地址返回 404，且未进入 sitemap。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52659306453/job/162963334558) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/2e167792-40b0-43f9-8264-4c14fb1dbc85)
+- 2026-12-30 提交译文 `58cbcfd` 并上线 33 份。校验覆盖 1133 份译文，170 项测试通过。生产站核验 36 个攻略页面、6 个配图地址、12 个语言首页、canonical 和语言互链。Sitemap 共有 1371 个地址。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52675635165/job/163017136703) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/a91ae0d1-4685-472e-973e-c1e36eb212b6) · [站点地图](https://www.cedartrips.com/sitemap.xml)
+- BART vs Muni vs Clipper: what each name means for your trip 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Official source held: clipper-contactless (unavailable)`、`Expired fact: clipper-separate-riders`。
+- San Francisco without a car: plan the journeys before the sights 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`。
+- SFO to Fisherman's Wharf with luggage: compare the whole transfer 的译文等待来源或事实复核。受阻项目为 `Official source held: bart-sfo (unavailable)`、`Expired fact: bart-sfo-station`、`Official source held: clipper-contactless (unavailable)`、`Expired fact: clipper-separate-riders`。
+- 修复风洞国家公园的导览来源（`a2bbc76`）。NPS 原访客入口多次仅返回页壳，改用说明相同入洞要求的官方导览页。英文及 11 种译文通过来源校验和正式站检查。首发账本原样保留，原文指纹由 `604dbfe601ed1832dadec2dbdcc743920afe8c8f7f6900c28f974f5b396fe16e` 更新为 `466eaaf0d6068267ad32f834f413bec7f025b2ac8d070ecde10c8ca06371e520`。 [GitHub CI](https://github.com/jageros/travel/actions/runs/52676752835/job/163020818211) · [Cloudflare 部署](https://dash.cloudflare.com/34d77ab5bdb83622d58fe9ff1ac1b695/workers/services/view/cedar-trips/production/builds/d9a7b23d-f2ce-402f-be03-928ea9f8724a) · [NPS 导览页](https://www.nps.gov/wica/planyourvisit/guidedtours.htm)
+- 全量来源报告 `2026-12-30T03:11:55.210Z` 覆盖 300 项，288 项与基线一致，11 项不可用，1 项正文发生变化，1 项证据冲突。
+- 远端基线与上次已验收的生产提交一致。本轮按北京时间 12 月 30 日账本计算英文配额。
+- 普尔曼上轮官方概况返回 HTTP 500，01:22 UTC 定向复查三项登记来源，正文哈希与基线一致，逐项证据齐全。 [NPS 概况](https://www.nps.gov/pull/index.htm)
+- 较高顺位的 Denali、Coltsville、Frances Perkins、African Burial Ground、Carlisle 和 Bluestone 仍受已记录的照片尺寸、身份或许可问题阻塞。Ala Kahakai 的确切 Commons 路段照为 375×180 像素且标注公有领域。Camp Nelson 定向核验四张实景，许可标识为公有领域或单独署名声明，未满足现有入队门禁。 [Ala Kahakai 路段照片](https://commons.wikimedia.org/wiki/File:ALKA_trailsection.jpg)
+- Camp Nelson 未通过本轮照片核验后按州覆盖顺位选入 Jean Lafitte。Jean Lafitte 的访客入口曾返回 HTTP 500，重试取得登记证据后通过入队。本稿提示核对 Barataria 施工期间的开放线路。 [NPS Barataria 指南](https://www.nps.gov/jela/planyourvisit/barataria-preserve.htm)
+- 01:27 UTC 定向复查恢复 5 个官方入口的基线与原有证据。Brown v. Board 原访客页三次仍返回仅含导航的正文，NPS 问答页可用于后续复核。 [NPS 问答页](https://www.nps.gov/brvb/faqs.htm)
+- GitHub 公开接口读取普尔曼检查时限流。正式站先独立复验，09:58 北京时间重置后核实对应提交的 GitHub CI 与 Cloudflare 构建。
+- 林肯童年纪念地和斯科特堡的正式页、配图、首页与 sitemap 在 GitHub 公开检查接口限流时先独立核对。接口分别在北京时间 10:59 和 11:59 恢复后，核实两篇对应提交的 GitHub CI 与 Cloudflare 成功记录。
