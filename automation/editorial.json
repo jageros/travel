@@ -658,6 +658,12 @@
       "publishedAt": "2026-12-28T12:30:30.746Z",
       "contentSha256": "31451e64e9603d2c243d4c53f07061058986cb4a0b6ca5d493fd835b13274725",
       "manualApproval": false
+    },
+    {
+      "slug": "pullman-national-historical-park",
+      "publishedAt": "2026-12-30T01:25:05.063Z",
+      "contentSha256": "62e484df0263b001d190d82d46edd19b28d70aa3eb77b54ebe589042c12fc0a3",
+      "manualApproval": false
     }
   ]
 }
