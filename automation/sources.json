@@ -3177,7 +3177,7 @@
       "title": "New River Gorge National Park & Preserve overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "02be37f9fbb1b51dc609c65100c918c7c96fd9d950c681c65b725bd8e29d6ffc",
+      "contentHash": "3c8beb5ae34e98f6531e0f20a998a9b26ce9d7168ef688cb4f878f8a14c340ab",
       "facts": [
         {
           "id": "new-river-gorge-national-park-preserve-overview-fact-1",
@@ -3388,7 +3388,7 @@
       "title": "Biscayne National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "7dd6ae4cc567eb9765ff7fd63592b5f03b60b66915bc9fe40abc78ddf9eb0bcc",
+      "contentHash": "c751e4866d6c027c9b92e88c2f058eb40d96ec38295b364fdb9e1f2f8ba19b48",
       "facts": [
         {
           "id": "biscayne-national-park-overview-fact-1",
@@ -3439,7 +3439,7 @@
       "title": "Chattahoochee River National Recreation Area overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "8b97a34c5bad8a8b16574fc08da4328189dab47ecc73383d183fafb19d4825dd",
+      "contentHash": "f22e6164bf28fdb6123b2a0237ff0c31f53e8eeb0fb0c90dbb16db9ad7ba3a20",
       "facts": [
         {
           "id": "chattahoochee-river-national-recreation-area-overview-fact-1",
@@ -3473,7 +3473,7 @@
       "title": "Hawaiʻi Volcanoes National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "be338fc2a70c147a4b1bf874b75a6ea255032a98be8dc54ae9a237d41939cb20",
+      "contentHash": "eaf310f6498cd5b6893bc416d102e9ed6c834709e0a22b7a8f521faf39d5f3d7",
       "facts": [
         {
           "id": "hawai-i-volcanoes-national-park-overview-fact-1",
@@ -3558,7 +3558,7 @@
       "title": "New Philadelphia National Historic Site overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "5af301fd9367380b2d4b49aa4fd0b9ab1513f686d13059fcc14f17ba4bc1ce9c",
+      "contentHash": "e063fc9fc8432136e2558ea6b49dad6798868d90b4fe7c4db74622005a02f6c2",
       "facts": [
         {
           "id": "new-philadelphia-national-historic-site-overview-fact-1",
@@ -4328,7 +4328,7 @@
       "title": "Cape Lookout National Seashore visitor information",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "4ead911176bf21e1f53e09f7950310b9358a98cbc74fdafda1706cbd088c7b68",
+      "contentHash": "1a89016d909f4bb2d651e2afe1430977447a3510818f47a64e18345e719e3267",
       "facts": [
         {
           "id": "cape-lookout-national-seashore-visit-fact-1",
@@ -4701,17 +4701,17 @@
     },
     {
       "id": "wind-cave-national-park-visit",
-      "url": "https://www.nps.gov/wica/planyourvisit/index.htm",
-      "title": "Wind Cave National Park visitor information",
+      "url": "https://www.nps.gov/wica/planyourvisit/guidedtours.htm",
+      "title": "Wind Cave National Park guided cave tours",
       "publisher": "National Park Service",
-      "checkedAt": "2026-12-28",
-      "contentHash": "4af10a3aa42aeb4bc72ba868c94d22a22cd2dba76b1aefdd2b49df9a6b25dc08",
+      "checkedAt": "2026-12-30",
+      "contentHash": "af9b1869780b7f106e0fb85762be03419272126d9985dd69c6c5bfa71841b956",
       "facts": [
         {
           "id": "wind-cave-national-park-visit-fact-1",
           "statement": "Visitors enter Wind Cave on ranger-guided tours.",
-          "evidence": "All cave access is by ranger guided tours only",
-          "checkedAt": "2026-12-28",
+          "evidence": "All access is by a ranger guided tour and all tours leave from the Visitor Center.",
+          "checkedAt": "2026-12-30",
           "dynamic": false
         }
       ]
@@ -4821,7 +4821,7 @@
       "title": "Guadalupe Mountains National Park overview",
       "publisher": "National Park Service",
       "checkedAt": "2026-12-30",
-      "contentHash": "ced7a96d0162d80cc9c90a0c3b7cc0c1a359834e0ad19ab0d27ec83032f0b703",
+      "contentHash": "9bb665652e3c712255de42ab2f9bdc5e969031119bc66d992b61e69f42c6c0ef",
       "facts": [
         {
           "id": "guadalupe-mountains-national-park-overview-fact-1",

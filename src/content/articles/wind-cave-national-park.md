@@ -34,7 +34,7 @@ Wind Cave National Park gives you two ways to spend a visit in South Dakota's Bl
 
 ## What to see
 
-Make a **ranger-led cave tour** the main stop if you want to go underground. The [official visitor planner](https://www.nps.gov/wica/planyourvisit/index.htm) explains how to check tour options and find ticket information. Tours leave from the visitor center. Use the [official places guide](https://www.nps.gov/wica/planyourvisit/placestogo.htm) to learn about the exhibits there. They explain how cave formations developed and how the park manages the prairie. Consider starting with those exhibits so you know what to look for on your tour or during a walk.
+Make a **ranger-led cave tour** the main stop if you want to go underground. The [official cave tour guide](https://www.nps.gov/wica/planyourvisit/guidedtours.htm) explains how to check tour options and find ticket information. Tours leave from the visitor center. Use the [official places guide](https://www.nps.gov/wica/planyourvisit/placestogo.htm) to learn about the exhibits there. They explain how cave formations developed and how the park manages the prairie. Consider starting with those exhibits so you know what to look for on your tour or during a walk.
 
 Choose a **prairie outing** if you want to spend your time outside. Try the Prairie Vista Trail if current conditions and the walk suit your group. If you prefer to drive, choose a route from the official park map and stop only where you can pull off safely. The colors and textures of the prairie are worth a look even when no animals are in sight. Follow the [park's safety guidance](https://www.nps.gov/wica/planyourvisit/safety.htm), give bison plenty of room, and keep your distance from all wildlife.
 
@@ -44,4 +44,4 @@ Wind Cave suits travelers who like geology, open landscapes, or watching wildlif
 
 ## What to check before going
 
-Confirm tour availability, ticket arrangements, and any accessibility needs using the visitor planner. Check the [park alerts and conditions](https://www.nps.gov/wica/planyourvisit/conditions.htm) and the weather before choosing a walk or drive. Use the [official directions](https://www.nps.gov/wica/planyourvisit/basicinfo.htm) to find the visitor center. Keep time in your schedule for the exhibits or an outdoor stop if the tour you want is unavailable.
+Confirm tour availability, ticket arrangements, and any accessibility needs using the cave tour guide. Check the [park alerts and conditions](https://www.nps.gov/wica/planyourvisit/conditions.htm) and the weather before choosing a walk or drive. Use the [official directions](https://www.nps.gov/wica/planyourvisit/basicinfo.htm) to find the visitor center. Keep time in your schedule for the exhibits or an outdoor stop if the tour you want is unavailable.

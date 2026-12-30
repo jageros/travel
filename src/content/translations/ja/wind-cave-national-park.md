@@ -3,10 +3,10 @@
 "description": "レンジャーと洞窟を見学するか、地上で草原を楽しむかを選びましょう。ビジターセンターに立ち寄ると、両方への理解が深まります。"
 "locale": "ja"
 "sourceSlug": "wind-cave-national-park"
-"sourceDigest": "604dbfe601ed1832dadec2dbdcc743920afe8c8f7f6900c28f974f5b396fe16e"
+"sourceDigest": "466eaaf0d6068267ad32f834f413bec7f025b2ac8d070ecde10c8ca06371e520"
 "supplementalDigest": "54f2e3c9eefd1e59e79e11a37f3454e76ae56ba5d1ecf1aafbe8652f0e753bc6"
 "status": "published"
-"updatedAt": "2026-12-19"
+"updatedAt": "2026-12-30"
 ---
 
 ## 訪れる価値がある理由
@@ -15,7 +15,7 @@
 
 ## 見どころ
 
-地下に入りたいなら、**レンジャーが案内する洞窟ツアー**をメインにしましょう。[公式の訪問案内](https://www.nps.gov/wica/planyourvisit/index.htm)で、ツアーの種類やチケット情報の確認方法が分かります。ツアーはビジターセンターから出発します。[公式の見どころ案内](https://www.nps.gov/wica/planyourvisit/placestogo.htm)で、センターの展示も確認しておきましょう。洞窟内の地形がどのようにできたのか、公園が草原をどう管理しているのかが分かります。先に展示を見ておくと、ツアーや散策中にどこに注目すればよいか分かりやすくなります。
+地下に入りたいなら、**レンジャーが案内する洞窟ツアー**をメインにしましょう。[洞窟ツアーの公式案内](https://www.nps.gov/wica/planyourvisit/guidedtours.htm)で、ツアーの種類やチケット情報の確認方法が分かります。ツアーはビジターセンターから出発します。[公式の見どころ案内](https://www.nps.gov/wica/planyourvisit/placestogo.htm)で、センターの展示も確認しておきましょう。洞窟内の地形がどのようにできたのか、公園が草原をどう管理しているのかが分かります。先に展示を見ておくと、ツアーや散策中にどこに注目すればよいか分かりやすくなります。
 
 屋外で過ごしたいなら、**草原の散策**を選びましょう。当日の状況や歩く距離が一緒に行く人に合っていれば、プレーリービスタ・トレイルを歩いてみてください。車で回るなら、公園の公式地図でルートを選び、安全に車を道路脇に寄せられる場所だけで停車してください。動物が見えないときでも、草原の色や草木の質感には見入るものがあります。[公園の安全案内](https://www.nps.gov/wica/planyourvisit/safety.htm)に従い、バイソンには十分な空間を空け、どの野生動物からも距離を取ってください。
 
@@ -25,4 +25,4 @@
 
 ## 出発前に確認すること
 
-訪問案内でツアーの空き状況、チケットの取り方、必要なアクセシビリティ対応を確認してください。散策やドライブを決める前に、[公園の警報と現地状況](https://www.nps.gov/wica/planyourvisit/conditions.htm)と天気を調べましょう。[公式のアクセス案内](https://www.nps.gov/wica/planyourvisit/basicinfo.htm)でビジターセンターへの行き方を確認します。希望のツアーに参加できない場合に備えて、展示を見たり屋外に立ち寄ったりする時間を残しておきましょう。
+洞窟ツアーの案内で空き状況、チケットの取り方、必要なアクセシビリティ対応を確認してください。散策やドライブを決める前に、[公園の警報と現地状況](https://www.nps.gov/wica/planyourvisit/conditions.htm)と天気を調べましょう。[公式のアクセス案内](https://www.nps.gov/wica/planyourvisit/basicinfo.htm)でビジターセンターへの行き方を確認します。希望のツアーに参加できない場合に備えて、展示を見たり屋外に立ち寄ったりする時間を残しておきましょう。
