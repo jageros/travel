@@ -670,6 +670,12 @@
       "publishedAt": "2026-12-30T02:14:37.827Z",
       "contentSha256": "f81f97dc0ee23825735129dd792a237926e2cb5fcd280f19dc939733c672c580",
       "manualApproval": false
+    },
+    {
+      "slug": "fort-scott-national-historic-site",
+      "publishedAt": "2026-12-30T03:09:45.290Z",
+      "contentSha256": "6e55ab530635a29538e074017bf016bb56f42ea68cbc76be2b7f21d298fb7e7d",
+      "manualApproval": false
     }
   ]
 }
