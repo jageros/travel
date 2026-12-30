@@ -109,7 +109,7 @@
     "errors": [
       "bart-sfo: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -117,7 +117,7 @@
     "errors": [
       "bart-advisories: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -125,7 +125,7 @@
     "errors": [
       "bart-paying-fare: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -133,7 +133,7 @@
     "errors": [
       "bart-tap-and-ride: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -141,7 +141,7 @@
     "errors": [
       "bart-schedules: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -149,7 +149,7 @@
     "errors": [
       "bart-official-app: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -188,7 +188,7 @@
       "Fact requires current verification: sausalito-bus-return-manual",
       "Fact requires current verification: sausalito-ferry-daytype-manual"
     ],
-    "detectedAt": "2026-12-30T01:23:08.839Z"
+    "detectedAt": "2026-12-30T02:11:26.296Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -387,7 +387,7 @@
       "Fact requires current verification: bart-youth-fare-eligibility",
       "Fact requires current verification: clipper-youth-birth-date-proof"
     ],
-    "detectedAt": "2026-12-30T01:23:08.839Z"
+    "detectedAt": "2026-12-30T02:11:26.296Z"
   },
   {
     "slug": "sfo-late-arrival-transit-fallbacks",
@@ -403,7 +403,7 @@
       "Fact requires current verification: bart-planner-planned-delays",
       "Fact requires current verification: bart-app-last-train-lookup"
     ],
-    "detectedAt": "2026-12-30T01:23:08.839Z"
+    "detectedAt": "2026-12-30T02:11:26.296Z"
   },
   {
     "slug": "sf-contactless-transit-payment-declined",
@@ -421,7 +421,7 @@
       "Fact requires current verification: bart-contactless-agent-help",
       "Fact requires current verification: bart-clipper-payment-alternative"
     ],
-    "detectedAt": "2026-12-30T01:23:08.839Z"
+    "detectedAt": "2026-12-30T02:11:26.296Z"
   },
   {
     "slug": "sf-transit-disruption-backup-plan",
@@ -435,7 +435,7 @@
       "Fact requires current verification: bart-elevator-alternative-lookup",
       "Fact requires current verification: bart-planner-planned-delays"
     ],
-    "detectedAt": "2026-12-30T01:23:08.839Z"
+    "detectedAt": "2026-12-30T02:11:26.296Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -483,7 +483,7 @@
     "errors": [
       "clipper-contactless: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -491,7 +491,7 @@
     "errors": [
       "clipper-youth-senior: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -499,7 +499,7 @@
     "errors": [
       "clipper-ways-to-pay: unavailable (Official source returned HTTP 403)"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "sf-transit-with-children-fare-planning",
@@ -547,25 +547,9 @@
     "slug": "source-monitor",
     "stage": "source-check",
     "errors": [
-      "brown-v-board-of-education-national-historical-park-visit: changed"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
       "wind-cave-national-park-visit: changed"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "fact-evidence",
-    "errors": [
-      "brown-v-board-of-education-national-historical-park-visit-fact-1: registered evidence was not found in the current source"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -573,15 +557,7 @@
     "errors": [
       "wind-cave-national-park-visit-fact-1: registered evidence was not found in the current source"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "arkansas-post-national-memorial-visit: changed"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -589,39 +565,7 @@
     "errors": [
       "biscayne-national-park-visit: changed"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "el-camino-real-de-los-tejas-national-historic-trail-visit: changed"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "baltimore-washington-parkway-visit: changed"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "source-check",
-    "errors": [
-      "george-washington-carver-national-monument-visit: unavailable (Official source returned HTTP 500)"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "fact-evidence",
-    "errors": [
-      "arkansas-post-national-memorial-visit-fact-1: registered evidence was not found in the current source"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -629,7 +573,47 @@
     "errors": [
       "biscayne-national-park-visit-fact-1: registered evidence was not found in the current source"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "source-check",
+    "errors": [
+      "golden-gate-transit: unavailable (fetch failed)"
+    ],
+    "detectedAt": "2026-12-30T02:11:26.506Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "source-check",
+    "errors": [
+      "brown-v-board-of-education-national-historical-park-visit: changed"
+    ],
+    "detectedAt": "2026-12-30T02:11:26.506Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "source-check",
+    "errors": [
+      "great-smoky-mountains-national-park-visit: unavailable (fetch failed)"
+    ],
+    "detectedAt": "2026-12-30T02:11:26.506Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "source-check",
+    "errors": [
+      "el-camino-real-de-los-tejas-national-historic-trail-visit: changed"
+    ],
+    "detectedAt": "2026-12-30T02:11:26.506Z"
+  },
+  {
+    "slug": "source-monitor",
+    "stage": "fact-evidence",
+    "errors": [
+      "brown-v-board-of-education-national-historical-park-visit-fact-1: registered evidence was not found in the current source"
+    ],
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   },
   {
     "slug": "source-monitor",
@@ -637,14 +621,6 @@
     "errors": [
       "el-camino-real-de-los-tejas-national-historic-trail-visit-fact-1: registered evidence was not found in the current source"
     ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
-  },
-  {
-    "slug": "source-monitor",
-    "stage": "fact-evidence",
-    "errors": [
-      "baltimore-washington-parkway-visit-fact-1: registered evidence was not found in the current source"
-    ],
-    "detectedAt": "2026-12-30T01:23:09.046Z"
+    "detectedAt": "2026-12-30T02:11:26.506Z"
   }
 ]

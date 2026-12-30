@@ -18,10 +18,11 @@
 "featured": false
 "hero":
   "photoId": "lincoln-boyhood-national-memorial"
-"status": "review"
+"status": "published"
 "author": "editorial-team"
 "updatedAt": "2026-12-30"
 "checkedAt": "2026-12-30"
+"publishedAt": "2026-12-30"
 ---
 
 ## Why this place is worth visiting
